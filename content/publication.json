@@ -1939,19 +1939,19 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "af2c2eaf535cecddd1871c5593ae7da55ce45387f36ba5f38010504fcaa84e98",
-            "sourceFingerprint": "6294fe2013208d2d5343660ee321945663dbdcaa5be8af02f73adb1e13be4db7",
+            "sourceFingerprint": "9cb167116ea3a9606c3dfdc9d6699abb5ae4d0016379265552bc0b9b97354411",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": [
                 {
                   "path": "skills/diagram-design/references/style-guide.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 }
               ]
             },
@@ -1960,8 +1960,8 @@
                 "id": "readme",
                 "repository": "cathrynlavery/diagram-design",
                 "path": "README.md",
-                "sha": "a915c06e10a6be5f1ef6c3c9ec833bb6c014b3ee",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "sha": "887ac6e6fa0c7874b203a917d012f9a4df867331",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/cathrynlavery/diagram-design/blob/main/README.md"
               },
               {
@@ -1969,13 +1969,13 @@
                 "repository": "cathrynlavery/diagram-design",
                 "path": "skills/diagram-design/references/style-guide.md",
                 "sha": "4927c1197a0f30e35f52aa821dab307c6b5410bf",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/references/style-guide.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-bc54c09074c456b8",
+                "id": "e-10527d2edb267fce",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -1983,7 +1983,7 @@
                 "excerpt": "Copilot installs the shared Diagram Design skill plus its doctor, export, import, and profile capabilities from the existing repository marketplace."
               },
               {
-                "id": "e-ee3c16b372cbc3ff",
+                "id": "e-e5cdf3cc689f12ce",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -1991,7 +1991,7 @@
                 "excerpt": "Likewise, uninstall a personal Cowork copy and reinstall Diagram Design from your organization's marketplace."
               },
               {
-                "id": "e-f6416790789a9bfd",
+                "id": "e-0c0ae912a47545d7",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -1999,7 +1999,7 @@
                 "excerpt": "LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy."
               },
               {
-                "id": "e-402a8cb04deabebf",
+                "id": "e-87f49e07b5433752",
                 "sourceId": "readme",
                 "section": "README 도입부",
                 "line": 1,
@@ -2007,7 +2007,7 @@
                 "excerpt": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand."
               },
               {
-                "id": "e-4860a97c32f04035",
+                "id": "e-288c0155cf10d473",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2015,7 +2015,7 @@
                 "excerpt": "In Claude Code, the plugin marketplace gets you updates and the slash commands:"
               },
               {
-                "id": "e-0fe193c2ab279752",
+                "id": "e-7421943d91f4cc4b",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2023,7 +2023,7 @@
                 "excerpt": "Pull merged updates with npx skills update diagram-design."
               },
               {
-                "id": "e-330d9e6fc78d8d16",
+                "id": "e-2eb2d91255e18370",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2031,15 +2031,15 @@
                 "excerpt": "> One-time migration: an existing standalone npx skills add copy will not start following the Codex marketplace automatically. Remove that standalone copy, then use the Codex marketplace commands. Likewise, uninstall a personal Cowork copy and reinstall Diagram Design from your organization's marketplace. Future marketplace version bumps then flow through each client's native update path."
               },
               {
-                "id": "e-b8085acdf99c5c36",
+                "id": "e-14229782400165d7",
                 "sourceId": "readme",
                 "section": "Why I built it",
-                "line": 236,
+                "line": 251,
                 "kind": "prose",
                 "excerpt": "I wanted diagrams I actually liked for my blog posts on littlemight.com. Every time I needed one, whether an architecture sketch, a flowchart, or a pyramid of what matters most, I'd ask Claude and get back a generic rounded-box thing that looked nothing like the rest of the site. I'd either fight with Figma for 30 minutes or skip the diagram."
               },
               {
-                "id": "e-f68bfc1683c3c2d8",
+                "id": "e-4264e58a59696ba4",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2047,7 +2047,7 @@
                 "excerpt": "Where symlinks are unavailable (Windows without Developer Mode) the CLI falls back to copies and reports which roots it copied."
               },
               {
-                "id": "e-3e92ce1349ce280a",
+                "id": "e-a84d0b6ba2a6f130",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2059,7 +2059,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-ee3c16b372cbc3ff"
+                "e-e5cdf3cc689f12ce"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -2089,7 +2089,7 @@
                   "body": "이 문서 경로의 언급: Where symlinks are unavailable (Windows without Developer Mode) the CLI falls back to copies and reports which roots it copied.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f68bfc1683c3c2d8"
+                    "e-4264e58a59696ba4"
                   ],
                   "scope": "mentioned",
                   "path": " / Install",
@@ -2100,7 +2100,7 @@
                   "body": "이 문서 경로의 언급: Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-3e92ce1349ce280a"
+                    "e-a84d0b6ba2a6f130"
                   ],
                   "scope": "mentioned",
                   "path": " / Install",
@@ -2134,7 +2134,7 @@
                   "body": "문서가 명시한 해결 문제: I wanted diagrams I actually liked for my blog posts on littlemight.com. Every time I needed one, whether an architecture sketch, a flowchart, or a pyramid of what matters most, I'd ask Claude and get back a generic rounded-box thing that looked nothing like the rest of the site. I'd either fight with Figma for 30 minutes or skip the diagram.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-b8085acdf99c5c36"
+                    "e-14229782400165d7"
                   ],
                   "exampleOnly": false
                 },
@@ -2146,7 +2146,7 @@
                     "body": "이 문서 경로의 언급: Where symlinks are unavailable (Windows without Developer Mode) the CLI falls back to copies and reports which roots it copied.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f68bfc1683c3c2d8"
+                      "e-4264e58a59696ba4"
                     ],
                     "scope": "mentioned",
                     "path": " / Install",
@@ -2157,7 +2157,7 @@
                     "body": "이 문서 경로의 언급: Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-3e92ce1349ce280a"
+                      "e-a84d0b6ba2a6f130"
                     ],
                     "scope": "mentioned",
                     "path": " / Install",
@@ -2170,7 +2170,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-b8085acdf99c5c36"
+                "e-14229782400165d7"
               ],
               "cautions": [],
               "core": []
@@ -2195,7 +2195,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "a915c06e10a6be5f1ef6c3c9ec833bb6c014b3ee",
+            "readmeSha": "887ac6e6fa0c7874b203a917d012f9a4df867331",
             "analysisReused": false
           }
         },
@@ -2699,7 +2699,7 @@
                     "body": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f68bfc1683c3c2d8"
+                      "e-4264e58a59696ba4"
                     ],
                     "scope": "mentioned",
                     "context": " / Install"
@@ -2709,7 +2709,7 @@
                     "body": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-3e92ce1349ce280a"
+                      "e-a84d0b6ba2a6f130"
                     ],
                     "scope": "mentioned",
                     "context": " / Install"
@@ -2868,7 +2868,7 @@
               {
                 "name": "cathrynlavery/diagram-design",
                 "evidenceIds": [
-                  "e-f68bfc1683c3c2d8"
+                  "e-4264e58a59696ba4"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2914,7 +2914,7 @@
               {
                 "name": "cathrynlavery/diagram-design",
                 "evidenceIds": [
-                  "e-3e92ce1349ce280a"
+                  "e-a84d0b6ba2a6f130"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -3057,11 +3057,11 @@
           },
           {
             "name": "cathrynlavery/diagram-design",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-ee3c16b372cbc3ff"
+              "e-e5cdf3cc689f12ce"
             ]
           },
           {
@@ -3074,23 +3074,23 @@
             ]
           }
         ],
-        "generatedAt": "2026-11-28T08:05:07.264Z"
+        "generatedAt": "2026-11-30T08:43:50.584Z"
       }
     },
     "weekly": {
       "period": "weekly",
-      "issue": "weekly:2026-11-23",
-      "collectedAt": "2026-11-23T07:53:44.288Z",
-      "publishedAt": "2026-11-23T07:53:44.288Z",
+      "issue": "weekly:2026-11-30",
+      "collectedAt": "2026-11-30T08:43:50.584Z",
+      "publishedAt": "2026-11-30T08:43:50.584Z",
       "title": "Week · AI 에이전트 스킬·AI 에이전트 운영 프로젝트 분석",
       "summary": "상위 10개 중 공식 문서 근거로 9개의 용도를 분류했습니다. AI 에이전트 스킬 5개, AI 에이전트 운영 2개가 포함됩니다. 분류 미확정은 1개입니다.",
       "analysis": [
-        "입력을 설명할 근거가 있는 프로젝트는 2개, 출력은 2개, 도입 조건은 10개입니다. 공통 입력 해당 없음 0개, 출력 해당 없음 0개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 10개·출력 10개입니다. 근거 부족은 입력 8개·출력 8개이며 분석 자료 없음 0개는 별도입니다.",
+        "입력을 설명할 근거가 있는 프로젝트는 2개, 출력은 2개, 도입 조건은 9개입니다. 공통 입력 해당 없음 0개, 출력 해당 없음 0개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 10개·출력 10개입니다. 근거 부족은 입력 8개·출력 8개이며 분석 자료 없음 0개는 별도입니다.",
         "대표 항목 사용 예는 0개 프로젝트에서 0개를 확인했습니다. 대표 항목 근거 부족은 0개이며 대표 항목 자동 분석 미지원 모음은 0개입니다. 공통 입출력 확인 수에 합산하지 않으며 실행 검증은 포함하지 않습니다.",
         "설치·실행 조건을 별도 분석한 프로젝트 0개 중 공통 설치 경로는 0개 프로젝트에서, 공통 빌드·테스트 경로는 0개 프로젝트에서 확인했습니다. 대표 항목 실행 조건은 0개 항목에서 확인했고 0개 항목은 근거가 부족합니다. 확인한 실행 조건 0개를 모음 전체의 필수 조건으로 합산하지 않습니다.",
         "계획 작성·실행 위임 등 작업 단계의 조건은 0개 단계에서 확인했고 0개 단계는 근거가 부족합니다. 확인한 작업 조건 0개를 설치 호환성이나 대표 항목 실행 조건과 합산하지 않습니다.",
         "같은 용도의 비교는 2개 분야에서 제공합니다. 단독 항목 2개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
-        "공통으로 확인한 항목은 에이전트 클라이언트(7개), 운영체제별 실행 경로(5개), 서비스 인증(4개), Node.js(3개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
+        "공통으로 확인한 항목은 에이전트 클라이언트(7개), 서비스 인증(4개), 운영체제별 실행 경로(4개), Node.js(3개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
         "기본 항목 충족 1개 · 부분 분석 9개 · 분석 불가 0개. 이 중 최신 문서 확인 실패로 이전 분석을 표시하는 항목은 0개입니다.",
         "발행호에 포함된 목록과 문서 분석의 종합입니다. 스타 수를 성능이나 도입 추천으로 해석하지 않으며 성장 원인·과거 대비 변화는 추정하지 않습니다."
       ],
@@ -3101,8 +3101,8 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "stars": 14522,
-          "periodStars": 2815,
+          "stars": 15761,
+          "periodStars": 1370,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -3372,21 +3372,21 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "stars": 12050,
-          "periodStars": 2683,
+          "stars": 14550,
+          "periodStars": 2387,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
             "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "61d28a85355963a46db3d5bac09aee4f51f1025b7f0b8837a3fd5be618fbc2d4",
             "sourceFingerprint": "6057024d1bf18f0413fa27170e011c94319f862245b395d91f61215cb78bc4fd",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": []
             },
             "sources": [
@@ -3577,7 +3577,8 @@
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
             "readmeSha": "e04cc601676a772474a023ba30e7064e6cf23dab",
-            "analysisReused": false
+            "analysisReused": true,
+            "stale": false
           }
         },
         {
@@ -3585,21 +3586,21 @@
           "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
           "description": "Keep your coding agent up to date with the latest web best practices",
           "language": "TypeScript",
-          "stars": 10310,
-          "periodStars": 3575,
+          "stars": 11842,
+          "periodStars": 1662,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "09ff42c2170f1cbaf5bc2bb60ca7ad305e992cd96c6e9053aa45ff723ffa39c3",
-            "sourceFingerprint": "82e39bce00da2b98490b18ec800ef57d674e32898822fe843d59a69156e33316",
+            "sourceFingerprint": "a17bf5c1d0624395888ae5a06587d8d3d99f0d14d5774351e6f62272aee89464",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": []
             },
             "sources": [
@@ -3607,14 +3608,14 @@
                 "id": "readme",
                 "repository": "GoogleChrome/modern-web-guidance-src",
                 "path": "README.md",
-                "sha": "7b1df9846fbdcc222b9846938b5656abce018b07",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "sha": "1516c3810b563a3685e9e06e499201e4e197476c",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/GoogleChrome/modern-web-guidance-src/blob/main/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-37a46cf7d95b945c",
+                "id": "e-5aa9e79d257a02b9",
                 "sourceId": "readme",
                 "section": "Modern Web Guidance (Source)",
                 "line": 1,
@@ -3622,7 +3623,7 @@
                 "excerpt": "Modern Web Guidance is a set of skills that embed web platform expertise, best practices, and browser compatibility data directly into your coding agents."
               },
               {
-                "id": "e-22c01278dd975c9a",
+                "id": "e-0b455f4ad70a0e1a",
                 "sourceId": "readme",
                 "section": "Why?",
                 "line": 36,
@@ -3630,31 +3631,31 @@
                 "excerpt": "Our skill's CLI returns targeted, expert-curated guidelines directly into your agent's context window, focusing on: Modern Browser APIs: Helping models correctly structure APIs they frequently misuse."
               },
               {
-                "id": "e-ac287105ccb102ba",
+                "id": "e-96e8d8611f8919e7",
                 "sourceId": "readme",
                 "section": "Evals to prove this works well",
-                "line": 584,
+                "line": 587,
                 "kind": "prose",
                 "excerpt": "Self-Healing Calibration: Graders are calibrated against multi-agent (Claude/Codex/AGY) golden solutions (100% pass target) and an unmodified baseline application (0% pass target)."
               },
               {
-                "id": "e-d7f04f254e7e8af3",
+                "id": "e-3a400456ecde380b",
                 "sourceId": "readme",
-                "section": "HTML & DOM (37 features)",
-                "line": 144,
+                "section": "HTML & DOM (38 features)",
+                "line": 145,
                 "kind": "prose",
                 "excerpt": "| | | | | :--- | :--- | :--- | | :autofill | &lt;video> | HTML-in-canvas | | :indeterminate | Autonomous custom elements | inert | | &lt;audio> | blocking=\"render\" | Interest invokers | | &lt;details> | Customizable &lt;select> | Invoker commands | | &lt;dialog closedby> | Declarative shadow DOM | Lazy-loading media | | &lt;dialog> | DOM | moveBefore() | | &lt;input type=\"checkbox\" switch> | Email, telephone, and URL &lt;input> types | MutationObserver | | &lt;input type=\"range\"> | Fetch priority | Mutually exclusive &lt;details> elements | | &lt;input>"
               },
               {
-                "id": "e-5f8eb136cb637ce7",
+                "id": "e-f3fa057e42c479ce",
                 "sourceId": "readme",
-                "section": "JavaScript & APIs (85 features)",
-                "line": 162,
+                "section": "JavaScript & APIs (87 features)",
+                "line": 163,
                 "kind": "prose",
-                "excerpt": "| Intl.DurationFormat | Subresource integrity | | ariaNotify() | Keyboard events | Summarizer | | Array by copy | Language detector | SVG | | Array findLast() and findLastIndex() | LanguageModel | Temporal | | Array grouping | Lazy-loading images and iframes | Text encoding and decoding | | Async clipboard | light-dark() image values | text-decoration-inset | | autocorrect | Local network access | text-fit | | beforeinstallprompt | Long animation frames performance entries | Top-level await | | border-shape | long-animation-frames-style-layout |"
+                "excerpt": "| Subresource integrity | | Array by copy | Keyboard events | Summarizer | | Array findLast() and findLastIndex() | Language detector | SVG | | Array grouping | LanguageModel | SVG filters | | Async clipboard | Lazy-loading images and iframes | Temporal | | autocorrect | light-dark() image values | Text encoding and decoding | | beforeinstallprompt | Local network access | text-decoration-inset | | border-shape | Long animation frames performance entries | text-fit | | Connection allowlists | long-animation-frames-style-layout | Top-level await | |"
               },
               {
-                "id": "e-16f24c86e8ec64bd",
+                "id": "e-ca9cdf0e8201702f",
                 "sourceId": "readme",
                 "section": "Quickstart",
                 "line": 15,
@@ -3662,7 +3663,7 @@
                 "excerpt": "Requires Node.js 22 or later."
               },
               {
-                "id": "e-09554ff9f4f3992e",
+                "id": "e-c796ce84f14c0ec3",
                 "sourceId": "readme",
                 "section": "Modern Web Guidance (Source)",
                 "line": 1,
@@ -3670,7 +3671,7 @@
                 "excerpt": "Modern Web Guidance is a set of skills that embed web platform expertise, best practices, and browser compatibility data directly into your coding agents. It helps to steer your coding agents away from legacy patterns, and instead toward solutions that harness the power and capabilities of the modern web platform."
               },
               {
-                "id": "e-48cdbf85252d96c3",
+                "id": "e-717fb5295ea391c6",
                 "sourceId": "readme",
                 "section": "Why?",
                 "line": 36,
@@ -3678,15 +3679,15 @@
                 "excerpt": "Coding agents often default to older patterns because LLM training data contains vast amounts of legacy code. This often leads them to generate bloated JavaScript for tasks that now have native, high-performance web platform solutions."
               },
               {
-                "id": "e-20b4f98af414ade2",
+                "id": "e-6b2a7fe09baa0421",
                 "sourceId": "readme",
                 "section": "Alternative Installation Methods",
-                "line": 485,
+                "line": 488,
                 "kind": "prose",
                 "excerpt": "Claude Code Plugin"
               },
               {
-                "id": "e-38736a9dd8fb35ac",
+                "id": "e-7719ddaebea827cc",
                 "sourceId": "readme",
                 "section": "Try it out (without installing)",
                 "line": 23,
@@ -3694,26 +3695,26 @@
                 "excerpt": "npx modern-web-guidance@latest search \"animate a dialog modal backdrop\""
               },
               {
-                "id": "e-622256f29a452820",
+                "id": "e-1007ca975a995e9a",
                 "sourceId": "readme",
                 "section": "How It Works",
-                "line": 475,
+                "line": 478,
                 "kind": "prose",
                 "excerpt": "2. Local Semantic Search: The agent runs modern-web-guidance search \" \". The tool matches the query to the best guide locally using an offline, zero-dependency embedding model and BM25 search engine (no search API calls or API keys)."
               },
               {
-                "id": "e-1a7883dcec8f7836",
+                "id": "e-ae5b7c5b441bcdab",
                 "sourceId": "readme",
                 "section": "How It Works",
-                "line": 475,
+                "line": 478,
                 "kind": "prose",
                 "excerpt": "3. Guide Fetch: The agent retrieves the guide via modern-web-guidance retrieve , inserting targeted code patterns, gotchas, and fallbacks directly into its context window."
               },
               {
-                "id": "e-4c57b0b9a3e20ed4",
+                "id": "e-69e31e75e6f3575c",
                 "sourceId": "readme",
                 "section": "Safe Adoption of Modern Features",
-                "line": 458,
+                "line": 461,
                 "kind": "prose",
                 "excerpt": "Progressive Enhancement & Nuanced Fallbacks: We distinguish between purely additive enhancements (like speculative preloading) which are safe to let older browsers silently ignore, and critical behaviors (like dialog controls or network beacons) where we write highly considered, low-overhead fallbacks. Responsible Fallbacks: We prioritize lightweight, case-specific custom fallbacks (<50 LOC) or conditionally-loaded polyfills instead of heavy third-party bundles. Gotchas & Quirks: We document hidden platform limitations, such as the 64KB payload quota"
               }
@@ -3722,7 +3723,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-37a46cf7d95b945c"
+                "e-5aa9e79d257a02b9"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -3752,7 +3753,7 @@
                   "body": "이 문서 경로의 요구사항: Requires Node.js 22 or later.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-16f24c86e8ec64bd"
+                    "e-ca9cdf0e8201702f"
                   ],
                   "scope": "required",
                   "path": " / Modern Web Guidance (Source) / Quickstart",
@@ -3763,7 +3764,7 @@
                   "body": "이 문서 경로의 언급: Claude Code Plugin",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-20b4f98af414ade2"
+                    "e-6b2a7fe09baa0421"
                   ],
                   "scope": "mentioned",
                   "path": " / Modern Web Guidance (Source) / Alternative Installation Methods",
@@ -3797,7 +3798,7 @@
                   "body": "문서가 명시한 해결 문제: Coding agents often default to older patterns because LLM training data contains vast amounts of legacy code. This often leads them to generate bloated JavaScript for tasks that now have native, high-performance web platform solutions.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-48cdbf85252d96c3"
+                    "e-717fb5295ea391c6"
                   ],
                   "exampleOnly": false
                 },
@@ -3808,7 +3809,7 @@
                     "body": "modern-web-guidance search에 질의를 전달하면 해당 질문과 맞는 가이드를 찾는 경로입니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-622256f29a452820"
+                      "e-1007ca975a995e9a"
                     ],
                     "summaryKo": "modern-web-guidance search에 질의를 전달하면 해당 질문과 맞는 가이드를 찾는 경로입니다."
                   }
@@ -3820,7 +3821,7 @@
                     "body": "retrieve로 가이드를 가져와 해당 API의 코드 패턴·주의점·대체 구현을 에이전트의 문맥에 넣습니다. 검색 결과 목록과 가이드 본문 조회를 구분합니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-1a7883dcec8f7836"
+                      "e-ae5b7c5b441bcdab"
                     ],
                     "summaryKo": "retrieve로 가이드를 가져와 해당 API의 코드 패턴·주의점·대체 구현을 에이전트의 문맥에 넣습니다. 검색 결과 목록과 가이드 본문 조회를 구분합니다."
                   }
@@ -3831,7 +3832,7 @@
                     "body": "이 문서 경로의 요구사항: Requires Node.js 22 or later.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-16f24c86e8ec64bd"
+                      "e-ca9cdf0e8201702f"
                     ],
                     "scope": "required",
                     "path": " / Modern Web Guidance (Source) / Quickstart",
@@ -3842,7 +3843,7 @@
                     "body": "이 문서 경로의 언급: Claude Code Plugin",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-20b4f98af414ade2"
+                      "e-6b2a7fe09baa0421"
                     ],
                     "scope": "mentioned",
                     "path": " / Modern Web Guidance (Source) / Alternative Installation Methods",
@@ -3855,7 +3856,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-48cdbf85252d96c3"
+                "e-717fb5295ea391c6"
               ],
               "cautions": [
                 {
@@ -3864,7 +3865,7 @@
                   "body": "추측 미리 읽기 같은 부가 기능은 구형 브라우저가 무시해도 되지만 대화상자 제어·네트워크 비콘 같은 핵심 동작은 별도 대체 경로가 필요하다고 설명합니다. 같은 호환성 전략을 모든 API에 적용하지 마세요.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-4c57b0b9a3e20ed4"
+                    "e-69e31e75e6f3575c"
                   ]
                 }
               ],
@@ -3888,7 +3889,146 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "7b1df9846fbdcc222b9846938b5656abce018b07",
+            "readmeSha": "1516c3810b563a3685e9e06e499201e4e197476c",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "n8n-io/nod",
+          "url": "https://github.com/n8n-io/nod",
+          "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+          "language": "TypeScript",
+          "stars": 5385,
+          "periodStars": 2065,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analysisInputFingerprint": "21a06241582da37be2d110e0577cac20482ada3648b8ae4976d278521a47a24f",
+            "sourceFingerprint": "4ff81df71074b3566f564fc874ff4ea8ca7dca014fa22a4b36ee307e77ef666a",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
+              "links": [
+                {
+                  "path": "docs/README.md",
+                  "status": "available",
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "n8n-io/nod",
+                "path": "README.md",
+                "sha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
+                "url": "https://github.com/n8n-io/nod/blob/main/README.md"
+              },
+              {
+                "id": "doc-0b5ca119d2be",
+                "repository": "n8n-io/nod",
+                "path": "docs/README.md",
+                "sha": "ac9a3629161a9812c93ca576208e8dde1e7696a9",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
+                "url": "https://github.com/n8n-io/nod/blob/main/docs/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-711ec6318172f9fb",
+                "sourceId": "readme",
+                "section": "README 도입부",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "- Built with TypeScript on Node.js 24, Fastify, React, PostgreSQL with pg-boss, the Pi agent runtime, agent-browser, Composio, MCP, and Electron."
+              }
+            ],
+            "source": "https://github.com/n8n-io/nod#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [],
+              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+            },
+            "category": "용도 분류 미확정",
+            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
+            "audience": null,
+            "scenario": null,
+            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "start": null,
+            "article": {
+              "title": "n8n-io/nod · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [],
+              "conditions": [],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "시작 절을 자동으로 찾지 못했습니다. 저장소의 공식 README에서 설치 문서나 사용 예 링크를 찾아 실행 경로를 확인해야 합니다."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                }
+              ],
+              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
+              "coverage": {
+                "findings": 0,
+                "conditions": 0,
+                "hasStart": false
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": null,
+                "inputs": [],
+                "outputs": [],
+                "conditions": [],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [],
+              "cautions": [],
+              "core": []
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "용도 분류",
+                "핵심 기능 근거",
+                "시작 경로",
+                "해결 문제",
+                "입력",
+                "출력",
+                "도입 조건"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "bbfc9d699f5082c0d73d48494e2edabbb51d7357",
             "analysisReused": false
           }
         },
@@ -3897,31 +4037,31 @@
           "url": "https://github.com/alibaba/open-code-review",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
           "language": "Go",
-          "stars": 55511,
-          "periodStars": 3700,
+          "stars": 57343,
+          "periodStars": 1958,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "66d87f32f9971e9cc092298d5ece02ffb6aa9d01a85f50e4ecb5059b8f915d67",
-            "sourceFingerprint": "078f8816ebb922d3de3b4482d984ae6b79d1e9e73f05b018cc5a203548acac5e",
+            "sourceFingerprint": "68f81e463e138dba53dd6e2d9cbc48488e0b4ec123dedf934794943f187a9081",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": [
                 {
                   "path": "plugins/open-code-review/README.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 },
                 {
                   "path": "plugins/open-code-review/opencode/README.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 }
               ]
             },
@@ -3930,8 +4070,8 @@
                 "id": "readme",
                 "repository": "alibaba/open-code-review",
                 "path": "README.md",
-                "sha": "09245c00353c15e0d70d609636eaeef1c096a307",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "sha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
               },
               {
@@ -3939,7 +4079,7 @@
                 "repository": "alibaba/open-code-review",
                 "path": "plugins/open-code-review/README.md",
                 "sha": "c478273e1fb63348239848446d556121c1aef814",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/README.md"
               },
               {
@@ -3947,7 +4087,7 @@
                 "repository": "alibaba/open-code-review",
                 "path": "plugins/open-code-review/opencode/README.md",
                 "sha": "5887fadd95578321eacfec4c72348c0602dc8177",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/opencode/README.md"
               }
             ],
@@ -3961,7 +4101,7 @@
                 "excerpt": "Install the plugin, which adds the two Agent Skills open-code-review and open-code-review-delegate."
               },
               {
-                "id": "e-059e11327f3ee525",
+                "id": "e-a5e8a10c02149b3c",
                 "sourceId": "readme",
                 "section": "Agent Skills",
                 "line": 114,
@@ -3969,7 +4109,7 @@
                 "excerpt": "Use the skills in Claude Code, Codex, Cursor, Kimi Code, or another agent that supports Agent Skills and can run local commands."
               },
               {
-                "id": "e-3d7edb1491c86ade",
+                "id": "e-c3d21f8dfd4a0483",
                 "sourceId": "readme",
                 "section": "Documentation",
                 "line": 208,
@@ -3977,7 +4117,7 @@
                 "excerpt": "- MCP Server — extend the review agent with external tools"
               },
               {
-                "id": "e-f75cb7d8de93493e",
+                "id": "e-147f6f816f4fb532",
                 "sourceId": "readme",
                 "section": "1. Install the Skills",
                 "line": 118,
@@ -3985,7 +4125,7 @@
                 "excerpt": "You can also install it ahead of time with npm install -g @alibaba-group/open-code-review."
               },
               {
-                "id": "e-fee3848d34375a4d",
+                "id": "e-7c1175cfa52911e3",
                 "sourceId": "readme",
                 "section": "Quick Start",
                 "line": 153,
@@ -4001,7 +4141,7 @@
                 "excerpt": "Install the plugin, which adds the two Agent Skills open-code-review and open-code-review-delegate. Mention /open-code-review or just describe the task; Copilot picks the skill."
               },
               {
-                "id": "e-7064c81dd55894cd",
+                "id": "e-b23bfd09391e4d6e",
                 "sourceId": "readme",
                 "section": "Prerequisites",
                 "line": 107,
@@ -4009,7 +4149,7 @@
                 "excerpt": "- Operating system: Windows, macOS, or Linux."
               },
               {
-                "id": "e-87ba31f1a71483a1",
+                "id": "e-7f44007f6f4d0883",
                 "sourceId": "readme",
                 "section": "Quick Start",
                 "line": 153,
@@ -4017,7 +4157,7 @@
                 "excerpt": "- OCR calls the model: ocr review, the /open-code-review:review command, and the open-code-review skill use OCR's own provider configuration, not your Claude Code Team/Pro subscription login."
               },
               {
-                "id": "e-43cb38f0d81dddb7",
+                "id": "e-7dfc07af0cc9f7d0",
                 "sourceId": "readme",
                 "section": "Documentation",
                 "line": 208,
@@ -4056,7 +4196,7 @@
                   "body": "문서 설명: - Claude Code — install a plugin with review slash commands",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-43cb38f0d81dddb7"
+                    "e-7dfc07af0cc9f7d0"
                   ],
                   "summaryKo": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다."
                 }
@@ -4067,7 +4207,7 @@
                   "body": "이 문서 경로의 언급: The interactive UI guides you through provider selection, API key entry, and model configuration, then automatically tests connectivity.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-fee3848d34375a4d"
+                    "e-7c1175cfa52911e3"
                   ],
                   "scope": "mentioned",
                   "path": " / How to Use / CLI / Quick Start",
@@ -4078,7 +4218,7 @@
                   "body": "이 문서 경로의 요구사항: - Operating system: Windows, macOS, or Linux.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7064c81dd55894cd"
+                    "e-b23bfd09391e4d6e"
                   ],
                   "scope": "required",
                   "path": " / How to Use / Prerequisites",
@@ -4089,7 +4229,7 @@
                   "body": "이 문서 경로의 언급: - OCR calls the model: ocr review, the /open-code-review:review command, and the open-code-review skill use OCR's own provider configuration, not your Claude Code Team/Pro subscription login.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-87ba31f1a71483a1"
+                    "e-7f44007f6f4d0883"
                   ],
                   "scope": "mentioned",
                   "path": " / How to Use / CLI / Quick Start",
@@ -4134,7 +4274,7 @@
                     "body": "이 문서 경로의 언급: The interactive UI guides you through provider selection, API key entry, and model configuration, then automatically tests connectivity.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-fee3848d34375a4d"
+                      "e-7c1175cfa52911e3"
                     ],
                     "scope": "mentioned",
                     "path": " / How to Use / CLI / Quick Start",
@@ -4145,7 +4285,7 @@
                     "body": "이 문서 경로의 요구사항: - Operating system: Windows, macOS, or Linux.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7064c81dd55894cd"
+                      "e-b23bfd09391e4d6e"
                     ],
                     "scope": "required",
                     "path": " / How to Use / Prerequisites",
@@ -4156,7 +4296,7 @@
                     "body": "이 문서 경로의 언급: - OCR calls the model: ocr review, the /open-code-review:review command, and the open-code-review skill use OCR's own provider configuration, not your Claude Code Team/Pro subscription login.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-87ba31f1a71483a1"
+                      "e-7f44007f6f4d0883"
                     ],
                     "scope": "mentioned",
                     "path": " / How to Use / CLI / Quick Start",
@@ -4169,7 +4309,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-43cb38f0d81dddb7"
+                "e-7dfc07af0cc9f7d0"
               ],
               "cautions": [],
               "core": [
@@ -4178,7 +4318,7 @@
                   "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-43cb38f0d81dddb7"
+                    "e-7dfc07af0cc9f7d0"
                   ]
                 }
               ]
@@ -4202,7 +4342,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "09245c00353c15e0d70d609636eaeef1c096a307",
+            "readmeSha": "14678eef5a9e6b854d74fcd7c0f19e0c347c6caa",
             "analysisReused": false
           }
         },
@@ -4211,8 +4351,8 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
-          "stars": 72990,
-          "periodStars": 4731,
+          "stars": 77771,
+          "periodStars": 4898,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -4526,31 +4666,31 @@
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
           "description": "Chrome DevTools for coding agents",
           "language": "TypeScript",
-          "stars": 58908,
-          "periodStars": 2268,
+          "stars": 59881,
+          "periodStars": 1061,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "bf7a24322afd111073fcdcde32ae68bf6a06af6aa4f28cb9fa7ebb50e391d591",
-            "sourceFingerprint": "993eaec6c21095341cc14f885268dcbcade9ac165e0cb2230bf394c374ed33a6",
+            "sourceFingerprint": "015b3c04ed7ea7b40e0c627351619a89e13b8828c7b77c2dcc2cfa83655eb417",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": [
                 {
                   "path": "docs/advanced-usage.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 },
                 {
                   "path": "docs/client-configurations.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 }
               ]
             },
@@ -4559,16 +4699,16 @@
                 "id": "readme",
                 "repository": "ChromeDevTools/chrome-devtools-mcp",
                 "path": "README.md",
-                "sha": "2dca1a052a314a7c2635fb9da68c96221441e380",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "sha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
               },
               {
                 "id": "doc-e8f077830705",
                 "repository": "ChromeDevTools/chrome-devtools-mcp",
                 "path": "docs/advanced-usage.md",
-                "sha": "e92eea144cd526b62b5fd8b2961da93e3206ecb4",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "sha": "16b3fffb369a5593c723fd0ac7387be6d7129e48",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/advanced-usage.md"
               },
               {
@@ -4576,7 +4716,7 @@
                 "repository": "ChromeDevTools/chrome-devtools-mcp",
                 "path": "docs/client-configurations.md",
                 "sha": "85b299fb523566aaf6e9520d3b24fcb071d3231f",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/client-configurations.md"
               }
             ],
@@ -4590,7 +4730,7 @@
                 "excerpt": "To install Chrome DevTools MCP with skills, add the marketplace registry in Claude Code:"
               },
               {
-                "id": "e-726fc0aab964cf2b",
+                "id": "e-4aa9d047ca42c54b",
                 "sourceId": "readme",
                 "section": "Install skills as a plugin",
                 "line": 130,
@@ -4598,7 +4738,7 @@
                 "excerpt": "- Claude Code: Run /plugin marketplace add ChromeDevTools/chrome-devtools-mcp, then /plugin install chrome-devtools-mcp@chrome-devtools-plugins."
               },
               {
-                "id": "e-132bd86ef3b08b0d",
+                "id": "e-3ffddfcc57264183",
                 "sourceId": "readme",
                 "section": "Chrome DevTools for agents",
                 "line": 1,
@@ -4606,7 +4746,7 @@
                 "excerpt": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser."
               },
               {
-                "id": "e-fa8db1275d7a77fb",
+                "id": "e-791d3cf3a2627d2e",
                 "sourceId": "readme",
                 "section": "Requirements",
                 "line": 62,
@@ -4614,7 +4754,7 @@
                 "excerpt": "- Node.js LTS version."
               },
               {
-                "id": "e-41da3c20fdccc961",
+                "id": "e-77785e3c2672561c",
                 "sourceId": "readme",
                 "section": "MCP Client configuration",
                 "line": 86,
@@ -4657,7 +4797,7 @@
                   "body": "이 문서 경로의 요구사항: - Node.js LTS version.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-fa8db1275d7a77fb"
+                    "e-791d3cf3a2627d2e"
                   ],
                   "scope": "required",
                   "path": " / Chrome DevTools for agents / Requirements",
@@ -4668,7 +4808,7 @@
                   "body": "이 문서 경로의 언급: Antigravity, Claude Code, Cursor, VS Code), please see our Client Configurations Guide.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-41da3c20fdccc961"
+                    "e-77785e3c2672561c"
                   ],
                   "scope": "mentioned",
                   "path": " / Chrome DevTools for agents / Getting started / MCP Client configuration",
@@ -4713,7 +4853,7 @@
                     "body": "이 문서 경로의 요구사항: - Node.js LTS version.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-fa8db1275d7a77fb"
+                      "e-791d3cf3a2627d2e"
                     ],
                     "scope": "required",
                     "path": " / Chrome DevTools for agents / Requirements",
@@ -4724,7 +4864,7 @@
                     "body": "이 문서 경로의 언급: Antigravity, Claude Code, Cursor, VS Code), please see our Client Configurations Guide.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-41da3c20fdccc961"
+                      "e-77785e3c2672561c"
                     ],
                     "scope": "mentioned",
                     "path": " / Chrome DevTools for agents / Getting started / MCP Client configuration",
@@ -4762,7 +4902,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "2dca1a052a314a7c2635fb9da68c96221441e380",
+            "readmeSha": "9f9a0ad37bb7b454e2ae14c0f253dfd8e66ce6d2",
             "analysisReused": false
           }
         },
@@ -4771,31 +4911,31 @@
           "url": "https://github.com/tradermonty/claude-trading-skills",
           "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
           "language": "Python",
-          "stars": 7848,
-          "periodStars": 2616,
+          "stars": 9142,
+          "periodStars": 1220,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "ddfeb5f837d10516d4607a9cadca24810e4b09522a8d4ac016db0a09caaecd8d",
-            "sourceFingerprint": "6ca61c0a9da5ba27bec0592bed38b76ae6be81c0929351583aa5cc82d107e3a1",
+            "sourceFingerprint": "d7a5aff61e979ff4157948efcbde1dd00f2e95fcefcd5de869f8d7b9495c14b7",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": [
                 {
                   "path": "docs/en/offline-quickstart.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 },
                 {
-                  "path": "workflows/README.md",
+                  "path": "docs/en/getting-started.md",
                   "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 }
               ]
             },
@@ -4804,8 +4944,8 @@
                 "id": "readme",
                 "repository": "tradermonty/claude-trading-skills",
                 "path": "README.md",
-                "sha": "a3c2d91c57fb18cbe5cdb5b2aaca5e34f44b63b8",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "sha": "197542cc6997989e9cb46292af1f0e4b61235379",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/README.md"
               },
               {
@@ -4813,21 +4953,21 @@
                 "repository": "tradermonty/claude-trading-skills",
                 "path": "docs/en/offline-quickstart.md",
                 "sha": "1e8cf08f30c1fb5b8b617571e6e92d4ea352b25d",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/docs/en/offline-quickstart.md"
               },
               {
-                "id": "doc-4d2cace23cf1",
+                "id": "doc-9cbce5aa4b6f",
                 "repository": "tradermonty/claude-trading-skills",
-                "path": "workflows/README.md",
-                "sha": "9603e37e91cccc08f0094244de05828a5196a6e7",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
-                "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/workflows/README.md"
+                "path": "docs/en/getting-started.md",
+                "sha": "6d74dead332ae9dd84067c4f97cfcdf674963989",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
+                "url": "https://github.com/tradermonty/claude-trading-skills/blob/main/docs/en/getting-started.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-d1c4c328b070e99c",
+                "id": "e-5819d73a6ab0001c",
                 "sourceId": "readme",
                 "section": "Claude Trading Skills",
                 "line": 1,
@@ -4835,7 +4975,7 @@
                 "excerpt": "Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors."
               },
               {
-                "id": "e-b2017b5b48d1668a",
+                "id": "e-502b2781ded15eec",
                 "sourceId": "readme",
                 "section": "Core Portfolio",
                 "line": 195,
@@ -4843,7 +4983,7 @@
                 "excerpt": "| Skill | Summary | Integrations | Role | Status | |---|---|---|---|---| | Portfolio Manager (portfolio-manager) | Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset allocation, risk metrics, individual stock positions, diversification, and generate rebalancing recommendations."
               },
               {
-                "id": "e-d2a8f80f474d6e9e",
+                "id": "e-5435b8660d87c363",
                 "sourceId": "readme",
                 "section": "See Example Outputs",
                 "line": 57,
@@ -4851,7 +4991,7 @@
                 "excerpt": "Select a preview to open the full-size SVG; on a phone, zoom after opening."
               },
               {
-                "id": "e-7f05b128c265c3b6",
+                "id": "e-9e03a75e41932894",
                 "sourceId": "readme",
                 "section": "Supported platforms",
                 "line": 132,
@@ -4859,7 +4999,7 @@
                 "excerpt": "The shared project environment supports Python 3.11 to 3.13 on Linux, Windows, and macOS."
               },
               {
-                "id": "e-53852fac6506f804",
+                "id": "e-641574c902eced5f",
                 "sourceId": "readme",
                 "section": "API Requirements",
                 "line": 406,
@@ -4867,7 +5007,7 @@
                 "excerpt": "Several skills require API keys for data access:"
               },
               {
-                "id": "e-32994c743498692c",
+                "id": "e-9f3b1a0b260a2652",
                 "sourceId": "readme",
                 "section": "Use with Claude Code (desktop or CLI)",
                 "line": 125,
@@ -4875,7 +5015,7 @@
                 "excerpt": "Edit a source folder if you want to customize a skill, then run python3 scripts/packageskills.py --skill before uploading to the web app."
               },
               {
-                "id": "e-36fb9de5acfd4f90",
+                "id": "e-2022eb2c885b49d0",
                 "sourceId": "readme",
                 "section": "Use with Claude Code (desktop or CLI)",
                 "line": 125,
@@ -4883,7 +5023,7 @@
                 "excerpt": "Copy the desired skill folder (e.g., backtest-expert) to ~/.claude/skills/ for personal use or .claude/skills/ inside a project (see the Claude Code setup guide)."
               },
               {
-                "id": "e-78222c4ddef95d59",
+                "id": "e-3e7f46ad22aa3d14",
                 "sourceId": "readme",
                 "section": "Core Skill Areas",
                 "line": 152,
@@ -4891,7 +5031,15 @@
                 "excerpt": "This repository contains skills across the following areas:"
               },
               {
-                "id": "e-6427eb2f56cebf56",
+                "id": "e-692f54c84ad31c44",
+                "sourceId": "doc-9cbce5aa4b6f",
+                "section": "Skill Not Loading",
+                "line": 221,
+                "kind": "prose",
+                "excerpt": "| Cause | Fix | |-------|-----| | name field in SKILL.md does not match the folder name | Verify that name in the YAML frontmatter exactly matches the skill folder name | | Skill folder placed in the wrong directory | Confirm the folder is inside Claude Code's Skills directory | | Top-level skills directory created after this session started | Restart Claude Code once. Changes inside an existing skills directory are detected automatically |"
+              },
+              {
+                "id": "e-d31eba817ec531ec",
                 "sourceId": "readme",
                 "section": "Claude Trading Skills",
                 "line": 1,
@@ -4903,7 +5051,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-d1c4c328b070e99c"
+                "e-5819d73a6ab0001c"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -4929,11 +5077,20 @@
               ],
               "findings": [
                 {
+                  "title": "스킬의 구성과 로딩",
+                  "body": "문서 설명: | Cause | Fix | |-------|-----| | name field in SKILL.md does not match the folder name | Verify that name in the YAML frontmatter exactly matches the skill folder name | | Skill folder placed in the wrong directory | Confirm the folder is inside Claude Code's Skills directory | | Top-level skills directory created after this session started | Restart Claude Code once. Changes inside an existing skills directory are detected automatically |",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-692f54c84ad31c44"
+                  ],
+                  "summaryKo": "작업별 지침·스크립트·자료를 스킬로 묶고 에이전트가 필요할 때 읽도록 합니다."
+                },
+                {
                   "title": "작업 절차와 검토 산출물",
                   "body": "문서 설명: The goal is not to outsource buy/sell decisions to AI. The goal is to structure market review, risk management, trade planning, journaling, and continuous improvement. It is open source because the workflows, checklists, and review habits behind better trading decisions can improve through shared practice.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-6427eb2f56cebf56"
+                    "e-d31eba817ec531ec"
                   ],
                   "summaryKo": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다."
                 }
@@ -4944,7 +5101,7 @@
                   "body": "이 문서 경로의 언급: Edit a source folder if you want to customize a skill, then run python3 scripts/packageskills.py --skill before uploading to the web app.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-32994c743498692c"
+                    "e-9f3b1a0b260a2652"
                   ],
                   "scope": "mentioned",
                   "path": " / Claude Trading Skills / Getting Started / Use with Claude Code (desktop or CLI)",
@@ -4955,7 +5112,7 @@
                   "body": "이 문서 경로의 요구사항: Several skills require API keys for data access:",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-53852fac6506f804"
+                    "e-641574c902eced5f"
                   ],
                   "scope": "required",
                   "path": " / Claude Trading Skills / API Requirements",
@@ -4966,7 +5123,7 @@
                   "body": "이 문서 경로의 언급: The shared project environment supports Python 3.11 to 3.13 on Linux, Windows, and macOS.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7f05b128c265c3b6"
+                    "e-9e03a75e41932894"
                   ],
                   "scope": "mentioned",
                   "path": " / Claude Trading Skills / Supported platforms",
@@ -4977,7 +5134,7 @@
                   "body": "이 문서 경로의 언급: Copy the desired skill folder (e.g., backtest-expert) to ~/.claude/skills/ for personal use or .claude/skills/ inside a project (see the Claude Code setup guide).",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-36fb9de5acfd4f90"
+                    "e-2022eb2c885b49d0"
                   ],
                   "scope": "mentioned",
                   "path": " / Claude Trading Skills / Getting Started / Use with Claude Code (desktop or CLI)",
@@ -4998,9 +5155,9 @@
                   "body": "스킬이 없는 경우와 연결한 경우에 같은 작업을 시켜 결과물의 절차와 품질을 비교하세요. 설치 성공과 실제 적용 여부를 나눠 확인하면 필요한 스킬만 선택하는 데 도움이 됩니다."
                 }
               ],
-              "verdict": "지침 설치 자체보다 단계별 검토 기록과 결과물이 남는지를 확인하세요. 추가 확인: 입력·출력.",
+              "verdict": "필요한 작업의 SKILL.md와 부속 자료를 함께 가져와 적용할 수 있는지 확인하세요. 추가 확인: 입력·출력.",
               "coverage": {
-                "findings": 1,
+                "findings": 2,
                 "conditions": 4,
                 "hasStart": true
               },
@@ -5011,7 +5168,7 @@
                   "body": "문서에서 설명한 목적: Claude Trading Skills is a Claude Skills-based trading workflow toolkit for time-constrained individual investors.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-d1c4c328b070e99c"
+                    "e-5819d73a6ab0001c"
                   ]
                 },
                 "inputs": [],
@@ -5022,7 +5179,7 @@
                     "body": "이 문서 경로의 언급: Edit a source folder if you want to customize a skill, then run python3 scripts/packageskills.py --skill before uploading to the web app.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-32994c743498692c"
+                      "e-9f3b1a0b260a2652"
                     ],
                     "scope": "mentioned",
                     "path": " / Claude Trading Skills / Getting Started / Use with Claude Code (desktop or CLI)",
@@ -5033,7 +5190,7 @@
                     "body": "이 문서 경로의 요구사항: Several skills require API keys for data access:",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-53852fac6506f804"
+                      "e-641574c902eced5f"
                     ],
                     "scope": "required",
                     "path": " / Claude Trading Skills / API Requirements",
@@ -5044,7 +5201,7 @@
                     "body": "이 문서 경로의 언급: The shared project environment supports Python 3.11 to 3.13 on Linux, Windows, and macOS.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7f05b128c265c3b6"
+                      "e-9e03a75e41932894"
                     ],
                     "scope": "mentioned",
                     "path": " / Claude Trading Skills / Supported platforms",
@@ -5055,7 +5212,7 @@
                     "body": "이 문서 경로의 언급: Copy the desired skill folder (e.g., backtest-expert) to ~/.claude/skills/ for personal use or .claude/skills/ inside a project (see the Claude Code setup guide).",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-36fb9de5acfd4f90"
+                      "e-2022eb2c885b49d0"
                     ],
                     "scope": "mentioned",
                     "path": " / Claude Trading Skills / Getting Started / Use with Claude Code (desktop or CLI)",
@@ -5068,16 +5225,24 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-6427eb2f56cebf56"
+                "e-692f54c84ad31c44"
               ],
               "cautions": [],
               "core": [
+                {
+                  "title": "스킬의 구성과 로딩",
+                  "body": "작업별 지침·스크립트·자료를 스킬로 묶고 에이전트가 필요할 때 읽도록 합니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-692f54c84ad31c44"
+                  ]
+                },
                 {
                   "title": "작업 절차와 검토 산출물",
                   "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-6427eb2f56cebf56"
+                    "e-d31eba817ec531ec"
                   ]
                 }
               ]
@@ -5101,7 +5266,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "a3c2d91c57fb18cbe5cdb5b2aaca5e34f44b63b8",
+            "readmeSha": "197542cc6997989e9cb46292af1f0e4b61235379",
             "analysisReused": false
           }
         },
@@ -5110,21 +5275,21 @@
           "url": "https://github.com/ag-ui-protocol/ag-ui",
           "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
           "language": "TypeScript",
-          "stars": 21262,
-          "periodStars": 3620,
+          "stars": 22209,
+          "periodStars": 1035,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
             "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "818d573767f5710df6aeb9d96fbdd1e435e0161758c8e9304f391346c657b51d",
             "sourceFingerprint": "3df08a9b594e0c314334d2dedf458db9e98150f656400c949ba9453d7d70c505",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": []
             },
             "sources": [
@@ -5373,7 +5538,8 @@
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
             "readmeSha": "511991757bea32ccb96348a311469f0fd345c88b",
-            "analysisReused": false
+            "analysisReused": true,
+            "stale": false
           }
         },
         {
@@ -5381,32 +5547,32 @@
           "url": "https://github.com/meta/astryx",
           "description": "An open source design system that's fully customizable and agent ready",
           "language": "TypeScript",
-          "stars": 32334,
-          "periodStars": 3626,
+          "stars": 33979,
+          "periodStars": 1803,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-29T07:42:39.055Z",
-            "analyzedAt": "2026-11-29T07:42:39.055Z",
-            "sourceCheckedAt": "2026-11-29T07:42:39.055Z",
+            "checkedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analysisInputFingerprint": "9c9a7e4f5b74a69415cdd589f2c5a204dcea12dcc3613958f1c1eac8ab393ac4",
             "sourceFingerprint": "b78c051e4c630fd4510e06b9b0f2f6b33863e0725c9a23e579c829dbb1a2482a",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-29T07:42:39.055Z",
+              "checkedAt": "2026-11-30T08:43:50.584Z",
               "links": [
                 {
                   "path": "packages/core/README.md",
                   "status": "available",
-                  "checkedAt": "2026-11-29T07:42:39.055Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 },
                 {
                   "path": "packages/cli/README.md",
                   "status": "unavailable",
                   "reason": "timeout",
-                  "checkedAt": "2026-11-29T07:42:39.055Z"
+                  "checkedAt": "2026-11-30T08:43:50.584Z"
                 }
               ]
             },
@@ -5416,7 +5582,7 @@
                 "repository": "meta/astryx",
                 "path": "README.md",
                 "sha": "8dbd1010e751f17398d4fdbb1139016669937900",
-                "fetchedAt": "2026-11-29T07:42:39.055Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/meta/astryx/blob/main/README.md"
               },
               {
@@ -5424,7 +5590,7 @@
                 "repository": "meta/astryx",
                 "path": "packages/core/README.md",
                 "sha": "6c83e15268ec000274d9cd5ed7086314d8227947",
-                "fetchedAt": "2026-11-29T07:42:39.055Z",
+                "fetchedAt": "2026-11-30T08:43:50.584Z",
                 "url": "https://github.com/meta/astryx/blob/main/packages/core/README.md"
               }
             ],
@@ -5677,189 +5843,6 @@
             "readmeSha": "8dbd1010e751f17398d4fdbb1139016669937900",
             "analysisReused": false
           }
-        },
-        {
-          "name": "pookjw/HermesEnabler",
-          "url": "https://github.com/pookjw/HermesEnabler",
-          "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-          "language": "Objective-C",
-          "stars": 2415,
-          "periodStars": 461,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analysisInputFingerprint": "652b0a9f112cde53bad816589d466e618dde60e82bbf5bc3b0c1199df6ff855e",
-            "sourceFingerprint": "a7c7dbe2b50d28d9d9ae1a75f29b2bff58b498130cf5ac0cf2bd40fdcb75298b",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-11-23T07:53:44.288Z",
-              "links": [
-                {
-                  "path": "README.vi.md",
-                  "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
-                },
-                {
-                  "path": "README.ko.md",
-                  "status": "available",
-                  "checkedAt": "2026-11-23T07:53:44.288Z"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "pookjw/HermesEnabler",
-                "path": "README.md",
-                "sha": "a19dddcc32054de2d64b64801b14eec72b2e8300",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
-                "url": "https://github.com/pookjw/HermesEnabler/blob/main/README.md"
-              },
-              {
-                "id": "doc-301d8c84eee3",
-                "repository": "pookjw/HermesEnabler",
-                "path": "README.vi.md",
-                "sha": "5c1c79b23db77ea9549b4c15ff57439e98597325",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
-                "url": "https://github.com/pookjw/HermesEnabler/blob/main/README.vi.md"
-              },
-              {
-                "id": "doc-86fa6921bceb",
-                "repository": "pookjw/HermesEnabler",
-                "path": "README.ko.md",
-                "sha": "24124259ed3adfbc58c5092c0c4930fe76b94fd2",
-                "fetchedAt": "2026-11-23T07:53:44.288Z",
-                "url": "https://github.com/pookjw/HermesEnabler/blob/main/README.ko.md"
-              }
-            ],
-            "evidence": [
-              {
-                "id": "e-8cd4d63849cc8d30",
-                "sourceId": "readme",
-                "section": "macOS",
-                "line": 12,
-                "kind": "prose",
-                "excerpt": "On macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode."
-              }
-            ],
-            "source": "https://github.com/pookjw/HermesEnabler#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "Installation",
-              "steps": [
-                "macOS",
-                "Install the IPA",
-                "Build with Xcode"
-              ],
-              "command": "",
-              "excerpt": "On macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode. Either way, the"
-            },
-            "article": {
-              "title": "pookjw/HermesEnabler · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [
-                {
-                  "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: On macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-8cd4d63849cc8d30"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / HermesEnabler 2 / Installation / macOS",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                }
-              ],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Installation” 절이 시작 지점입니다. 하위 항목으로 macOS, Install the IPA, Build with Xcode 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 1,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [
-                  {
-                    "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: On macOS you can install the prebuilt IPA with Sideloadly or build the app directly with Xcode.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-8cd4d63849cc8d30"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / HermesEnabler 2 / Installation / macOS",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  }
-                ],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "a19dddcc32054de2d64b64801b14eec72b2e8300",
-            "analysisReused": false
-          }
         }
       ],
       "synthesis": {
@@ -5874,7 +5857,7 @@
           "stale": 0,
           "inputs": 2,
           "outputs": 2,
-          "conditions": 10,
+          "conditions": 9,
           "inputsNotApplicable": 0,
           "outputsNotApplicable": 0,
           "inputEvidenceMissing": 8,
@@ -5968,7 +5951,7 @@
                     "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-43cb38f0d81dddb7"
+                      "e-7dfc07af0cc9f7d0"
                     ]
                   }
                 ],
@@ -5988,7 +5971,7 @@
                     "body": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-fee3848d34375a4d"
+                      "e-7c1175cfa52911e3"
                     ],
                     "scope": "mentioned",
                     "context": " / How to Use / CLI / Quick Start"
@@ -5998,7 +5981,7 @@
                     "body": "이 설치 경로에서는 운영체제별 실행 경로 (Windows, macOS, Linux) 조건을 요구합니다.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7064c81dd55894cd"
+                      "e-b23bfd09391e4d6e"
                     ],
                     "scope": "required",
                     "context": " / How to Use / Prerequisites"
@@ -6062,7 +6045,7 @@
                     "body": "이 설치 경로에서는 Node.js 조건을 요구합니다.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-fa8db1275d7a77fb"
+                      "e-791d3cf3a2627d2e"
                     ],
                     "scope": "required",
                     "context": " / Chrome DevTools for agents / Requirements"
@@ -6072,7 +6055,7 @@
                     "body": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-41da3c20fdccc961"
+                      "e-77785e3c2672561c"
                     ],
                     "scope": "mentioned",
                     "context": " / Chrome DevTools for agents / Getting started / MCP Client configuration"
@@ -6084,11 +6067,19 @@
                 "state": "ready",
                 "processing": [
                   {
+                    "title": "스킬의 구성과 로딩",
+                    "body": "작업별 지침·스크립트·자료를 스킬로 묶고 에이전트가 필요할 때 읽도록 합니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-692f54c84ad31c44"
+                    ]
+                  },
+                  {
                     "title": "작업 절차와 검토 산출물",
                     "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-6427eb2f56cebf56"
+                      "e-d31eba817ec531ec"
                     ]
                   }
                 ],
@@ -6108,7 +6099,7 @@
                     "body": "설치·시작 경로에서 python3 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-32994c743498692c"
+                      "e-9f3b1a0b260a2652"
                     ],
                     "scope": "mentioned",
                     "context": " / Claude Trading Skills / Getting Started / Use with Claude Code (desktop or CLI)"
@@ -6118,7 +6109,7 @@
                     "body": "이 설치 경로에서는 서비스 인증 조건을 요구합니다.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-53852fac6506f804"
+                      "e-641574c902eced5f"
                     ],
                     "scope": "required",
                     "context": " / Claude Trading Skills / API Requirements"
@@ -6309,7 +6300,7 @@
                       "body": "modern-web-guidance search에 질의를 전달하면 해당 질문과 맞는 가이드를 찾는 경로입니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-622256f29a452820"
+                        "e-1007ca975a995e9a"
                       ]
                     }
                   ],
@@ -6323,7 +6314,7 @@
                       "body": "retrieve로 가이드를 가져와 해당 API의 코드 패턴·주의점·대체 구현을 에이전트의 문맥에 넣습니다. 검색 결과 목록과 가이드 본문 조회를 구분합니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-1a7883dcec8f7836"
+                        "e-ae5b7c5b441bcdab"
                       ]
                     }
                   ],
@@ -6335,7 +6326,7 @@
                     "body": "추측 미리 읽기 같은 부가 기능은 구형 브라우저가 무시해도 되지만 대화상자 제어·네트워크 비콘 같은 핵심 동작은 별도 대체 경로가 필요하다고 설명합니다. 같은 호환성 전략을 모든 API에 적용하지 마세요.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-4c57b0b9a3e20ed4"
+                      "e-69e31e75e6f3575c"
                     ],
                     "context": "도입 시 주의점"
                   }
@@ -6368,7 +6359,7 @@
               {
                 "name": "GoogleChrome/modern-web-guidance-src",
                 "evidenceIds": [
-                  "e-20b4f98af414ade2"
+                  "e-6b2a7fe09baa0421"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -6376,7 +6367,7 @@
               {
                 "name": "alibaba/open-code-review",
                 "evidenceIds": [
-                  "e-87ba31f1a71483a1"
+                  "e-7f44007f6f4d0883"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -6392,7 +6383,7 @@
               {
                 "name": "ChromeDevTools/chrome-devtools-mcp",
                 "evidenceIds": [
-                  "e-41da3c20fdccc961"
+                  "e-77785e3c2672561c"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -6400,9 +6391,47 @@
               {
                 "name": "tradermonty/claude-trading-skills",
                 "evidenceIds": [
-                  "e-36fb9de5acfd4f90"
+                  "e-2022eb2c885b49d0"
                 ],
                 "scope": "mentioned",
+                "exampleOnly": false
+              }
+            ]
+          },
+          {
+            "kind": "condition",
+            "title": "서비스 인증",
+            "projects": [
+              {
+                "name": "alibaba/open-code-review",
+                "evidenceIds": [
+                  "e-7c1175cfa52911e3"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "mvanhorn/last30days-skill",
+                "evidenceIds": [
+                  "e-cb143cde82c610f2"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "tradermonty/claude-trading-skills",
+                "evidenceIds": [
+                  "e-641574c902eced5f"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              },
+              {
+                "name": "ag-ui-protocol/ag-ui",
+                "evidenceIds": [
+                  "e-b41326f7b6798450"
+                ],
+                "scope": "not-required",
                 "exampleOnly": false
               }
             ]
@@ -6422,7 +6451,7 @@
               {
                 "name": "alibaba/open-code-review",
                 "evidenceIds": [
-                  "e-7064c81dd55894cd"
+                  "e-b23bfd09391e4d6e"
                 ],
                 "scope": "required",
                 "exampleOnly": false
@@ -6438,55 +6467,9 @@
               {
                 "name": "tradermonty/claude-trading-skills",
                 "evidenceIds": [
-                  "e-7f05b128c265c3b6"
+                  "e-9e03a75e41932894"
                 ],
                 "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "pookjw/HermesEnabler",
-                "evidenceIds": [
-                  "e-8cd4d63849cc8d30"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              }
-            ]
-          },
-          {
-            "kind": "condition",
-            "title": "서비스 인증",
-            "projects": [
-              {
-                "name": "alibaba/open-code-review",
-                "evidenceIds": [
-                  "e-fee3848d34375a4d"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "mvanhorn/last30days-skill",
-                "evidenceIds": [
-                  "e-cb143cde82c610f2"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "tradermonty/claude-trading-skills",
-                "evidenceIds": [
-                  "e-53852fac6506f804"
-                ],
-                "scope": "required",
-                "exampleOnly": false
-              },
-              {
-                "name": "ag-ui-protocol/ag-ui",
-                "evidenceIds": [
-                  "e-b41326f7b6798450"
-                ],
-                "scope": "not-required",
                 "exampleOnly": false
               }
             ]
@@ -6498,7 +6481,7 @@
               {
                 "name": "GoogleChrome/modern-web-guidance-src",
                 "evidenceIds": [
-                  "e-16f24c86e8ec64bd"
+                  "e-ca9cdf0e8201702f"
                 ],
                 "scope": "required",
                 "exampleOnly": false
@@ -6506,7 +6489,7 @@
               {
                 "name": "ChromeDevTools/chrome-devtools-mcp",
                 "evidenceIds": [
-                  "e-fa8db1275d7a77fb"
+                  "e-791d3cf3a2627d2e"
                 ],
                 "scope": "required",
                 "exampleOnly": false
@@ -6536,7 +6519,7 @@
           },
           {
             "name": "google-labs-code/stitch-skills",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analyzedAt": "2026-11-23T07:53:44.288Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -6545,17 +6528,24 @@
           },
           {
             "name": "GoogleChrome/modern-web-guidance-src",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-37a46cf7d95b945c"
+              "e-5aa9e79d257a02b9"
             ]
           },
           {
+            "name": "n8n-io/nod",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "stale": false,
+            "classificationEvidenceIds": []
+          },
+          {
             "name": "alibaba/open-code-review",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-5de666f6acb0fe2c"
@@ -6572,8 +6562,8 @@
           },
           {
             "name": "ChromeDevTools/chrome-devtools-mcp",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-827d4a89a731e3a3"
@@ -6581,16 +6571,16 @@
           },
           {
             "name": "tradermonty/claude-trading-skills",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-d1c4c328b070e99c"
+              "e-5819d73a6ab0001c"
             ]
           },
           {
             "name": "ag-ui-protocol/ag-ui",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
             "analyzedAt": "2026-11-23T07:53:44.288Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -6599,22 +6589,15 @@
           },
           {
             "name": "meta/astryx",
-            "sourceCheckedAt": "2026-11-29T07:42:39.055Z",
-            "analyzedAt": "2026-11-29T07:42:39.055Z",
+            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
+            "analyzedAt": "2026-11-30T08:43:50.584Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-6478ce33cc148892"
             ]
-          },
-          {
-            "name": "pookjw/HermesEnabler",
-            "sourceCheckedAt": "2026-11-23T07:53:44.288Z",
-            "analyzedAt": "2026-11-23T07:53:44.288Z",
-            "stale": false,
-            "classificationEvidenceIds": []
           }
         ],
-        "generatedAt": "2026-11-29T07:42:39.055Z"
+        "generatedAt": "2026-11-30T08:43:50.584Z"
       }
     },
     "monthly": {
@@ -11900,6 +11883,20 @@
       "hash": "a5ae3d74ec39b705a1d8f35179ec9a067e35c42c0c3821e311f5b53009de8581",
       "status": "skipped-identical",
       "processedAt": "2026-11-29T07:42:39.055Z"
+    },
+    {
+      "issue": "daily:2026-11-30",
+      "period": "daily",
+      "hash": "a5ae3d74ec39b705a1d8f35179ec9a067e35c42c0c3821e311f5b53009de8581",
+      "status": "skipped-identical",
+      "processedAt": "2026-11-30T08:43:50.584Z"
+    },
+    {
+      "issue": "weekly:2026-11-30",
+      "period": "weekly",
+      "hash": "6c779c8a6833a27c749546f064b4a7db646e8a6bc3804e3881677044a04c14af",
+      "status": "published",
+      "processedAt": "2026-11-30T08:43:50.584Z"
     }
   ]
 }

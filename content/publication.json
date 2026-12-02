@@ -3,9 +3,9 @@
   "reports": {
     "daily": {
       "period": "daily",
-      "issue": "daily:2026-12-02",
-      "collectedAt": "2026-12-01T16:16:49.371Z",
-      "publishedAt": "2026-12-01T16:16:49.371Z",
+      "issue": "daily:2026-12-03",
+      "collectedAt": "2026-12-02T21:44:08.719Z",
+      "publishedAt": "2026-12-02T21:44:08.719Z",
       "title": "Today · AI 에이전트 스킬·다이어그램 제작 프로젝트 분석",
       "summary": "상위 10개 중 공식 문서 근거로 5개의 용도를 분류했습니다. AI 에이전트 스킬 2개, 다이어그램 제작 1개가 포함됩니다. 분류 미확정은 5개입니다.",
       "analysis": [
@@ -25,8 +25,8 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "stars": 31195,
-          "periodStars": 1590,
+          "stars": 33041,
+          "periodStars": 1593,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -426,8 +426,8 @@
           "url": "https://github.com/obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
           "language": "Shell",
-          "stars": 331467,
-          "periodStars": 1020,
+          "stars": 331355,
+          "periodStars": 975,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -656,8 +656,8 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "stars": 69256,
-          "periodStars": 617,
+          "stars": 69910,
+          "periodStars": 578,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1023,8 +1023,8 @@
           "url": "https://github.com/jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
-          "stars": 74174,
-          "periodStars": 696,
+          "stars": 74771,
+          "periodStars": 557,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1223,21 +1223,21 @@
           "url": "https://github.com/cursor/plugins",
           "description": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
-          "stars": 20777,
-          "periodStars": 231,
+          "stars": 21052,
+          "periodStars": 232,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-25T08:51:06.320Z",
-            "analyzedAt": "2026-11-25T08:51:06.320Z",
-            "sourceCheckedAt": "2026-11-25T08:51:06.320Z",
+            "checkedAt": "2026-12-02T21:44:08.719Z",
+            "analyzedAt": "2026-12-02T21:44:08.719Z",
+            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
             "analysisInputFingerprint": "26868314c625f9664cfba427fdcba82657837a867f1e85d4e2705e395fb7cbbd",
-            "sourceFingerprint": "4df836daf37e9be47d0c44b9c8af6b6fdcd08f95b2630fc68415eca2341992ec",
+            "sourceFingerprint": "fd6b5e07bd731782a0f639c207e248bb00fd327b1cdaa0ec25af31f25cfcbc6f",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-25T08:51:06.320Z",
+              "checkedAt": "2026-12-02T21:44:08.719Z",
               "links": []
             },
             "sources": [
@@ -1245,14 +1245,14 @@
                 "id": "readme",
                 "repository": "cursor/plugins",
                 "path": "README.md",
-                "sha": "c36b556df55731603d5b7ae31b08a65974bf55f0",
-                "fetchedAt": "2026-11-25T08:51:06.320Z",
+                "sha": "3d4a2ad1aa2a71b695dd34d71b62f94ac2a38364",
+                "fetchedAt": "2026-12-02T21:44:08.719Z",
                 "url": "https://github.com/cursor/plugins/blob/main/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-a5faca021cdabb08",
+                "id": "e-bff30850cc259da0",
                 "sourceId": "readme",
                 "section": "Plugins",
                 "line": 5,
@@ -1260,15 +1260,15 @@
                 "excerpt": "| | grok-voice | Grok Voice | Eric Zakariasson | Developer Tools | Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions."
               },
               {
-                "id": "e-21529dea6603e53c",
+                "id": "e-11a111ed8c97a424",
                 "sourceId": "readme",
                 "section": "Repository structure",
-                "line": 160,
+                "line": 164,
                 "kind": "prose",
                 "excerpt": "The root .cursor-plugin/marketplace.json lists all plugins, and each plugin has its own manifest:"
               },
               {
-                "id": "e-c07b8250475c4aaa",
+                "id": "e-4b65bc160dc30d2f",
                 "sourceId": "readme",
                 "section": "Plugins",
                 "line": 5,
@@ -1276,7 +1276,7 @@
                 "excerpt": "| | sabre-developer-hub | Sabre Developer Hub | Cursor | Integrations | Search and read Sabre Developer Hub documentation, OpenAPI specs, and Sabre-published agent skills for travel APIs, SDKs, and product collections."
               },
               {
-                "id": "e-1d41e1affd7ac83a",
+                "id": "e-42721e9e3b162ebb",
                 "sourceId": "readme",
                 "section": "Plugins",
                 "line": 5,
@@ -1284,15 +1284,15 @@
                 "excerpt": "| | thermos | Thermos | Cursor | Developer Tools | Thermo-nuclear branch review: deep security/correctness audits, harsh code-quality rubrics, parallel subagents, thermos orchestration, and optional merge-ready PR flows."
               },
               {
-                "id": "e-fff76f3ec91de7a2",
+                "id": "e-cd192705e95aaae4",
                 "sourceId": "readme",
                 "section": "Repository structure",
-                "line": 160,
+                "line": 164,
                 "kind": "prose",
                 "excerpt": "This is a multi-plugin marketplace repository."
               },
               {
-                "id": "e-d1a15e7de0a8a3fa",
+                "id": "e-b84112769e67fd85",
                 "sourceId": "readme",
                 "section": "Plugins",
                 "line": 5,
@@ -1304,7 +1304,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-a5faca021cdabb08"
+                "e-bff30850cc259da0"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -1326,7 +1326,7 @@
                   "body": "문서 설명: | | grok-voice | Grok Voice | Eric Zakariasson | Developer Tools | Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a5faca021cdabb08"
+                    "e-bff30850cc259da0"
                   ],
                   "summaryKo": "녹음된 음성을 텍스트로 옮기는 전사 기능을 다룹니다."
                 }
@@ -1361,7 +1361,7 @@
                     "body": "음성으로 변환할 텍스트를 입력으로 받는 흐름입니다. 원문: “| | grok-voice | Grok Voice | Eric Zakariasson | Developer Tools | Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.”",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-a5faca021cdabb08"
+                      "e-bff30850cc259da0"
                     ],
                     "exampleOnly": false,
                     "summaryKo": "음성으로 변환할 텍스트를 입력합니다."
@@ -1373,7 +1373,7 @@
                     "body": "텍스트나 음성 생성 작업의 결과로 음성을 다룹니다. 원문: “| | grok-voice | Grok Voice | Eric Zakariasson | Developer Tools | Add Grok voice to an app: realtime speech-to-speech, speech-to-text dictation, text-to-speech read-aloud, and a log-driven fix loop for voice sessions.”",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-a5faca021cdabb08"
+                      "e-bff30850cc259da0"
                     ],
                     "exampleOnly": false,
                     "summaryKo": "음성을 생성합니다."
@@ -1386,7 +1386,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-a5faca021cdabb08"
+                "e-bff30850cc259da0"
               ],
               "cautions": [],
               "core": [
@@ -1395,7 +1395,7 @@
                   "body": "녹음된 음성을 텍스트로 옮기는 전사 기능을 다룹니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-a5faca021cdabb08"
+                    "e-bff30850cc259da0"
                   ]
                 }
               ]
@@ -1420,7 +1420,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "c36b556df55731603d5b7ae31b08a65974bf55f0",
+            "readmeSha": "3d4a2ad1aa2a71b695dd34d71b62f94ac2a38364",
             "analysisReused": false
           }
         },
@@ -1429,8 +1429,8 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars": 214261,
-          "periodStars": 814,
+          "stars": 215310,
+          "periodStars": 842,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1637,8 +1637,8 @@
           "url": "https://github.com/nginx/nginx",
           "description": "The official NGINX Open Source repository.",
           "language": "C",
-          "stars": 34109,
-          "periodStars": 145,
+          "stars": 34252,
+          "periodStars": 130,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1794,8 +1794,8 @@
           "url": "https://github.com/openvinotoolkit/openvino",
           "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
           "language": "C++",
-          "stars": 13417,
-          "periodStars": 165,
+          "stars": 13597,
+          "periodStars": 157,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1929,28 +1929,28 @@
         {
           "name": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+          "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 76948,
-          "periodStars": 893,
+          "stars": 77822,
+          "periodStars": 807,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-30T08:43:50.584Z",
-            "analyzedAt": "2026-11-30T08:43:50.584Z",
-            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
-            "analysisInputFingerprint": "af2c2eaf535cecddd1871c5593ae7da55ce45387f36ba5f38010504fcaa84e98",
-            "sourceFingerprint": "9cb167116ea3a9606c3dfdc9d6699abb5ae4d0016379265552bc0b9b97354411",
+            "checkedAt": "2026-12-02T21:44:08.719Z",
+            "analyzedAt": "2026-12-02T21:44:08.719Z",
+            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
+            "analysisInputFingerprint": "167d07e6fe00a4089d91a1d2bd8cf5dec7a27575b3e32e92b6a6daba3bb92e5d",
+            "sourceFingerprint": "86cba7cc47ae3d8b08cfd1fcac1e065df6a45a1b3bb57b5432da9316fb051073",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-30T08:43:50.584Z",
+              "checkedAt": "2026-12-02T21:44:08.719Z",
               "links": [
                 {
                   "path": "skills/diagram-design/references/style-guide.md",
                   "status": "available",
-                  "checkedAt": "2026-11-30T08:43:50.584Z"
+                  "checkedAt": "2026-12-02T21:44:08.719Z"
                 }
               ]
             },
@@ -1959,8 +1959,8 @@
                 "id": "readme",
                 "repository": "cathrynlavery/diagram-design",
                 "path": "README.md",
-                "sha": "887ac6e6fa0c7874b203a917d012f9a4df867331",
-                "fetchedAt": "2026-11-30T08:43:50.584Z",
+                "sha": "38e482f8d0d22d3066a5f10ad632ef33536ef5af",
+                "fetchedAt": "2026-12-02T21:44:08.719Z",
                 "url": "https://github.com/cathrynlavery/diagram-design/blob/main/README.md"
               },
               {
@@ -1968,13 +1968,13 @@
                 "repository": "cathrynlavery/diagram-design",
                 "path": "skills/diagram-design/references/style-guide.md",
                 "sha": "4927c1197a0f30e35f52aa821dab307c6b5410bf",
-                "fetchedAt": "2026-11-30T08:43:50.584Z",
+                "fetchedAt": "2026-12-02T21:44:08.719Z",
                 "url": "https://github.com/cathrynlavery/diagram-design/blob/main/skills/diagram-design/references/style-guide.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-10527d2edb267fce",
+                "id": "e-34f3e1d5f6aa1e31",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -1982,7 +1982,7 @@
                 "excerpt": "Copilot installs the shared Diagram Design skill plus its doctor, export, import, and profile capabilities from the existing repository marketplace."
               },
               {
-                "id": "e-e5cdf3cc689f12ce",
+                "id": "e-08cf99db8a5a7495",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -1990,7 +1990,7 @@
                 "excerpt": "Likewise, uninstall a personal Cowork copy and reinstall Diagram Design from your organization's marketplace."
               },
               {
-                "id": "e-0c0ae912a47545d7",
+                "id": "e-843e3dca88beb562",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -1998,7 +1998,7 @@
                 "excerpt": "LittleMight, Cathryn Lavery's company, publishes the plugin directory listings; a listing under any other name is an unofficial copy."
               },
               {
-                "id": "e-87f49e07b5433752",
+                "id": "e-4ccbdc12f9a97e5a",
                 "sourceId": "readme",
                 "section": "README 도입부",
                 "line": 1,
@@ -2006,7 +2006,7 @@
                 "excerpt": "An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand."
               },
               {
-                "id": "e-288c0155cf10d473",
+                "id": "e-12722a14c74986eb",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2014,7 +2014,15 @@
                 "excerpt": "In Claude Code, the plugin marketplace gets you updates and the slash commands:"
               },
               {
-                "id": "e-7421943d91f4cc4b",
+                "id": "e-8cfd7f0b1d1af1b8",
+                "sourceId": "readme",
+                "section": "MCP server",
+                "line": 592,
+                "kind": "prose",
+                "excerpt": "The skill ships a small MCP server, so an app that speaks MCP can check and export a diagram as one of its own actions."
+              },
+              {
+                "id": "e-9630d0e18c195ddd",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2022,7 +2030,7 @@
                 "excerpt": "Pull merged updates with npx skills update diagram-design."
               },
               {
-                "id": "e-2eb2d91255e18370",
+                "id": "e-f70de983e1c2afd4",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2030,7 +2038,7 @@
                 "excerpt": "> One-time migration: an existing standalone npx skills add copy will not start following the Codex marketplace automatically. Remove that standalone copy, then use the Codex marketplace commands. Likewise, uninstall a personal Cowork copy and reinstall Diagram Design from your organization's marketplace. Future marketplace version bumps then flow through each client's native update path."
               },
               {
-                "id": "e-14229782400165d7",
+                "id": "e-1de9090455bfd151",
                 "sourceId": "readme",
                 "section": "Why I built it",
                 "line": 251,
@@ -2038,7 +2046,7 @@
                 "excerpt": "I wanted diagrams I actually liked for my blog posts on littlemight.com. Every time I needed one, whether an architecture sketch, a flowchart, or a pyramid of what matters most, I'd ask Claude and get back a generic rounded-box thing that looked nothing like the rest of the site. I'd either fight with Figma for 30 minutes or skip the diagram."
               },
               {
-                "id": "e-4264e58a59696ba4",
+                "id": "e-f3f2998f2cd6f7b2",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2046,7 +2054,7 @@
                 "excerpt": "Where symlinks are unavailable (Windows without Developer Mode) the CLI falls back to copies and reports which roots it copied."
               },
               {
-                "id": "e-a84d0b6ba2a6f130",
+                "id": "e-2b375aebb769facc",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 49,
@@ -2058,7 +2066,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-e5cdf3cc689f12ce"
+                "e-08cf99db8a5a7495"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -2088,7 +2096,7 @@
                   "body": "이 문서 경로의 언급: Where symlinks are unavailable (Windows without Developer Mode) the CLI falls back to copies and reports which roots it copied.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-4264e58a59696ba4"
+                    "e-f3f2998f2cd6f7b2"
                   ],
                   "scope": "mentioned",
                   "path": " / Install",
@@ -2099,7 +2107,7 @@
                   "body": "이 문서 경로의 언급: Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a84d0b6ba2a6f130"
+                    "e-2b375aebb769facc"
                   ],
                   "scope": "mentioned",
                   "path": " / Install",
@@ -2133,7 +2141,7 @@
                   "body": "문서가 명시한 해결 문제: I wanted diagrams I actually liked for my blog posts on littlemight.com. Every time I needed one, whether an architecture sketch, a flowchart, or a pyramid of what matters most, I'd ask Claude and get back a generic rounded-box thing that looked nothing like the rest of the site. I'd either fight with Figma for 30 minutes or skip the diagram.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-14229782400165d7"
+                    "e-1de9090455bfd151"
                   ],
                   "exampleOnly": false
                 },
@@ -2145,7 +2153,7 @@
                     "body": "이 문서 경로의 언급: Where symlinks are unavailable (Windows without Developer Mode) the CLI falls back to copies and reports which roots it copied.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-4264e58a59696ba4"
+                      "e-f3f2998f2cd6f7b2"
                     ],
                     "scope": "mentioned",
                     "path": " / Install",
@@ -2156,7 +2164,7 @@
                     "body": "이 문서 경로의 언급: Works with any host that reads Agent Skills, including Cursor, Claude Code, Codex, Qoder, GitHub Copilot, Gemini CLI, Cline, Windsurf and Amp:",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a84d0b6ba2a6f130"
+                      "e-2b375aebb769facc"
                     ],
                     "scope": "mentioned",
                     "path": " / Install",
@@ -2169,7 +2177,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-14229782400165d7"
+                "e-1de9090455bfd151"
               ],
               "cautions": [],
               "core": []
@@ -2194,7 +2202,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "887ac6e6fa0c7874b203a917d012f9a4df867331",
+            "readmeSha": "38e482f8d0d22d3066a5f10ad632ef33536ef5af",
             "analysisReused": false
           }
         },
@@ -2203,8 +2211,8 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
-          "stars": 78720,
-          "periodStars": 754,
+          "stars": 79506,
+          "periodStars": 691,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -2698,7 +2706,7 @@
                     "body": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-4264e58a59696ba4"
+                      "e-f3f2998f2cd6f7b2"
                     ],
                     "scope": "mentioned",
                     "context": " / Install"
@@ -2708,7 +2716,7 @@
                     "body": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a84d0b6ba2a6f130"
+                      "e-2b375aebb769facc"
                     ],
                     "scope": "mentioned",
                     "context": " / Install"
@@ -2790,7 +2798,7 @@
                     "body": "녹음된 음성을 텍스트로 옮기는 전사 기능을 다룹니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-a5faca021cdabb08"
+                      "e-bff30850cc259da0"
                     ]
                   }
                 ],
@@ -2802,7 +2810,7 @@
                       "body": "음성으로 변환할 텍스트를 입력합니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-a5faca021cdabb08"
+                        "e-bff30850cc259da0"
                       ]
                     }
                   ],
@@ -2816,7 +2824,7 @@
                       "body": "음성을 생성합니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-a5faca021cdabb08"
+                        "e-bff30850cc259da0"
                       ]
                     }
                   ],
@@ -2867,7 +2875,7 @@
               {
                 "name": "cathrynlavery/diagram-design",
                 "evidenceIds": [
-                  "e-4264e58a59696ba4"
+                  "e-f3f2998f2cd6f7b2"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2913,7 +2921,7 @@
               {
                 "name": "cathrynlavery/diagram-design",
                 "evidenceIds": [
-                  "e-a84d0b6ba2a6f130"
+                  "e-2b375aebb769facc"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -3026,11 +3034,11 @@
           },
           {
             "name": "cursor/plugins",
-            "sourceCheckedAt": "2026-11-25T08:51:06.320Z",
-            "analyzedAt": "2026-11-25T08:51:06.320Z",
+            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
+            "analyzedAt": "2026-12-02T21:44:08.719Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-a5faca021cdabb08"
+              "e-bff30850cc259da0"
             ]
           },
           {
@@ -3056,11 +3064,11 @@
           },
           {
             "name": "cathrynlavery/diagram-design",
-            "sourceCheckedAt": "2026-11-30T08:43:50.584Z",
-            "analyzedAt": "2026-11-30T08:43:50.584Z",
+            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
+            "analyzedAt": "2026-12-02T21:44:08.719Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-e5cdf3cc689f12ce"
+              "e-08cf99db8a5a7495"
             ]
           },
           {
@@ -3073,7 +3081,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-01T16:16:49.371Z"
+        "generatedAt": "2026-12-02T21:44:08.719Z"
       }
     },
     "weekly": {
@@ -5553,25 +5561,25 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-01T16:16:49.371Z",
-            "analyzedAt": "2026-12-01T16:16:49.371Z",
-            "sourceCheckedAt": "2026-12-01T16:16:49.371Z",
+            "checkedAt": "2026-12-02T21:44:08.719Z",
+            "analyzedAt": "2026-12-02T21:44:08.719Z",
+            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
             "analysisInputFingerprint": "9c9a7e4f5b74a69415cdd589f2c5a204dcea12dcc3613958f1c1eac8ab393ac4",
             "sourceFingerprint": "b78c051e4c630fd4510e06b9b0f2f6b33863e0725c9a23e579c829dbb1a2482a",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-01T16:16:49.371Z",
+              "checkedAt": "2026-12-02T21:44:08.719Z",
               "links": [
                 {
                   "path": "packages/core/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-01T16:16:49.371Z"
+                  "checkedAt": "2026-12-02T21:44:08.719Z"
                 },
                 {
                   "path": "packages/cli/README.md",
                   "status": "unavailable",
                   "reason": "timeout",
-                  "checkedAt": "2026-12-01T16:16:49.371Z"
+                  "checkedAt": "2026-12-02T21:44:08.719Z"
                 }
               ]
             },
@@ -5581,7 +5589,7 @@
                 "repository": "meta/astryx",
                 "path": "README.md",
                 "sha": "8dbd1010e751f17398d4fdbb1139016669937900",
-                "fetchedAt": "2026-12-01T16:16:49.371Z",
+                "fetchedAt": "2026-12-02T21:44:08.719Z",
                 "url": "https://github.com/meta/astryx/blob/main/README.md"
               },
               {
@@ -5589,7 +5597,7 @@
                 "repository": "meta/astryx",
                 "path": "packages/core/README.md",
                 "sha": "6c83e15268ec000274d9cd5ed7086314d8227947",
-                "fetchedAt": "2026-12-01T16:16:49.371Z",
+                "fetchedAt": "2026-12-02T21:44:08.719Z",
                 "url": "https://github.com/meta/astryx/blob/main/packages/core/README.md"
               }
             ],
@@ -6588,15 +6596,15 @@
           },
           {
             "name": "meta/astryx",
-            "sourceCheckedAt": "2026-12-01T16:16:49.371Z",
-            "analyzedAt": "2026-12-01T16:16:49.371Z",
+            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
+            "analyzedAt": "2026-12-02T21:44:08.719Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-6478ce33cc148892"
             ]
           }
         ],
-        "generatedAt": "2026-12-01T16:16:49.371Z"
+        "generatedAt": "2026-12-02T21:44:08.719Z"
       }
     },
     "monthly": {
@@ -11379,6 +11387,13 @@
       "hash": "f386c2941c88d7c489affe86ddf634c1509f595100cf1ebb95c35a7360ac3429",
       "status": "published",
       "processedAt": "2026-12-01T16:16:49.371Z"
+    },
+    {
+      "issue": "daily:2026-12-03",
+      "period": "daily",
+      "hash": "38868811095e025a42648e55d785415a2bddd44df868fec847898363d13c2d98",
+      "status": "published",
+      "processedAt": "2026-12-02T21:44:08.719Z"
     }
   ]
 }

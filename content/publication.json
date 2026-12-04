@@ -3,9 +3,9 @@
   "reports": {
     "daily": {
       "period": "daily",
-      "issue": "daily:2026-12-03",
-      "collectedAt": "2026-12-02T21:44:08.719Z",
-      "publishedAt": "2026-12-02T21:44:08.719Z",
+      "issue": "daily:2026-12-04",
+      "collectedAt": "2026-12-04T01:14:06.181Z",
+      "publishedAt": "2026-12-04T01:14:06.181Z",
       "title": "Today · AI 에이전트 스킬·다이어그램 제작 프로젝트 분석",
       "summary": "상위 10개 중 공식 문서 근거로 5개의 용도를 분류했습니다. AI 에이전트 스킬 2개, 다이어그램 제작 1개가 포함됩니다. 분류 미확정은 5개입니다.",
       "analysis": [
@@ -25,31 +25,31 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "stars": 33041,
-          "periodStars": 1593,
+          "stars": 34479,
+          "periodStars": 1422,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-26T08:37:18.991Z",
-            "analyzedAt": "2026-11-26T08:37:18.991Z",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analysisInputFingerprint": "550c29b853a0ebd4d2da4dbb836e4176c595f474ad426aed8e866773c2cdadb4",
-            "sourceFingerprint": "95c9f3006e428298c8bd2c59b7c55d26e7b3e89b09679f695810c311d75cc741",
+            "sourceFingerprint": "aa823fbd5c4b2aaaa584ba30ab6c809d32e464757aa5f16f3fb3b5d8c861c6f7",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-26T08:37:18.991Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": [
                 {
                   "path": "INSTALL.md",
                   "status": "available",
-                  "checkedAt": "2026-11-26T08:37:18.991Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 },
                 {
                   "path": "USAGE.md",
                   "status": "available",
-                  "checkedAt": "2026-11-26T08:37:18.991Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 }
               ]
             },
@@ -58,8 +58,8 @@
                 "id": "readme",
                 "repository": "elementalsouls/Claude-BugHunter",
                 "path": "README.md",
-                "sha": "f5c32600baa3e9f56cd4a8bae45d01b8d8978c96",
-                "fetchedAt": "2026-11-26T08:37:18.991Z",
+                "sha": "c4313846434d4714e73c964a075f107c20d97c12",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/README.md"
               },
               {
@@ -67,7 +67,7 @@
                 "repository": "elementalsouls/Claude-BugHunter",
                 "path": "INSTALL.md",
                 "sha": "82c93c5e5c02cf052f6a993f16c0b5ce3b70c846",
-                "fetchedAt": "2026-11-26T08:37:18.991Z",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/INSTALL.md"
               },
               {
@@ -75,13 +75,13 @@
                 "repository": "elementalsouls/Claude-BugHunter",
                 "path": "USAGE.md",
                 "sha": "63b6642ad1581c035c10ec5ef16198ce5a5b9c6f",
-                "fetchedAt": "2026-11-26T08:37:18.991Z",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/elementalsouls/Claude-BugHunter/blob/main/USAGE.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-b03e572752c6d90b",
+                "id": "e-27851c27c384e17e",
                 "sourceId": "readme",
                 "section": "Quickstart",
                 "line": 45,
@@ -89,7 +89,7 @@
                 "excerpt": "All 85 skills + 16 commands load namespaced under claude-bughunter: and update when you bump the plugin version — no files copied into ~/.claude/."
               },
               {
-                "id": "e-2824e85150794df2",
+                "id": "e-02903a49b2987bfc",
                 "sourceId": "readme",
                 "section": "Runs on multiple agent harnesses",
                 "line": 107,
@@ -97,7 +97,7 @@
                 "excerpt": "Runs on multiple agent harnesses"
               },
               {
-                "id": "e-b8483d2c6f75fe20",
+                "id": "e-f269ef97f02245a8",
                 "sourceId": "readme",
                 "section": "Runs on multiple agent harnesses",
                 "line": 107,
@@ -113,12 +113,12 @@
                 "excerpt": "Slash commands, the plugin marketplace, and the /hunt engine are Claude-Code-only; other harnesses get the skill knowledge + Burp MCP."
               },
               {
-                "id": "e-f1c3dbc1c57b57eb",
+                "id": "e-ce17fa163e21bc7a",
                 "sourceId": "readme",
                 "section": "claude-bughunter",
                 "line": 3,
                 "kind": "prose",
-                "excerpt": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (433 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com)."
+                "excerpt": "> A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com)."
               },
               {
                 "id": "e-b3aa93c9e56ea9b3",
@@ -137,7 +137,7 @@
                 "excerpt": "You need both keys (console.anthropic.com/billing for the API key) to run the generator."
               },
               {
-                "id": "e-f74c1918c1a5833a",
+                "id": "e-27b97ff068b15ea0",
                 "sourceId": "readme",
                 "section": "What is this?",
                 "line": 30,
@@ -145,7 +145,7 @@
                 "excerpt": "claude-bughunter is a drop-in skill bundle for the Claude Code skills system. Install once and Claude Code stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope."
               },
               {
-                "id": "e-a18c9f7da2485ea7",
+                "id": "e-d1a7324c71b34549",
                 "sourceId": "readme",
                 "section": "Why your model switched mid-session",
                 "line": 213,
@@ -153,7 +153,7 @@
                 "excerpt": "Separate from refusals, and easy to miss. On Opus 5, a narrow set of higher-risk cyber requests — Anthropic names exploit generation, binary-based vulnerability scanning and penetration testing — fall back to Opus 4.8 rather than being refused. You get a notice and the response is labelled with the model that answered, but in a long agentic run that is easy to scroll past, so it can look like Opus 5 quietly got worse. See why Claude switched models."
               },
               {
-                "id": "e-8da3cc095cecfe8f",
+                "id": "e-fcd095e896edc9e9",
                 "sourceId": "readme",
                 "section": "Quickstart",
                 "line": 45,
@@ -169,7 +169,7 @@
                 "excerpt": "| Browse the target through Burp first to populate history | | Python build errors during step 5 | Using system Python 3.9 | macOS: use Homebrew Python 3.12 (/opt/homebrew/bin/python3.12 -m venv .venv); Windows: use the official python.org installer or py -3.12 -m venv .venv"
               },
               {
-                "id": "e-c11113a91db3ab6a",
+                "id": "e-a553887ea7239129",
                 "sourceId": "readme",
                 "section": "Quickstart",
                 "line": 45,
@@ -189,7 +189,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-b03e572752c6d90b"
+                "e-27851c27c384e17e"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -213,10 +213,10 @@
               "findings": [
                 {
                   "title": "작업 절차와 검토 산출물",
-                  "body": "문서 설명: > A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (433 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).",
+                  "body": "문서 설명: > A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure attack matrices · engagement-folder scaffolding · Burp MCP integration · battle-tested across authorized red-team and bug-hunting engagements, plus public training platforms (DVWA, OWASP Juice Shop, Hacker101, testphp.vulnweb.com).",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f1c3dbc1c57b57eb"
+                    "e-ce17fa163e21bc7a"
                   ],
                   "summaryKo": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다."
                 }
@@ -249,7 +249,7 @@
                   "body": "이 문서 경로의 언급: Both copy the skills + commands into ~/.claude/ (macOS/Linux) or %USERPROFILE%\\.claude\\ (Windows) and wire the hunt engagement scaffolder.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-8da3cc095cecfe8f"
+                    "e-fcd095e896edc9e9"
                   ],
                   "scope": "mentioned",
                   "path": " / claude-bughunter / Quickstart",
@@ -271,7 +271,7 @@
                   "body": "이 문서 경로의 언급: Option A — install as a Claude Code plugin (recommended).",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-c11113a91db3ab6a"
+                    "e-a553887ea7239129"
                   ],
                   "scope": "mentioned",
                   "path": " / claude-bughunter / Quickstart",
@@ -305,7 +305,7 @@
                   "body": "문서가 명시한 해결 문제: Separate from refusals, and easy to miss. On Opus 5, a narrow set of higher-risk cyber requests — Anthropic names exploit generation, binary-based vulnerability scanning and penetration testing — fall back to Opus 4.8 rather than being refused. You get a notice and the response is labelled with the model that answered, but in a long agentic run that is easy to scroll past, so it can look like Opus 5 quietly got worse. See why Claude switched models.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a18c9f7da2485ea7"
+                    "e-d1a7324c71b34549"
                   ],
                   "exampleOnly": false
                 },
@@ -350,7 +350,7 @@
                     "body": "이 문서 경로의 언급: Both copy the skills + commands into ~/.claude/ (macOS/Linux) or %USERPROFILE%\\.claude\\ (Windows) and wire the hunt engagement scaffolder.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-8da3cc095cecfe8f"
+                      "e-fcd095e896edc9e9"
                     ],
                     "scope": "mentioned",
                     "path": " / claude-bughunter / Quickstart",
@@ -372,7 +372,7 @@
                     "body": "이 문서 경로의 언급: Option A — install as a Claude Code plugin (recommended).",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c11113a91db3ab6a"
+                      "e-a553887ea7239129"
                     ],
                     "scope": "mentioned",
                     "path": " / claude-bughunter / Quickstart",
@@ -385,7 +385,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-f1c3dbc1c57b57eb"
+                "e-ce17fa163e21bc7a"
               ],
               "cautions": [],
               "core": [
@@ -394,7 +394,7 @@
                   "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-f1c3dbc1c57b57eb"
+                    "e-ce17fa163e21bc7a"
                   ]
                 }
               ]
@@ -417,7 +417,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "f5c32600baa3e9f56cd4a8bae45d01b8d8978c96",
+            "readmeSha": "c4313846434d4714e73c964a075f107c20d97c12",
             "analysisReused": false
           }
         },
@@ -426,8 +426,8 @@
           "url": "https://github.com/obra/superpowers",
           "description": "An agentic skills framework & software development methodology that works.",
           "language": "Shell",
-          "stars": 331355,
-          "periodStars": 975,
+          "stars": 332268,
+          "periodStars": 904,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -656,31 +656,31 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "stars": 69910,
-          "periodStars": 578,
+          "stars": 70559,
+          "periodStars": 585,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-26T08:37:18.991Z",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
             "analyzedAt": "2026-11-19T07:39:05.372Z",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analysisInputFingerprint": "fe92a999e528b6e795ed09ed6b202d48984dc805676a596ec9f05022cace3432",
             "sourceFingerprint": "b9a55c7f190e29db2b56bb84c6a42fc91b4f47c58745d639b8df0998f22a767d",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-26T08:37:18.991Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": [
                 {
                   "path": "cli-anything-plugin/QUICKSTART.md",
                   "status": "available",
-                  "checkedAt": "2026-11-26T08:37:18.991Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 },
                 {
                   "path": "README_CN.md",
                   "status": "available",
-                  "checkedAt": "2026-11-26T08:37:18.991Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 }
               ]
             },
@@ -1023,8 +1023,8 @@
           "url": "https://github.com/jingyaogong/minimind",
           "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
           "language": "Python",
-          "stars": 74771,
-          "periodStars": 557,
+          "stars": 75290,
+          "periodStars": 513,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1223,8 +1223,8 @@
           "url": "https://github.com/cursor/plugins",
           "description": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
-          "stars": 21052,
-          "periodStars": 232,
+          "stars": 21378,
+          "periodStars": 290,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1429,8 +1429,8 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars": 215310,
-          "periodStars": 842,
+          "stars": 216269,
+          "periodStars": 966,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1637,8 +1637,8 @@
           "url": "https://github.com/nginx/nginx",
           "description": "The official NGINX Open Source repository.",
           "language": "C",
-          "stars": 34252,
-          "periodStars": 130,
+          "stars": 34358,
+          "periodStars": 119,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1794,8 +1794,8 @@
           "url": "https://github.com/openvinotoolkit/openvino",
           "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
           "language": "C++",
-          "stars": 13597,
-          "periodStars": 157,
+          "stars": 13745,
+          "periodStars": 126,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1931,8 +1931,8 @@
           "url": "https://github.com/cathrynlavery/diagram-design",
           "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
           "language": "HTML",
-          "stars": 77822,
-          "periodStars": 807,
+          "stars": 78589,
+          "periodStars": 759,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -2209,33 +2209,33 @@
         {
           "name": "mvanhorn/last30days-skill",
           "url": "https://github.com/mvanhorn/last30days-skill",
-          "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "stars": 79506,
-          "periodStars": 691,
+          "stars": 80236,
+          "periodStars": 689,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-01T16:16:49.371Z",
-            "analyzedAt": "2026-12-01T16:16:49.371Z",
-            "sourceCheckedAt": "2026-12-01T16:16:49.371Z",
-            "analysisInputFingerprint": "cb8cc2a0994de4c93d11ff8c10e8aa38aae34e5d205d5d0d12e6b3f62cd4f3ae",
-            "sourceFingerprint": "dc4796e4c8c786fe0ee413efb4a53340a6c54c61b3cc7fe2f39b7ffcf6056dcb",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
+            "analysisInputFingerprint": "6b9e91d6584a63530c12ef41619c697743082c9eed52ccd22a7c0a1f1b670373",
+            "sourceFingerprint": "d01c712c35603326df910211b63c34630876a096db5c83962a7ef450520f9147",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-01T16:16:49.371Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": [
                 {
                   "path": "README.fr.md",
                   "status": "available",
-                  "checkedAt": "2026-12-01T16:16:49.371Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 },
                 {
                   "path": "README.de.md",
                   "status": "available",
-                  "checkedAt": "2026-12-01T16:16:49.371Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 }
               ]
             },
@@ -2244,30 +2244,30 @@
                 "id": "readme",
                 "repository": "mvanhorn/last30days-skill",
                 "path": "README.md",
-                "sha": "d4f80d70d522f3800777bc2e30ba420f9ba98ef1",
-                "fetchedAt": "2026-12-01T16:16:49.371Z",
+                "sha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/mvanhorn/last30days-skill/blob/main/README.md"
               },
               {
                 "id": "doc-167f176fa7de",
                 "repository": "mvanhorn/last30days-skill",
                 "path": "README.fr.md",
-                "sha": "af61e2e7ab282442847d6b021ffd4f0348e48bf6",
-                "fetchedAt": "2026-12-01T16:16:49.371Z",
+                "sha": "0a8687758777275c5b8b1049a3326a248553af94",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/mvanhorn/last30days-skill/blob/main/README.fr.md"
               },
               {
                 "id": "doc-cf91861605ec",
                 "repository": "mvanhorn/last30days-skill",
                 "path": "README.de.md",
-                "sha": "e2b5a7cd0866889f7b5a981609bca283c28cc433",
-                "fetchedAt": "2026-12-01T16:16:49.371Z",
+                "sha": "4d14acdfd665acbca5c339ce7a2edc45e73f1ab1",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/mvanhorn/last30days-skill/blob/main/README.de.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-592064a3e72b69b4",
+                "id": "e-75753fc634fa0c1c",
                 "sourceId": "readme",
                 "section": "/last30days",
                 "line": 1,
@@ -2275,7 +2275,7 @@
                 "excerpt": "Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts:"
               },
               {
-                "id": "e-f05b09233b92235e",
+                "id": "e-26636dd56da3252e",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 145,
@@ -2283,7 +2283,7 @@
                 "excerpt": "| Surface | Install | Updates | |---------|---------|---------| | Claude Code (recommended) | /plugin marketplace add mvanhorn/last30days-skill | Auto via marketplace, or claude plugin update last30days@last30days-skill | | Grok (xAI Build CLI) | grok plugin marketplace add mvanhorn/last30days-skill then grok plugin install last30days | grok plugin update last30days | | Grok Bot | Add it from the Grok Bot marketplace | Managed by the marketplace | | Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts | npx skills add"
               },
               {
-                "id": "e-7c019117a0afd0eb",
+                "id": "e-0171179dedc479ef",
                 "sourceId": "readme",
                 "section": "Sources, scored by the people",
                 "line": 67,
@@ -2291,7 +2291,7 @@
                 "excerpt": "Requested explicitly with --search xhs when a logged-in x-mcp browser plugin or xiaohongshu-mcp service is running locally."
               },
               {
-                "id": "e-3c553c65baf27188",
+                "id": "e-5f5e3a109c7d86df",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 145,
@@ -2299,7 +2299,7 @@
                 "excerpt": "it from the Grok Bot marketplace | Managed by the marketplace | | Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts | npx skills add mvanhorn/last30days-skill -g | npx skills update last30days -g | | claude.ai (web) | Download last30days.skill and upload via claude.ai > Customize > Skills > + > Create skill > Upload a skill | Re-download and re-upload | | Claude Desktop | Download the .mcpb for your platform and drag into Settings > Extensions | Re-download and drag the new bundle in | | OpenClaw | clawhub install last30days-official"
               },
               {
-                "id": "e-240fbfc69fafdeb2",
+                "id": "e-9ed0ff4d2456c8ca",
                 "sourceId": "readme",
                 "section": "Why this exists",
                 "line": 59,
@@ -2307,7 +2307,7 @@
                 "excerpt": "I built it to keep up in AI. Everything changes every day and the Reddit and X nerds are always on top of it first. I needed better prompts, and the training data was always months behind what the community had already figured out."
               },
               {
-                "id": "e-716c3788bce57420",
+                "id": "e-34e6b1f8e24aa564",
                 "sourceId": "readme",
                 "section": "Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills hosts",
                 "line": 194,
@@ -2315,7 +2315,7 @@
                 "excerpt": "To inspect what a run would read and write without starting research, run the bundled scripts/last30days.py --preflight from the loaded skill directory; in a source checkout, the equivalent command is python3 skills/last30days/scripts/last30days.py --preflight."
               },
               {
-                "id": "e-4d18eb185222af9c",
+                "id": "e-d6d774b5529ae075",
                 "sourceId": "readme",
                 "section": "Claude Desktop",
                 "line": 241,
@@ -2323,7 +2323,7 @@
                 "excerpt": "When prompted, paste API keys for the sources you want to enable."
               },
               {
-                "id": "e-d964bf838fa4bdef",
+                "id": "e-eb20301c0aa75fa6",
                 "sourceId": "readme",
                 "section": "Claude Desktop",
                 "line": 241,
@@ -2335,7 +2335,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-592064a3e72b69b4"
+                "e-75753fc634fa0c1c"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -2367,7 +2367,7 @@
                   "body": "이 문서 경로의 언급: To inspect what a run would read and write without starting research, run the bundled scripts/last30days.py --preflight from the loaded skill directory; in a source checkout, the equivalent command is python3 skills/last30days/scripts/last30days.py --preflight.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-716c3788bce57420"
+                    "e-34e6b1f8e24aa564"
                   ],
                   "scope": "mentioned",
                   "path": " / /last30days / Install / Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills hosts",
@@ -2378,7 +2378,7 @@
                   "body": "이 문서 경로의 언급: When prompted, paste API keys for the sources you want to enable.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-4d18eb185222af9c"
+                    "e-d6d774b5529ae075"
                   ],
                   "scope": "mentioned",
                   "path": " / /last30days / Install / Claude Desktop",
@@ -2389,7 +2389,7 @@
                   "body": "이 문서 경로의 언급: - macOS Apple Silicon: last30days-pp-mcp-darwin-arm64.mcpb",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-d964bf838fa4bdef"
+                    "e-eb20301c0aa75fa6"
                   ],
                   "scope": "mentioned",
                   "path": " / /last30days / Install / Claude Desktop",
@@ -2400,7 +2400,7 @@
                   "body": "이 문서 경로의 언급: | Surface | Install | Updates | |---------|---------|---------| | Claude Code (recommended) | /plugin marketplace add mvanhorn/last30days-skill | Auto via marketplace, or claude plugin update last30days@last30days-skill | | Grok (xAI Build CLI) | grok plugin marketplace add mvanhorn/last30days-skill then grok plugin install last30days | grok plugin update last30days | | Grok Bot | Add it from the Grok Bot marketplace | Managed by the marketplace | | Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts | npx skills add",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f05b09233b92235e"
+                    "e-26636dd56da3252e"
                   ],
                   "scope": "mentioned",
                   "path": " / /last30days / Install",
@@ -2434,7 +2434,7 @@
                   "body": "문서가 명시한 해결 문제: I built it to keep up in AI. Everything changes every day and the Reddit and X nerds are always on top of it first. I needed better prompts, and the training data was always months behind what the community had already figured out.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-240fbfc69fafdeb2"
+                    "e-9ed0ff4d2456c8ca"
                   ],
                   "exampleOnly": false
                 },
@@ -2446,7 +2446,7 @@
                     "body": "이 문서 경로의 언급: To inspect what a run would read and write without starting research, run the bundled scripts/last30days.py --preflight from the loaded skill directory; in a source checkout, the equivalent command is python3 skills/last30days/scripts/last30days.py --preflight.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-716c3788bce57420"
+                      "e-34e6b1f8e24aa564"
                     ],
                     "scope": "mentioned",
                     "path": " / /last30days / Install / Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills hosts",
@@ -2457,7 +2457,7 @@
                     "body": "이 문서 경로의 언급: When prompted, paste API keys for the sources you want to enable.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-4d18eb185222af9c"
+                      "e-d6d774b5529ae075"
                     ],
                     "scope": "mentioned",
                     "path": " / /last30days / Install / Claude Desktop",
@@ -2468,7 +2468,7 @@
                     "body": "이 문서 경로의 언급: - macOS Apple Silicon: last30days-pp-mcp-darwin-arm64.mcpb",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-d964bf838fa4bdef"
+                      "e-eb20301c0aa75fa6"
                     ],
                     "scope": "mentioned",
                     "path": " / /last30days / Install / Claude Desktop",
@@ -2479,7 +2479,7 @@
                     "body": "이 문서 경로의 언급: | Surface | Install | Updates | |---------|---------|---------| | Claude Code (recommended) | /plugin marketplace add mvanhorn/last30days-skill | Auto via marketplace, or claude plugin update last30days@last30days-skill | | Grok (xAI Build CLI) | grok plugin marketplace add mvanhorn/last30days-skill then grok plugin install last30days | grok plugin update last30days | | Grok Bot | Add it from the Grok Bot marketplace | Managed by the marketplace | | Codex, Cursor, Copilot, Gemini CLI, or any of 50+ Agent Skills hosts | npx skills add",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f05b09233b92235e"
+                      "e-26636dd56da3252e"
                     ],
                     "scope": "mentioned",
                     "path": " / /last30days / Install",
@@ -2492,7 +2492,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-240fbfc69fafdeb2"
+                "e-9ed0ff4d2456c8ca"
               ],
               "cautions": [],
               "core": []
@@ -2517,7 +2517,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "d4f80d70d522f3800777bc2e30ba420f9ba98ef1",
+            "readmeSha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
             "analysisReused": false
           }
         }
@@ -2597,7 +2597,7 @@
                     "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-f1c3dbc1c57b57eb"
+                      "e-ce17fa163e21bc7a"
                     ]
                   }
                 ],
@@ -2663,7 +2663,7 @@
                     "body": "설치·시작 경로에서 python3 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-716c3788bce57420"
+                      "e-34e6b1f8e24aa564"
                     ],
                     "scope": "mentioned",
                     "context": " / /last30days / Install / Codex, Cursor, Copilot, Gemini CLI, and other Agent Skills hosts"
@@ -2673,7 +2673,7 @@
                     "body": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-4d18eb185222af9c"
+                      "e-d6d774b5529ae075"
                     ],
                     "scope": "mentioned",
                     "context": " / /last30days / Install / Claude Desktop"
@@ -2843,7 +2843,7 @@
               {
                 "name": "elementalsouls/Claude-BugHunter",
                 "evidenceIds": [
-                  "e-8da3cc095cecfe8f"
+                  "e-fcd095e896edc9e9"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2883,7 +2883,7 @@
               {
                 "name": "mvanhorn/last30days-skill",
                 "evidenceIds": [
-                  "e-d964bf838fa4bdef"
+                  "e-eb20301c0aa75fa6"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2897,7 +2897,7 @@
               {
                 "name": "elementalsouls/Claude-BugHunter",
                 "evidenceIds": [
-                  "e-c11113a91db3ab6a"
+                  "e-a553887ea7239129"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2929,7 +2929,7 @@
               {
                 "name": "mvanhorn/last30days-skill",
                 "evidenceIds": [
-                  "e-f05b09233b92235e"
+                  "e-26636dd56da3252e"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2967,7 +2967,7 @@
               {
                 "name": "mvanhorn/last30days-skill",
                 "evidenceIds": [
-                  "e-716c3788bce57420"
+                  "e-34e6b1f8e24aa564"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2989,7 +2989,7 @@
               {
                 "name": "mvanhorn/last30days-skill",
                 "evidenceIds": [
-                  "e-4d18eb185222af9c"
+                  "e-d6d774b5529ae075"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -3002,11 +3002,11 @@
         "references": [
           {
             "name": "elementalsouls/Claude-BugHunter",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
-            "analyzedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-b03e572752c6d90b"
+              "e-27851c27c384e17e"
             ]
           },
           {
@@ -3018,7 +3018,7 @@
           },
           {
             "name": "HKUDS/CLI-Anything",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analyzedAt": "2026-11-19T07:39:05.372Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -3073,15 +3073,15 @@
           },
           {
             "name": "mvanhorn/last30days-skill",
-            "sourceCheckedAt": "2026-12-01T16:16:49.371Z",
-            "analyzedAt": "2026-12-01T16:16:49.371Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-592064a3e72b69b4"
+              "e-75753fc634fa0c1c"
             ]
           }
         ],
-        "generatedAt": "2026-12-02T21:44:08.719Z"
+        "generatedAt": "2026-12-04T01:14:06.181Z"
       }
     },
     "weekly": {
@@ -5561,25 +5561,25 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-02T21:44:08.719Z",
-            "analyzedAt": "2026-12-02T21:44:08.719Z",
-            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analysisInputFingerprint": "9c9a7e4f5b74a69415cdd589f2c5a204dcea12dcc3613958f1c1eac8ab393ac4",
             "sourceFingerprint": "b78c051e4c630fd4510e06b9b0f2f6b33863e0725c9a23e579c829dbb1a2482a",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-02T21:44:08.719Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": [
                 {
                   "path": "packages/core/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-02T21:44:08.719Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 },
                 {
                   "path": "packages/cli/README.md",
                   "status": "unavailable",
                   "reason": "timeout",
-                  "checkedAt": "2026-12-02T21:44:08.719Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 }
               ]
             },
@@ -5589,7 +5589,7 @@
                 "repository": "meta/astryx",
                 "path": "README.md",
                 "sha": "8dbd1010e751f17398d4fdbb1139016669937900",
-                "fetchedAt": "2026-12-02T21:44:08.719Z",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/meta/astryx/blob/main/README.md"
               },
               {
@@ -5597,7 +5597,7 @@
                 "repository": "meta/astryx",
                 "path": "packages/core/README.md",
                 "sha": "6c83e15268ec000274d9cd5ed7086314d8227947",
-                "fetchedAt": "2026-12-02T21:44:08.719Z",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/meta/astryx/blob/main/packages/core/README.md"
               }
             ],
@@ -6596,15 +6596,15 @@
           },
           {
             "name": "meta/astryx",
-            "sourceCheckedAt": "2026-12-02T21:44:08.719Z",
-            "analyzedAt": "2026-12-02T21:44:08.719Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-6478ce33cc148892"
             ]
           }
         ],
-        "generatedAt": "2026-12-02T21:44:08.719Z"
+        "generatedAt": "2026-12-04T01:14:06.181Z"
       }
     },
     "monthly": {
@@ -6638,19 +6638,19 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-26T08:37:18.991Z",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
             "analyzedAt": "2026-11-12T00:55:40.643Z",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analysisInputFingerprint": "9d18862707baac072bbda399afcacd7f622617a1dcae93a2c303d72c3284fe7d",
             "sourceFingerprint": "742c12240758bb74e93ec1b11714d18b66cae1d62f82c5517b266f3187270c60",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-26T08:37:18.991Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": [
                 {
                   "path": "skills/hallmark/references/direction.md",
                   "status": "available",
-                  "checkedAt": "2026-11-26T08:37:18.991Z"
+                  "checkedAt": "2026-12-04T01:14:06.181Z"
                 }
               ]
             },
@@ -6965,14 +6965,14 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-26T08:37:18.991Z",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
             "analyzedAt": "2026-11-12T00:55:40.643Z",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analysisInputFingerprint": "2e3bf6910658e831d746571b73e9952cb33ab25992580a2d284bcb9250f5ddc1",
             "sourceFingerprint": "3c0e27f9ebbb589c935a9cf71c3742109f1aff36e47d679e5053db527536f7f9",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-26T08:37:18.991Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": []
             },
             "sources": [
@@ -8610,14 +8610,14 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-11-26T08:37:18.991Z",
-            "analyzedAt": "2026-11-26T08:37:18.991Z",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "checkedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analysisInputFingerprint": "28fed759e0c2f94deeaae77304e4e53eeaddcf39586f6e3ea1243ccdacea6f92",
-            "sourceFingerprint": "1662b578a074e6e837614b339b7db8c5ed73492b5f533bf656629e515cf2b134",
+            "sourceFingerprint": "6075c5ff10ae42cd90dbbde8bc5b99d1c1c2496f4c284541b33faaa67d0ddb15",
             "document": {
               "status": "available",
-              "checkedAt": "2026-11-26T08:37:18.991Z",
+              "checkedAt": "2026-12-04T01:14:06.181Z",
               "links": []
             },
             "sources": [
@@ -8625,14 +8625,14 @@
                 "id": "readme",
                 "repository": "thedotmack/claude-mem",
                 "path": "README.md",
-                "sha": "0c19eb60ec5e391f49b3f659dc7c1e6f3fb3afa4",
-                "fetchedAt": "2026-11-26T08:37:18.991Z",
+                "sha": "b1a47d80e2e225c0a43434a2a0a5764befb38baf",
+                "fetchedAt": "2026-12-04T01:14:06.181Z",
                 "url": "https://github.com/thedotmack/claude-mem/blob/main/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-265c6ab9777e55b4",
+                "id": "e-36e8aa8a2ba60667",
                 "sourceId": "readme",
                 "section": "README 도입부",
                 "line": 1,
@@ -8640,7 +8640,7 @@
                 "excerpt": "Your coding agent forgets everything between sessions."
               },
               {
-                "id": "e-0906e3ca13703cce",
+                "id": "e-216192e14c1518a2",
                 "sourceId": "readme",
                 "section": "🦞 OpenClaw Gateway",
                 "line": 218,
@@ -8648,7 +8648,7 @@
                 "excerpt": "Install claude-mem as a persistent memory plugin on OpenClaw gateways with a single command:"
               },
               {
-                "id": "e-e6862b7e42ef57d1",
+                "id": "e-dd0fdf4841646e4a",
                 "sourceId": "readme",
                 "section": "Quick Start",
                 "line": 141,
@@ -8656,23 +8656,23 @@
                 "excerpt": "Or install from the plugin marketplace inside Claude Code:"
               },
               {
-                "id": "e-83faf819f5f7fdd3",
+                "id": "e-bd0323e12f168b77",
                 "sourceId": "readme",
                 "section": "How it fits together",
-                "line": 287,
+                "line": 288,
                 "kind": "prose",
                 "excerpt": "- Search (src/servers/mcp-server.ts, plugin/skills/mem-search/): the MCP tools and the mem-search skill that drives them."
               },
               {
-                "id": "e-eeca7e18c2044ee5",
+                "id": "e-e7125c70203d4a44",
                 "sourceId": "readme",
                 "section": "System Requirements",
-                "line": 344,
+                "line": 345,
                 "kind": "prose",
                 "excerpt": "- uv: Python package manager for vector search (auto-installed if missing)"
               },
               {
-                "id": "e-1c6849e3b013a554",
+                "id": "e-a3dd8f3ec0cbf6fc",
                 "sourceId": "readme",
                 "section": "Quick Start",
                 "line": 141,
@@ -8680,7 +8680,7 @@
                 "excerpt": "If the user is available, run npx claude-mem install --setup browser on their computer and keep it running."
               },
               {
-                "id": "e-de7f831e0a2fdb89",
+                "id": "e-f2dd2bf7c3ff2e58",
                 "sourceId": "readme",
                 "section": "README 도입부",
                 "line": 1,
@@ -8688,15 +8688,15 @@
                 "excerpt": "Your coding agent forgets everything between sessions. Claude-Mem remembers for it."
               },
               {
-                "id": "e-22e316a6fb7e2874",
+                "id": "e-0ed6136cdb15cba1",
                 "sourceId": "readme",
                 "section": "System Requirements",
-                "line": 344,
+                "line": 345,
                 "kind": "prose",
                 "excerpt": "- Node.js: 20.19 or later in the 20.x line, or 22.12 or later"
               },
               {
-                "id": "e-e5b200ee269bcc51",
+                "id": "e-60eac766528943fe",
                 "sourceId": "readme",
                 "section": "Quick Start",
                 "line": 141,
@@ -8704,7 +8704,7 @@
                 "excerpt": "Then just start working: observations stream in from your first prompt, and your second session in a project opens with memory from the first."
               },
               {
-                "id": "e-d282527f754dc983",
+                "id": "e-1e3030ae26fddc5b",
                 "sourceId": "readme",
                 "section": "What You Get",
                 "line": 228,
@@ -8712,7 +8712,7 @@
                 "excerpt": "Each session opens with a compact index of past observations, layered so the agent opens full details only when it needs them, and the header can show what each layer costs in tokens."
               },
               {
-                "id": "e-4fca692fa8f6a615",
+                "id": "e-35d27a30186e89bb",
                 "sourceId": "readme",
                 "section": "What You Get",
                 "line": 228,
@@ -8720,26 +8720,26 @@
                 "excerpt": "- ⚙️ Choose what gets injected. Fine-grained settings for what context a new session starts with."
               },
               {
-                "id": "e-0566879df3bb15f6",
+                "id": "e-df4d12a0af65191b",
                 "sourceId": "readme",
                 "section": "Best Practices",
-                "line": 254,
+                "line": 255,
                 "kind": "prose",
                 "excerpt": "- Progressive Disclosure - Philosophy behind Claude-Mem's context priming strategy"
               },
               {
-                "id": "e-636427559909b70e",
+                "id": "e-2a52e3d6d5cd5ac0",
                 "sourceId": "readme",
                 "section": "How It Works",
-                "line": 277,
+                "line": 278,
                 "kind": "prose",
                 "excerpt": "1. Your agent works. Hooks in your agent hand each tool call (what it reads, edits and runs) to a small local worker."
               },
               {
-                "id": "e-7045abcc0164ce52",
+                "id": "e-b99737393b2f7451",
                 "sourceId": "readme",
                 "section": "How It Works",
-                "line": 277,
+                "line": 278,
                 "kind": "prose",
                 "excerpt": "2. The observer takes notes. A second agent turns that activity into short observations, and writes a summary when the session ends."
               }
@@ -8748,7 +8748,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-265c6ab9777e55b4"
+                "e-36e8aa8a2ba60667"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -8780,8 +8780,8 @@
                   "body": "호스트 hook이 읽기·편집·실행 등의 도구 호출을 작은 로컬 worker로 전달합니다. 이 수집 단계와 별도 observer가 관측 기록을 작성하는 단계는 구분됩니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-636427559909b70e",
-                    "e-7045abcc0164ce52"
+                    "e-2a52e3d6d5cd5ac0",
+                    "e-b99737393b2f7451"
                   ],
                   "summaryKo": "호스트 hook이 읽기·편집·실행 등의 도구 호출을 작은 로컬 worker로 전달합니다. 이 수집 단계와 별도 observer가 관측 기록을 작성하는 단계는 구분됩니다."
                 }
@@ -8792,7 +8792,7 @@
                   "body": "이 문서 경로의 요구사항: - uv: Python package manager for vector search (auto-installed if missing)",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-eeca7e18c2044ee5"
+                    "e-e7125c70203d4a44"
                   ],
                   "scope": "required",
                   "path": " / System Requirements",
@@ -8803,7 +8803,7 @@
                   "body": "이 문서 경로의 요구사항: - Node.js: 20.19 or later in the 20.x line, or 22.12 or later",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-22e316a6fb7e2874"
+                    "e-0ed6136cdb15cba1"
                   ],
                   "scope": "required",
                   "path": " / System Requirements",
@@ -8814,7 +8814,7 @@
                   "body": "이 문서 경로의 언급: Or install from the plugin marketplace inside Claude Code:",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-e6862b7e42ef57d1"
+                    "e-dd0fdf4841646e4a"
                   ],
                   "scope": "mentioned",
                   "path": " / Quick Start",
@@ -8848,7 +8848,7 @@
                   "body": "문서에서 설명한 목적: Your coding agent forgets everything between sessions. Claude-Mem remembers for it.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-de7f831e0a2fdb89"
+                    "e-f2dd2bf7c3ff2e58"
                   ]
                 },
                 "inputs": [
@@ -8858,7 +8858,7 @@
                     "body": "에이전트 hook이 도구 호출의 읽기·편집·실행 활동을 worker로 넘기는 경로입니다. 호스트에 hook이 없는 경우까지 같은 수집을 보장하지 않습니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-636427559909b70e"
+                      "e-2a52e3d6d5cd5ac0"
                     ],
                     "summaryKo": "에이전트 hook이 도구 호출의 읽기·편집·실행 활동을 worker로 넘기는 경로입니다. 호스트에 hook이 없는 경우까지 같은 수집을 보장하지 않습니다."
                   }
@@ -8870,7 +8870,7 @@
                     "body": "별도 observer가 수집 활동을 짧은 관측 기록으로 만들고 세션이 끝날 때 요약을 씁니다. 전체 대화를 그대로 출력하는 설명과 구분됩니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-7045abcc0164ce52"
+                      "e-b99737393b2f7451"
                     ],
                     "summaryKo": "별도 observer가 수집 활동을 짧은 관측 기록으로 만들고 세션이 끝날 때 요약을 씁니다. 전체 대화를 그대로 출력하는 설명과 구분됩니다."
                   }
@@ -8881,7 +8881,7 @@
                     "body": "이 문서 경로의 요구사항: - uv: Python package manager for vector search (auto-installed if missing)",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-eeca7e18c2044ee5"
+                      "e-e7125c70203d4a44"
                     ],
                     "scope": "required",
                     "path": " / System Requirements",
@@ -8892,7 +8892,7 @@
                     "body": "이 문서 경로의 요구사항: - Node.js: 20.19 or later in the 20.x line, or 22.12 or later",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-22e316a6fb7e2874"
+                      "e-0ed6136cdb15cba1"
                     ],
                     "scope": "required",
                     "path": " / System Requirements",
@@ -8903,7 +8903,7 @@
                     "body": "이 문서 경로의 언급: Or install from the plugin marketplace inside Claude Code:",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-e6862b7e42ef57d1"
+                      "e-dd0fdf4841646e4a"
                     ],
                     "scope": "mentioned",
                     "path": " / Quick Start",
@@ -8916,8 +8916,8 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-636427559909b70e",
-                "e-7045abcc0164ce52"
+                "e-2a52e3d6d5cd5ac0",
+                "e-b99737393b2f7451"
               ],
               "cautions": [],
               "core": [
@@ -8926,8 +8926,8 @@
                   "body": "호스트 hook이 읽기·편집·실행 등의 도구 호출을 작은 로컬 worker로 전달합니다. 이 수집 단계와 별도 observer가 관측 기록을 작성하는 단계는 구분됩니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-636427559909b70e",
-                    "e-7045abcc0164ce52"
+                    "e-2a52e3d6d5cd5ac0",
+                    "e-b99737393b2f7451"
                   ]
                 }
               ]
@@ -8948,7 +8948,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "0c19eb60ec5e391f49b3f659dc7c1e6f3fb3afa4",
+            "readmeSha": "b1a47d80e2e225c0a43434a2a0a5764befb38baf",
             "analysisReused": false
           }
         },
@@ -10504,8 +10504,8 @@
                     "body": "호스트 hook이 읽기·편집·실행 등의 도구 호출을 작은 로컬 worker로 전달합니다. 이 수집 단계와 별도 observer가 관측 기록을 작성하는 단계는 구분됩니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-636427559909b70e",
-                      "e-7045abcc0164ce52"
+                      "e-2a52e3d6d5cd5ac0",
+                      "e-b99737393b2f7451"
                     ]
                   }
                 ],
@@ -10517,7 +10517,7 @@
                       "body": "에이전트 hook이 도구 호출의 읽기·편집·실행 활동을 worker로 넘기는 경로입니다. 호스트에 hook이 없는 경우까지 같은 수집을 보장하지 않습니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-636427559909b70e"
+                        "e-2a52e3d6d5cd5ac0"
                       ]
                     }
                   ],
@@ -10531,7 +10531,7 @@
                       "body": "별도 observer가 수집 활동을 짧은 관측 기록으로 만들고 세션이 끝날 때 요약을 씁니다. 전체 대화를 그대로 출력하는 설명과 구분됩니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-7045abcc0164ce52"
+                        "e-b99737393b2f7451"
                       ]
                     }
                   ],
@@ -10543,7 +10543,7 @@
                     "body": "이 설치 경로에서는 Python 조건을 요구합니다.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-eeca7e18c2044ee5"
+                      "e-e7125c70203d4a44"
                     ],
                     "scope": "required",
                     "context": " / System Requirements"
@@ -10553,7 +10553,7 @@
                     "body": "Node.js의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-22e316a6fb7e2874"
+                      "e-0ed6136cdb15cba1"
                     ],
                     "scope": "required",
                     "context": " / System Requirements"
@@ -10603,7 +10603,7 @@
               {
                 "name": "thedotmack/claude-mem",
                 "evidenceIds": [
-                  "e-22e316a6fb7e2874"
+                  "e-0ed6136cdb15cba1"
                 ],
                 "scope": "required",
                 "exampleOnly": false
@@ -10649,7 +10649,7 @@
               {
                 "name": "thedotmack/claude-mem",
                 "evidenceIds": [
-                  "e-e6862b7e42ef57d1"
+                  "e-dd0fdf4841646e4a"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10892,7 +10892,7 @@
         "references": [
           {
             "name": "Nutlope/hallmark",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analyzedAt": "2026-11-12T00:55:40.643Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -10901,7 +10901,7 @@
           },
           {
             "name": "cloudflare/security-audit-skill",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
             "analyzedAt": "2026-11-12T00:55:40.643Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -10935,11 +10935,11 @@
           },
           {
             "name": "thedotmack/claude-mem",
-            "sourceCheckedAt": "2026-11-26T08:37:18.991Z",
-            "analyzedAt": "2026-11-26T08:37:18.991Z",
+            "sourceCheckedAt": "2026-12-04T01:14:06.181Z",
+            "analyzedAt": "2026-12-04T01:14:06.181Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-265c6ab9777e55b4"
+              "e-36e8aa8a2ba60667"
             ]
           },
           {
@@ -10977,7 +10977,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-01T16:16:49.371Z"
+        "generatedAt": "2026-12-04T01:14:06.181Z"
       }
     }
   },
@@ -11394,6 +11394,13 @@
       "hash": "38868811095e025a42648e55d785415a2bddd44df868fec847898363d13c2d98",
       "status": "published",
       "processedAt": "2026-12-02T21:44:08.719Z"
+    },
+    {
+      "issue": "daily:2026-12-04",
+      "period": "daily",
+      "hash": "adf3047d66cad7d5ed1c8ad170684f5a3554835e1e19194159ca4c1835cb715a",
+      "status": "published",
+      "processedAt": "2026-12-04T01:14:06.181Z"
     }
   ]
 }

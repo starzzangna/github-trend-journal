@@ -3,231 +3,259 @@
   "reports": {
     "daily": {
       "period": "daily",
-      "issue": "daily:2026-12-09",
-      "collectedAt": "2026-12-09T11:42:21.986Z",
-      "publishedAt": "2026-12-09T11:42:21.986Z",
-      "title": "Today · 플러그인 모음·AI 에이전트 메모리 프로젝트 분석",
-      "summary": "상위 10개 중 공식 문서 근거로 3개의 용도를 분류했습니다. 플러그인 모음 1개, AI 에이전트 메모리 1개가 포함됩니다. 분류 미확정은 7개입니다.",
+      "issue": "daily:2026-12-10",
+      "collectedAt": "2026-12-10T14:36:48.628Z",
+      "publishedAt": "2026-12-10T14:36:48.628Z",
+      "title": "Today · 플러그인 모음·음성 제작 프로젝트 분석",
+      "summary": "상위 10개 중 공식 문서 근거로 5개의 용도를 분류했습니다. 플러그인 모음 2개, 음성 제작 1개가 포함됩니다. 분류 미확정은 5개입니다.",
       "analysis": [
-        "입력을 설명할 근거가 있는 프로젝트는 0개, 출력은 1개, 도입 조건은 8개입니다. 공통 입력 해당 없음 0개, 출력 해당 없음 0개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 10개·출력 10개입니다. 근거 부족은 입력 10개·출력 9개이며 분석 자료 없음 0개는 별도입니다.",
+        "입력을 설명할 근거가 있는 프로젝트는 1개, 출력은 2개, 도입 조건은 7개입니다. 공통 입력 해당 없음 0개, 출력 해당 없음 0개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 10개·출력 10개입니다. 근거 부족은 입력 9개·출력 8개이며 분석 자료 없음 0개는 별도입니다.",
         "대표 항목 사용 예는 0개 프로젝트에서 0개를 확인했습니다. 대표 항목 근거 부족은 0개이며 대표 항목 자동 분석 미지원 모음은 0개입니다. 공통 입출력 확인 수에 합산하지 않으며 실행 검증은 포함하지 않습니다.",
         "설치·실행 조건을 별도 분석한 프로젝트 0개 중 공통 설치 경로는 0개 프로젝트에서, 공통 빌드·테스트 경로는 0개 프로젝트에서 확인했습니다. 대표 항목 실행 조건은 0개 항목에서 확인했고 0개 항목은 근거가 부족합니다. 확인한 실행 조건 0개를 모음 전체의 필수 조건으로 합산하지 않습니다.",
         "계획 작성·실행 위임 등 작업 단계의 조건은 0개 단계에서 확인했고 0개 단계는 근거가 부족합니다. 확인한 작업 조건 0개를 설치 호환성이나 대표 항목 실행 조건과 합산하지 않습니다.",
-        "같은 용도의 비교는 0개 분야에서 제공합니다. 단독 항목 3개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
-        "공통으로 확인한 항목은 운영체제별 실행 경로(7개), 에이전트 클라이언트(5개), 컨테이너 실행(5개), Python(5개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
-        "기본 항목 충족 0개 · 부분 분석 10개 · 분석 불가 0개. 이 중 최신 문서 확인 실패로 이전 분석을 표시하는 항목은 0개입니다.",
+        "같은 용도의 비교는 1개 분야에서 제공합니다. 단독 항목 3개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
+        "공통으로 확인한 항목은 운영체제별 실행 경로(6개), Node.js(6개), Python(5개), 서비스 인증(3개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
+        "기본 항목 충족 1개 · 부분 분석 9개 · 분석 불가 0개. 이 중 최신 문서 확인 실패로 이전 분석을 표시하는 항목은 0개입니다.",
         "발행호에 포함된 목록과 문서 분석의 종합입니다. 스타 수를 성능이나 도입 추천으로 해석하지 않으며 성장 원인·과거 대비 변화는 추정하지 않습니다."
       ],
       "source": "https://github.com/trending?since=daily",
       "rows": [
         {
-          "name": "ChromeDevTools/chrome-devtools-mcp",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "description": "Chrome DevTools for coding agents",
-          "language": "TypeScript",
-          "stars": 62566,
-          "periodStars": 577,
+          "name": "langbot-app/LangBot",
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "language": "Python",
+          "stars": 21284,
+          "periodStars": 845,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-08T11:01:52.028Z",
-            "analyzedAt": "2026-12-08T11:01:52.028Z",
-            "sourceCheckedAt": "2026-12-08T11:01:52.028Z",
-            "analysisInputFingerprint": "bf7a24322afd111073fcdcde32ae68bf6a06af6aa4f28cb9fa7ebb50e391d591",
-            "sourceFingerprint": "8c7b1b73f994bda6120ab872987690fc224fec9bb4b5f7f8cc1d13f0fee8c190",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "d599551b02186a6ec97626e82ae487cbf210a7cd4931d28b0b3c619a103fce85",
+            "sourceFingerprint": "da0d20e443074072f3fc9a28679389c57d3d63ea5b180c3ed4c170d69ee71d0c",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-08T11:01:52.028Z",
+              "checkedAt": "2026-12-10T14:36:48.628Z",
               "links": [
                 {
-                  "path": "docs/advanced-usage.md",
+                  "path": "README_CN.md",
                   "status": "available",
-                  "checkedAt": "2026-12-08T11:01:52.028Z"
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
                 },
                 {
-                  "path": "docs/client-configurations.md",
+                  "path": "README_TW.md",
                   "status": "available",
-                  "checkedAt": "2026-12-08T11:01:52.028Z"
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
                 }
               ]
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "ChromeDevTools/chrome-devtools-mcp",
+                "repository": "langbot-app/LangBot",
                 "path": "README.md",
-                "sha": "aa8b37a5b9cfc21c058ff690e0ba03034be8b8d7",
-                "fetchedAt": "2026-12-08T11:01:52.028Z",
-                "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md"
+                "sha": "7156ae8b0589c488bd6dbcbfe793f9aee346e659",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/langbot-app/LangBot/blob/master/README.md"
               },
               {
-                "id": "doc-e8f077830705",
-                "repository": "ChromeDevTools/chrome-devtools-mcp",
-                "path": "docs/advanced-usage.md",
-                "sha": "ac5694fca8697b805bdada063bb93fa1a4bd281c",
-                "fetchedAt": "2026-12-08T11:01:52.028Z",
-                "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/advanced-usage.md"
+                "id": "doc-e6db595f1598",
+                "repository": "langbot-app/LangBot",
+                "path": "README_CN.md",
+                "sha": "517bdb14f468b6199761c8895a4048a7fe91df0e",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/langbot-app/LangBot/blob/master/README_CN.md"
               },
               {
-                "id": "doc-8d631da2d818",
-                "repository": "ChromeDevTools/chrome-devtools-mcp",
-                "path": "docs/client-configurations.md",
-                "sha": "85b299fb523566aaf6e9520d3b24fcb071d3231f",
-                "fetchedAt": "2026-12-08T11:01:52.028Z",
-                "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/docs/client-configurations.md"
+                "id": "doc-e3eff6cc465e",
+                "repository": "langbot-app/LangBot",
+                "path": "README_TW.md",
+                "sha": "174b5ef2cfe45cc8d1a51ccb2ecbb60dbf27ea47",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/langbot-app/LangBot/blob/master/README_TW.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-827d4a89a731e3a3",
-                "sourceId": "doc-8d631da2d818",
-                "section": "MCP Client configuration",
-                "line": 1,
+                "id": "e-d17bc62e9c1d8f57",
+                "sourceId": "readme",
+                "section": "Key Capabilities",
+                "line": 43,
                 "kind": "prose",
-                "excerpt": "To install Chrome DevTools MCP with skills, add the marketplace registry in Claude Code:"
+                "excerpt": "- Plugin Ecosystem — Hundreds of plugins, event-driven architecture, component extensions, and MCP protocol support."
               },
               {
-                "id": "e-d4e8cceafca34996",
+                "id": "e-485e64f85f21927f",
                 "sourceId": "readme",
-                "section": "Install skills as a plugin",
-                "line": 131,
+                "section": "One-Line Install (Recommended for Self-Hosting)",
+                "line": 75,
                 "kind": "prose",
-                "excerpt": "- Claude Code: Run /plugin marketplace add ChromeDevTools/chrome-devtools-mcp, then /plugin install chrome-devtools-mcp@chrome-devtools-plugins."
+                "excerpt": "> Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker."
               },
               {
-                "id": "e-3a3a209f603938c4",
+                "id": "e-8e5c7b8422a14429",
                 "sourceId": "readme",
-                "section": "Chrome DevTools for agents",
-                "line": 1,
+                "section": "One-Click Cloud Deploy",
+                "line": 100,
                 "kind": "prose",
-                "excerpt": "Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser."
+                "excerpt": "More options: Docker · Manual · BTPanel · Kubernetes"
               },
               {
-                "id": "e-a7d818f4e851ebc7",
+                "id": "e-abaab986ec66e7a0",
                 "sourceId": "readme",
-                "section": "Requirements",
-                "line": 62,
+                "section": "One-Line Install (Recommended for Self-Hosting)",
+                "line": 75,
                 "kind": "prose",
-                "excerpt": "- Node.js LTS version."
-              },
-              {
-                "id": "e-c197a888012368ed",
-                "sourceId": "readme",
-                "section": "MCP Client configuration",
-                "line": 86,
-                "kind": "prose",
-                "excerpt": "Antigravity, Claude Code, Cursor, VS Code), please see our Client Configurations Guide."
+                "excerpt": "macOS / Linux:"
               }
             ],
-            "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp#readme",
+            "source": "https://github.com/langbot-app/LangBot#readme",
             "classification": {
               "kind": "interpretation",
-              "evidenceIds": [
-                "e-827d4a89a731e3a3"
-              ],
-              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+              "evidenceIds": [],
+              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
             },
-            "category": "AI 에이전트 스킬",
-            "purpose": "AI 에이전트가 특정 작업을 수행할 때 참고할 절차와 기능을 제공하는 프로젝트 유형입니다.",
-            "audience": "AI 코딩·연구 에이전트를 사용하는 개발자·연구자",
-            "scenario": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다.",
-            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "category": "용도 분류 미확정",
+            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
+            "audience": null,
+            "scenario": null,
+            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
             "start": {
-              "heading": "Getting started",
+              "heading": "Quick Start",
               "steps": [
-                "MCP Client configuration",
-                "Your first prompt"
+                "☁️ LangBot Cloud (Recommended)",
+                "One-Line Install (Recommended for Self-Hosting)",
+                "Docker Compose"
               ],
-              "command": "Check the performance of https://developers.chrome.com",
+              "command": "curl -fsSL https://langbot.app/install.sh | bash",
               "excerpt": ""
             },
             "article": {
-              "title": "ChromeDevTools/chrome-devtools-mcp · 프로젝트 분석 노트",
+              "title": "langbot-app/LangBot · 프로젝트 분석 노트",
               "paragraphs": [
-                "문서에서 설명한 목적: To install Chrome DevTools MCP with skills, add the marketplace registry in Claude Code:",
+                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
               ],
               "findings": [],
               "conditions": [
                 {
-                  "title": "Node.js",
-                  "body": "이 문서 경로의 요구사항: - Node.js LTS version.",
+                  "title": "Python",
+                  "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a7d818f4e851ebc7"
-                  ],
-                  "scope": "required",
-                  "path": " / Chrome DevTools for agents / Requirements",
-                  "summaryKo": "이 설치 경로에서는 Node.js 조건을 요구합니다."
-                },
-                {
-                  "title": "에이전트 클라이언트",
-                  "body": "이 문서 경로의 언급: Antigravity, Claude Code, Cursor, VS Code), please see our Client Configurations Guide.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-c197a888012368ed"
+                    "e-485e64f85f21927f"
                   ],
                   "scope": "mentioned",
-                  "path": " / Chrome DevTools for agents / Getting started / MCP Client configuration",
-                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
+                  "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "컨테이너 실행",
+                  "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-485e64f85f21927f"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
+                  "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Python, Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "클러스터 배포",
+                  "body": "이 문서 경로의 언급: More options: Docker · Manual · BTPanel · Kubernetes",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-8e5c7b8422a14429"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Quick Start / One-Click Cloud Deploy",
+                  "summaryKo": "설치·시작 경로에서 클러스터 배포 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "운영체제별 실행 경로",
+                  "body": "이 문서 경로의 언급: macOS / Linux:",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-abaab986ec66e7a0"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
                 {
                   "title": "적용할 작업 정하기",
-                  "body": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다."
+                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Getting started” 절이 시작 지점입니다. 하위 항목으로 MCP Client configuration, Your first prompt 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Quick Start” 절이 시작 지점입니다. 하위 항목으로 ☁️ LangBot Cloud (Recommended), One-Line Install (Recommended for Self-Hosting), Docker Compose 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
-                  "body": "스킬이 없는 경우와 연결한 경우에 같은 작업을 시켜 결과물의 절차와 품질을 비교하세요. 설치 성공과 실제 적용 여부를 나눠 확인하면 필요한 스킬만 선택하는 데 도움이 됩니다."
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
                 }
               ],
-              "verdict": "해결 문제에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
+              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
               "coverage": {
                 "findings": 0,
-                "conditions": 2,
+                "conditions": 4,
                 "hasStart": true
               },
               "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
               "project": {
-                "problem": {
-                  "title": "해결 문제",
-                  "body": "문서에서 설명한 목적: To install Chrome DevTools MCP with skills, add the marketplace registry in Claude Code:",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-827d4a89a731e3a3"
-                  ]
-                },
+                "problem": null,
                 "inputs": [],
                 "outputs": [],
                 "conditions": [
                   {
-                    "title": "Node.js",
-                    "body": "이 문서 경로의 요구사항: - Node.js LTS version.",
+                    "title": "Python",
+                    "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a7d818f4e851ebc7"
-                    ],
-                    "scope": "required",
-                    "path": " / Chrome DevTools for agents / Requirements",
-                    "summaryKo": "이 설치 경로에서는 Node.js 조건을 요구합니다."
-                  },
-                  {
-                    "title": "에이전트 클라이언트",
-                    "body": "이 문서 경로의 언급: Antigravity, Claude Code, Cursor, VS Code), please see our Client Configurations Guide.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-c197a888012368ed"
+                      "e-485e64f85f21927f"
                     ],
                     "scope": "mentioned",
-                    "path": " / Chrome DevTools for agents / Getting started / MCP Client configuration",
-                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
+                    "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "컨테이너 실행",
+                    "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-485e64f85f21927f"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
+                    "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Python, Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "클러스터 배포",
+                    "body": "이 문서 경로의 언급: More options: Docker · Manual · BTPanel · Kubernetes",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-8e5c7b8422a14429"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Quick Start / One-Click Cloud Deploy",
+                    "summaryKo": "설치·시작 경로에서 클러스터 배포 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "운영체제별 실행 경로",
+                    "body": "이 문서 경로의 언급: macOS / Linux:",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-abaab986ec66e7a0"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
                 "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
@@ -235,9 +263,7 @@
                 "ioScope": null,
                 "setup": null
               },
-              "verdictEvidenceIds": [
-                "e-827d4a89a731e3a3"
-              ],
+              "verdictEvidenceIds": [],
               "cautions": [],
               "core": []
             },
@@ -245,7 +271,9 @@
               "setup": null,
               "status": "partial",
               "missing": [
+                "용도 분류",
                 "핵심 기능 근거",
+                "해결 문제",
                 "입력",
                 "출력"
               ],
@@ -261,7 +289,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "aa8b37a5b9cfc21c058ff690e0ba03034be8b8d7",
+            "readmeSha": "7156ae8b0589c488bd6dbcbfe793f9aee346e659",
             "analysisReused": false
           }
         },
@@ -270,8 +298,8 @@
           "url": "https://github.com/magnitudedev/magnitude",
           "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "language": "Rust",
-          "stars": 13966,
-          "periodStars": 1585,
+          "stars": 15870,
+          "periodStars": 1750,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -412,12 +440,12 @@
           }
         },
         {
-          "name": "BitterSecurity/Decepticon",
-          "url": "https://github.com/BitterSecurity/Decepticon",
-          "description": "Autonomous Hacking Agent for Red Team",
-          "language": "Python",
-          "stars": 9486,
-          "periodStars": 602,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "language": "JavaScript",
+          "stars": 35707,
+          "periodStars": 438,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -426,19 +454,19 @@
             "checkedAt": "2026-12-09T11:42:21.986Z",
             "analyzedAt": "2026-12-09T11:42:21.986Z",
             "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "ebdd9450692e4236b2724a65de2abacba325b8a2b45f550f3d5c09ad1a4aa873",
-            "sourceFingerprint": "3845a212b8a90da8a4fa6e16bf1fcced3d2dc377d851ff39f52e8f41f538a4a4",
+            "analysisInputFingerprint": "3194dd84b9a6de75264391dd7dc7ffcbc9300433f6446655bd583b39155066bf",
+            "sourceFingerprint": "fa32d44aeb2f4906647a7606939bf22b57945085d37df8703f4062e6c4d481f9",
             "document": {
               "status": "available",
               "checkedAt": "2026-12-09T11:42:21.986Z",
               "links": [
                 {
-                  "path": "docs/getting-started.md",
+                  "path": "docs/architecture/adr/ADR-0023-native-install.md",
                   "status": "available",
                   "checkedAt": "2026-12-09T11:42:21.986Z"
                 },
                 {
-                  "path": "docs/setup-guide.md",
+                  "path": "bench/evidence/try-it-2026-11-02/README.md",
                   "status": "available",
                   "checkedAt": "2026-12-09T11:42:21.986Z"
                 }
@@ -447,251 +475,184 @@
             "sources": [
               {
                 "id": "readme",
-                "repository": "BitterSecurity/Decepticon",
+                "repository": "mksglu/context-mode",
                 "path": "README.md",
-                "sha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
+                "sha": "eba4e62f1c1240156790558ffa814233b3066307",
                 "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md"
+                "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
               },
               {
-                "id": "doc-31bcba2ccafa",
-                "repository": "BitterSecurity/Decepticon",
-                "path": "docs/getting-started.md",
-                "sha": "907bf0b87803cae4a0324cc11fb9b488ca03ded5",
+                "id": "doc-f19ff7cb6644",
+                "repository": "mksglu/context-mode",
+                "path": "docs/architecture/adr/ADR-0023-native-install.md",
+                "sha": "bd04b3c4a4e14264bcb7ff2bbcfdc0f7a82fe83c",
                 "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/BitterSecurity/Decepticon/blob/main/docs/getting-started.md"
+                "url": "https://github.com/mksglu/context-mode/blob/main/docs/architecture/adr/ADR-0023-native-install.md"
               },
               {
-                "id": "doc-4fc7e78a4556",
-                "repository": "BitterSecurity/Decepticon",
-                "path": "docs/setup-guide.md",
-                "sha": "1af7a0803af4013122337a9b23c0ffa7d492bd57",
+                "id": "doc-d0fdfdf0097b",
+                "repository": "mksglu/context-mode",
+                "path": "bench/evidence/try-it-2026-11-02/README.md",
+                "sha": "0aba21b57b332112beacce03c13d4a0d180a09be",
                 "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/BitterSecurity/Decepticon/blob/main/docs/setup-guide.md"
+                "url": "https://github.com/mksglu/context-mode/blob/main/bench/evidence/try-it-2026-11-02/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-32d921cc7262a688",
+                "id": "e-640d68b6997507c0",
+                "sourceId": "doc-f19ff7cb6644",
+                "section": "Claude Code (owner decision, 2026-10-27)",
+                "line": 24,
+                "kind": "prose",
+                "excerpt": "- When v2 is on main, the marketplace lives on main (.claude-plugin/marketplace.json) and points at a plugin subfolder (for example ./plugins/claude-code) that holds the built files."
+              },
+              {
+                "id": "e-4759bc2a88f51449",
+                "sourceId": "doc-f19ff7cb6644",
+                "section": "ADR-0023: Native install per agent",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "- Amends: ADR-0019 (setup becomes fallback and repair), ADR-0020 (hooks and skills still on every agent; the native step carries them where the host can), ADR-0013 (release writes the Claude Code plugin folder)."
+              },
+              {
+                "id": "e-5dd01d9484259f5d",
                 "sourceId": "readme",
-                "section": "Agents",
-                "line": 222,
+                "section": "Context Mode",
+                "line": 1,
                 "kind": "prose",
-                "excerpt": "16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noise."
+                "excerpt": "It keeps tool output out of your agent's context window and keeps all usage data on your machine."
               },
               {
-                "id": "e-caa50fea6c21984c",
+                "id": "e-890efa14e0f0adc5",
                 "sourceId": "readme",
-                "section": "Use from Claude Code or Codex",
-                "line": 133,
+                "section": "Adoption: stars and npm downloads",
+                "line": 31,
                 "kind": "prose",
-                "excerpt": "See the external agent guide for the Agent Skill, tool workflow, and source installation path."
+                "excerpt": "\"MCP server that reduces Claude Code context consumption by 98%\" reached the front page with 570+ points and 107 comments on 2026-02-28 (thread)."
               },
               {
-                "id": "e-406246a323ffb89e",
-                "sourceId": "readme",
-                "section": "Use from Claude Code or Codex",
-                "line": 133,
-                "kind": "prose",
-                "excerpt": "After starting Decepticon, register its MCP server in your coding agent:"
-              },
-              {
-                "id": "e-d7cc85264819b83c",
-                "sourceId": "readme",
-                "section": "Use as a library (pip)",
-                "line": 147,
-                "kind": "prose",
-                "excerpt": "Building on top of the agents — a product, a research integration, or a custom orchestrator?"
-              },
-              {
-                "id": "e-1bd52eb4c9169b5f",
-                "sourceId": "readme",
-                "section": "Install",
-                "line": 75,
-                "kind": "prose",
-                "excerpt": "The launcher starts the services on your machine with Docker Compose and opens the terminal CLI."
-              },
-              {
-                "id": "e-a777fc954fb3aa1f",
-                "sourceId": "doc-31bcba2ccafa",
-                "section": "Prerequisites",
-                "line": 3,
-                "kind": "prose",
-                "excerpt": "- Tier-mapped API keys (works out of the box): Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia NIM"
-              },
-              {
-                "id": "e-80ca2e3ad12e352d",
+                "id": "e-f95f5f372bce5816",
                 "sourceId": "readme",
                 "section": "Install",
-                "line": 75,
+                "line": 50,
                 "kind": "prose",
-                "excerpt": "The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI."
+                "excerpt": "The plugin needs Node 24.15.0 or later, from the engines field in package.json."
               },
               {
-                "id": "e-c289893bd093d0d8",
+                "id": "e-2b8df768518746f9",
                 "sourceId": "readme",
-                "section": "Why Decepticon?",
-                "line": 198,
+                "section": "Why",
+                "line": 18,
                 "kind": "prose",
-                "excerpt": "Real kill chains, not checkbox scans. Decepticon reads an OPPLAN and pursues objectives through whatever path opens up — pivoting, adapting, chaining techniques."
+                "excerpt": "A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for."
               },
               {
-                "id": "e-834ebb9afe6f03f1",
-                "sourceId": "doc-4fc7e78a4556",
-                "section": "Using Podman instead of Docker",
-                "line": 192,
-                "kind": "prose",
-                "excerpt": "- Uses podman compose (Podman 4.4+ built-in); falls back to the podman-compose Python wrapper on older Podman."
-              },
-              {
-                "id": "e-5ac36870bee2edb7",
-                "sourceId": "doc-4fc7e78a4556",
-                "section": "Local LLM (Ollama)",
-                "line": 362,
-                "kind": "prose",
-                "excerpt": "If you do have the GPU headroom, override individual agents to different Ollama models without touching yaml:"
-              },
-              {
-                "id": "e-7a59b13fd132c564",
+                "id": "e-c255b98f9499e220",
                 "sourceId": "readme",
                 "section": "Install",
-                "line": 75,
+                "line": 50,
                 "kind": "prose",
-                "excerpt": "Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali)."
+                "excerpt": "On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it."
               },
               {
-                "id": "e-4d3e71aa939c3669",
-                "sourceId": "doc-4fc7e78a4556",
-                "section": "Claude Max/Pro Subscription (OAuth)",
-                "line": 436,
+                "id": "e-0d91c595a205eb48",
+                "sourceId": "readme",
+                "section": "Install",
+                "line": 50,
                 "kind": "prose",
-                "excerpt": "Requests route through Claude Code's OAuth handler — no API cost."
+                "excerpt": "Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode"
               }
             ],
-            "source": "https://github.com/BitterSecurity/Decepticon#readme",
+            "source": "https://github.com/mksglu/context-mode#readme",
             "classification": {
               "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+              "evidenceIds": [
+                "e-640d68b6997507c0"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "category": "플러그인 모음",
+            "purpose": "기존 도구에 추가할 플러그인을 찾아 설치하는 데 사용하는 프로젝트 유형입니다.",
+            "audience": "지원 도구의 기능을 확장하려는 사용자",
+            "scenario": "현재 사용하는 도구와 호환되는 플러그인 하나를 골라 설치하고 실제 작업에서 기능을 확인해 볼 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
             "start": {
               "heading": "Install",
-              "steps": [
-                "Inside the interactive CLI",
-                "Use from Claude Code or Codex",
-                "Use as a library (pip)"
-              ],
-              "command": "",
-              "excerpt": "These commands install the current OSS release. The launcher starts the"
+              "steps": [],
+              "command": "claude plugin marketplace add mksglu/context-mode\nclaude plugin install context-mode@context-mode",
+              "excerpt": ""
             },
             "article": {
-              "title": "BitterSecurity/Decepticon · 프로젝트 분석 노트",
+              "title": "mksglu/context-mode · 프로젝트 분석 노트",
               "paragraphs": [
-                "문서가 명시한 해결 문제: Real kill chains, not checkbox scans. Decepticon reads an OPPLAN and pursues objectives through whatever path opens up — pivoting, adapting, chaining techniques.",
+                "문서가 명시한 해결 문제: A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
               ],
               "findings": [],
               "conditions": [
                 {
-                  "title": "Python",
-                  "body": "이 문서 경로의 언급: - Uses podman compose (Podman 4.4+ built-in); falls back to the podman-compose Python wrapper on older Podman.",
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-834ebb9afe6f03f1"
+                    "e-f95f5f372bce5816"
                   ],
                   "scope": "mentioned",
-                  "path": " / Setup Guide / Installation / Using Podman instead of Docker",
-                  "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "컨테이너 실행",
-                  "body": "이 문서 경로의 언급: The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-1bd52eb4c9169b5f"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Install",
-                  "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "연산 장치",
-                  "body": "선택 가능한 경로: If you do have the GPU headroom, override individual agents to different Ollama models without touching yaml:",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-5ac36870bee2edb7"
-                  ],
-                  "scope": "optional",
-                  "path": " / Setup Guide / Authentication Methods / Local LLM (Ollama)",
-                  "summaryKo": "연산 장치 (GPU) 관련 경로는 선택 사항입니다."
-                },
-                {
-                  "title": "데이터 서비스",
-                  "body": "이 문서 경로의 언급: The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-80ca2e3ad12e352d"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Install",
-                  "summaryKo": "설치·시작 경로에서 데이터 서비스 (PostgreSQL) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "서비스 인증",
-                  "body": "이 문서 경로의 요구사항: - Tier-mapped API keys (works out of the box): Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia NIM",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-a777fc954fb3aa1f"
-                  ],
-                  "scope": "required",
-                  "path": " / Getting Started / Prerequisites",
-                  "summaryKo": "이 설치 경로에서는 서비스 인증 조건을 요구합니다."
+                  "path": " / Context Mode / Install",
+                  "summaryKo": "설치·시작 경로에서 Node 24.15.0 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
                   "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).",
+                  "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7a59b13fd132c564"
+                    "e-c255b98f9499e220"
                   ],
                   "scope": "mentioned",
-                  "path": " / Install",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux, Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / Context Mode / Install",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "에이전트 클라이언트",
+                  "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-0d91c595a205eb48"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Context Mode / Install",
+                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
                 {
                   "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                  "body": "현재 사용하는 도구와 호환되는 플러그인 하나를 골라 설치하고 실제 작업에서 기능을 확인해 볼 수 있습니다."
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Install” 절이 시작 지점입니다. 하위 항목으로 Inside the interactive CLI, Use from Claude Code or Codex, Use as a library (pip) 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Install” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                  "body": "목록에 있다는 사실과 각 플러그인의 동작 범위는 다릅니다. 선택한 플러그인 하나의 사용 문서를 읽고 현재 도구에서 설치·호출·결과 확인까지 이어지는지 검토하세요."
                 }
               ],
               "verdict": "해결 문제에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
               "coverage": {
                 "findings": 0,
-                "conditions": 6,
+                "conditions": 3,
                 "hasStart": true
               },
               "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
               "project": {
                 "problem": {
                   "title": "해결 문제",
-                  "body": "문서가 명시한 해결 문제: Real kill chains, not checkbox scans. Decepticon reads an OPPLAN and pursues objectives through whatever path opens up — pivoting, adapting, chaining techniques.",
+                  "body": "문서가 명시한 해결 문제: A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-c289893bd093d0d8"
+                    "e-2b8df768518746f9"
                   ],
                   "exampleOnly": false
                 },
@@ -699,70 +660,37 @@
                 "outputs": [],
                 "conditions": [
                   {
-                    "title": "Python",
-                    "body": "이 문서 경로의 언급: - Uses podman compose (Podman 4.4+ built-in); falls back to the podman-compose Python wrapper on older Podman.",
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-834ebb9afe6f03f1"
+                      "e-f95f5f372bce5816"
                     ],
                     "scope": "mentioned",
-                    "path": " / Setup Guide / Installation / Using Podman instead of Docker",
-                    "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "컨테이너 실행",
-                    "body": "이 문서 경로의 언급: The launcher starts the services on your machine with Docker Compose and opens the terminal CLI.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-1bd52eb4c9169b5f"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Install",
-                    "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "연산 장치",
-                    "body": "선택 가능한 경로: If you do have the GPU headroom, override individual agents to different Ollama models without touching yaml:",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-5ac36870bee2edb7"
-                    ],
-                    "scope": "optional",
-                    "path": " / Setup Guide / Authentication Methods / Local LLM (Ollama)",
-                    "summaryKo": "연산 장치 (GPU) 관련 경로는 선택 사항입니다."
-                  },
-                  {
-                    "title": "데이터 서비스",
-                    "body": "이 문서 경로의 언급: The default start brings up the local core services (LiteLLM, PostgreSQL, Neo4j, Skillogy, LangGraph, and sandbox) and launches the terminal CLI.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-80ca2e3ad12e352d"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Install",
-                    "summaryKo": "설치·시작 경로에서 데이터 서비스 (PostgreSQL) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "서비스 인증",
-                    "body": "이 문서 경로의 요구사항: - Tier-mapped API keys (works out of the box): Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia NIM",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-a777fc954fb3aa1f"
-                    ],
-                    "scope": "required",
-                    "path": " / Getting Started / Prerequisites",
-                    "summaryKo": "이 설치 경로에서는 서비스 인증 조건을 요구합니다."
+                    "path": " / Context Mode / Install",
+                    "summaryKo": "설치·시작 경로에서 Node 24.15.0 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
                     "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: Supported on macOS (Apple Silicon + Intel), Linux (amd64 + arm64), and Windows (amd64 + arm64) — native via PowerShell or via WSL2 (Ubuntu / Kali).",
+                    "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7a59b13fd132c564"
+                      "e-c255b98f9499e220"
                     ],
                     "scope": "mentioned",
-                    "path": " / Install",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux, Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / Context Mode / Install",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "에이전트 클라이언트",
+                    "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-0d91c595a205eb48"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Context Mode / Install",
+                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
                 "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
@@ -771,7 +699,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-c289893bd093d0d8"
+                "e-2b8df768518746f9"
               ],
               "cautions": [],
               "core": []
@@ -780,7 +708,6 @@
               "setup": null,
               "status": "partial",
               "missing": [
-                "용도 분류",
                 "핵심 기능 근거",
                 "입력",
                 "출력"
@@ -797,264 +724,597 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "fa62db1fd2b3a7f7f29e9110c7ac50f7d4e18b76",
+            "readmeSha": "eba4e62f1c1240156790558ffa814233b3066307",
             "analysisReused": false
           }
         },
         {
-          "name": "unslothai/unsloth",
-          "url": "https://github.com/unslothai/unsloth",
-          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "name": "forcedotcom/sf-skills",
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
           "language": "Python",
-          "stars": 82674,
-          "periodStars": 344,
+          "stars": 1265,
+          "periodStars": 4,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "b6789ce4ae77994026a8333d3adf4f5d4cecf58adf039d09e797a0f887695393",
-            "sourceFingerprint": "5c0901211c4474b67f9c65984cae55ec12b94202a617f946ce929277e6b19fab",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "20abef446f6b0fddcba307689a442423f2ce5c9eee3b465845cc586fd6bfb241",
+            "sourceFingerprint": "17bd14310fe2802f20aafd037f9aded04829f407a44af0f358ec8d9baafd893e",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-10T14:36:48.628Z",
+              "links": [
+                {
+                  "path": "plugins/builder/salesforce-development/README.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
+                },
+                {
+                  "path": "docs/media/development-demos/README.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "forcedotcom/sf-skills",
+                "path": "README.md",
+                "sha": "6e20479df90b7b06abe99de3829cfd0e01e73da1",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/forcedotcom/sf-skills/blob/main/README.md"
+              },
+              {
+                "id": "doc-0c0a19578c83",
+                "repository": "forcedotcom/sf-skills",
+                "path": "plugins/builder/salesforce-development/README.md",
+                "sha": "25002c214132ce6c0674f0f7644077ba8fe700ae",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/forcedotcom/sf-skills/blob/main/plugins/builder/salesforce-development/README.md"
+              },
+              {
+                "id": "doc-f1bd61d5dad9",
+                "repository": "forcedotcom/sf-skills",
+                "path": "docs/media/development-demos/README.md",
+                "sha": "cf25472ac2e77cbd94822c77b857736cb89e0ada",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/forcedotcom/sf-skills/blob/main/docs/media/development-demos/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-169b3c4ba6627d9c",
+                "sourceId": "readme",
+                "section": "🔌 Plugins",
+                "line": 72,
+                "kind": "prose",
+                "excerpt": "- Salesforce marketplace manifest — available plugins, descriptions, and source paths"
+              },
+              {
+                "id": "e-5fd89fb54df6d437",
+                "sourceId": "readme",
+                "section": "Salesforce Skills and Plugins Library",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications."
+              },
+              {
+                "id": "e-5146a0b693ab414a",
+                "sourceId": "readme",
+                "section": "Salesforce Skills and Plugins Library",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers."
+              },
+              {
+                "id": "e-321611d146615eae",
+                "sourceId": "doc-0c0a19578c83",
+                "section": "Quick Start",
+                "line": 9,
+                "kind": "prose",
+                "excerpt": "For Codex CLI 0.145.0 or later on a POSIX host with Bash and Python 3.8 or later, see Use with Codex (beta)."
+              },
+              {
+                "id": "e-56f674bca63f3693",
+                "sourceId": "doc-0c0a19578c83",
+                "section": "Quick Start",
+                "line": 9,
+                "kind": "prose",
+                "excerpt": "- Node.js LTS."
+              },
+              {
+                "id": "e-8d5de452f73b2592",
+                "sourceId": "readme",
+                "section": "Salesforce Skills and Plugins Library",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest."
+              },
+              {
+                "id": "e-bcae1cce18a82026",
+                "sourceId": "doc-0c0a19578c83",
+                "section": "Quick Start",
+                "line": 9,
+                "kind": "prose",
+                "excerpt": "This quick start covers Claude Code."
+              },
+              {
+                "id": "e-c2ebf7be73354901",
+                "sourceId": "readme",
+                "section": "Directory Structure",
+                "line": 100,
+                "kind": "prose",
+                "excerpt": "- SKILL.md (required): Instructions and YAML front matter."
+              },
+              {
+                "id": "e-bb62c60b7bd568f6",
+                "sourceId": "doc-0c0a19578c83",
+                "section": "Example Prompts",
+                "line": 43,
+                "kind": "prose",
+                "excerpt": "Once you're all set up, use natural language to describe what you want to do; there's no need to memorize any slash commands:"
+              }
+            ],
+            "source": "https://github.com/forcedotcom/sf-skills#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-5fd89fb54df6d437"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "AI 에이전트 스킬",
+            "purpose": "AI 에이전트가 특정 작업을 수행할 때 참고할 절차와 기능을 제공하는 프로젝트 유형입니다.",
+            "audience": "AI 코딩·연구 에이전트를 사용하는 개발자·연구자",
+            "scenario": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": {
+              "heading": "🚀 Usage",
+              "steps": [],
+              "command": "",
+              "excerpt": ""
+            },
+            "article": {
+              "title": "forcedotcom/sf-skills · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 설명한 목적: This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [
+                {
+                  "title": "스킬의 구성과 로딩",
+                  "body": "문서 설명: - SKILL.md (required): Instructions and YAML front matter.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-c2ebf7be73354901"
+                  ],
+                  "summaryKo": "작업별 지침·스크립트·자료를 스킬로 묶고 에이전트가 필요할 때 읽도록 합니다."
+                },
+                {
+                  "title": "작업 절차와 검토 산출물",
+                  "body": "문서 설명: Once you're all set up, use natural language to describe what you want to do; there's no need to memorize any slash commands:",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-bb62c60b7bd568f6"
+                  ],
+                  "summaryKo": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다."
+                }
+              ],
+              "conditions": [
+                {
+                  "title": "Python",
+                  "body": "이 문서 경로의 언급: For Codex CLI 0.145.0 or later on a POSIX host with Bash and Python 3.8 or later, see Use with Codex (beta).",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-321611d146615eae"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / salesforce-development / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 Python 3.8 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 언급: - Node.js LTS.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-56f674bca63f3693"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / salesforce-development / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "에이전트 클라이언트",
+                  "body": "이 문서 경로의 언급: This quick start covers Claude Code.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-bcae1cce18a82026"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / salesforce-development / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "README의 “🚀 Usage” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "스킬이 없는 경우와 연결한 경우에 같은 작업을 시켜 결과물의 절차와 품질을 비교하세요. 설치 성공과 실제 적용 여부를 나눠 확인하면 필요한 스킬만 선택하는 데 도움이 됩니다."
+                }
+              ],
+              "verdict": "필요한 작업의 SKILL.md와 부속 자료를 함께 가져와 적용할 수 있는지 확인하세요. 추가 확인: 입력·출력.",
+              "coverage": {
+                "findings": 2,
+                "conditions": 3,
+                "hasStart": true
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: This repository provides Salesforce agent skills, plugins, and sample apps for building applications. It includes skills for Agentforce agents, Lightning apps, Flow, Apex, SOQL, Lightning Web Components (LWC), UI bundles, objects and fields, permission sets, and related areas. The builder plugins package skills with additional capabilities such as agents, hooks, commands, and Model Context Protocol (MCP) servers. Each client loads the components supported by that plugin's manifest.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-8d5de452f73b2592"
+                  ]
+                },
+                "inputs": [],
+                "outputs": [],
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "이 문서 경로의 언급: For Codex CLI 0.145.0 or later on a POSIX host with Bash and Python 3.8 or later, see Use with Codex (beta).",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-321611d146615eae"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / salesforce-development / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 Python 3.8 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 언급: - Node.js LTS.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-56f674bca63f3693"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / salesforce-development / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "에이전트 클라이언트",
+                    "body": "이 문서 경로의 언급: This quick start covers Claude Code.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-bcae1cce18a82026"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / salesforce-development / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-c2ebf7be73354901"
+              ],
+              "cautions": [],
+              "core": [
+                {
+                  "title": "스킬의 구성과 로딩",
+                  "body": "작업별 지침·스크립트·자료를 스킬로 묶고 에이전트가 필요할 때 읽도록 합니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-c2ebf7be73354901"
+                  ]
+                },
+                {
+                  "title": "작업 절차와 검토 산출물",
+                  "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-bb62c60b7bd568f6"
+                  ]
+                }
+              ]
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "입력",
+                "출력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "6e20479df90b7b06abe99de3829cfd0e01e73da1",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "language": "Python",
+          "stars": 269963,
+          "periodStars": 376,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "047b0ccea0fadeeba16bc0b33277da27b56ba06ec481ebe3c0d0a3288d2332d6",
+            "sourceFingerprint": "2ed6fb4f4e0a071bf77598b253d480c679b26302edb28470eaf93f0c47f2e24d",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-10T14:36:48.628Z",
               "links": []
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "unslothai/unsloth",
+                "repository": "NousResearch/hermes-agent",
                 "path": "README.md",
-                "sha": "1399db9020553ecff8beba42c7de64a19f2f59f5",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/unslothai/unsloth/blob/main/README.md"
+                "sha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-451b6c79e505eaa6",
+                "id": "e-91077cc87b6d9a2e",
                 "sourceId": "readme",
-                "section": "Run & Build with AI",
-                "line": 88,
+                "section": "Skip the API-key collection — Nous Portal",
+                "line": 125,
                 "kind": "prose",
-                "excerpt": "Search & RAG: Use private and unlimited web search, deep research, auto-compaction (rolling context window) and RAG."
+                "excerpt": "- Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub."
               },
               {
-                "id": "e-694d8b75a9a1a32c",
+                "id": "e-449b2402e8ba8922",
                 "sourceId": "readme",
-                "section": "Run & Build with AI",
-                "line": 88,
+                "section": "Hermes Agent ☤",
+                "line": 5,
                 "kind": "prose",
-                "excerpt": "Agents & Tools: Use local models with Claude Code, Codex, and MCP, including tool calling and code execution."
+                "excerpt": "Voice memo transcription, cross-platform conversation continuity."
               },
               {
-                "id": "e-07c8687f35358d21",
+                "id": "e-05cd669d580e5f7e",
                 "sourceId": "readme",
-                "section": "Advanced launch options",
-                "line": 346,
+                "section": "Documentation",
+                "line": 164,
                 "kind": "prose",
-                "excerpt": "| | UNSLOTHPYTHON=3.12 | Pin the Python version."
+                "excerpt": "& Toolsets | 40+ tools, toolset system, terminal backends | | Skills System | Procedural memory, Skills Hub, creating skills | | Memory | Persistent memory, user profiles, best practices | | MCP Integration | Connect any MCP server for extended capabilities | | Cron Scheduling | Scheduled tasks with platform delivery | | Context Files | Project context that shapes every conversation | | Architecture | Project structure, agent loop, key classes | | Contributing | Development setup, PR process, code style | | CLI Reference | All commands and flags | |"
               },
               {
-                "id": "e-7225f1a020eb0a95",
+                "id": "e-150066f81eb13ae8",
                 "sourceId": "readme",
-                "section": "Docker",
-                "line": 179,
+                "section": "Documentation",
+                "line": 164,
                 "kind": "prose",
-                "excerpt": "Use our Docker image ."
+                "excerpt": "| | Skills System | Procedural memory, Skills Hub, creating skills | | Memory | Persistent memory, user profiles, best practices | | MCP Integration | Connect any MCP server for extended capabilities | | Cron Scheduling | Scheduled tasks with platform delivery | | Context Files | Project context that shapes every conversation | | Architecture | Project structure, agent loop, key classes | | Contributing | Development setup, PR process, code style | | CLI Reference | All commands and flags | | Environment Variables | Complete env var reference"
               },
               {
-                "id": "e-b91a9fb92184aad5",
+                "id": "e-d72edf49a73b000c",
                 "sourceId": "readme",
-                "section": "Train & Deploy",
-                "line": 98,
+                "section": "Skip the API-key collection — Nous Portal",
+                "line": 125,
                 "kind": "prose",
-                "excerpt": "Fine-tuning: Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with no accuracy loss Complete support: Supports reinforcement learning, LoRA, QLoRA, full fine tuning, pretraining, RL, GRPO, DPO, and FP8."
+                "excerpt": "- Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub. No extra accounts."
               },
               {
-                "id": "e-e98c4de4451c3e1b",
+                "id": "e-5557f9ce61a1b70d",
                 "sourceId": "readme",
-                "section": "Remote HTTPS & LAN Access",
-                "line": 211,
+                "section": "Windows (native, PowerShell)",
+                "line": 43,
                 "kind": "prose",
-                "excerpt": "LAN Access (home network): Settings > API keys > LAN access"
+                "excerpt": "The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM."
               },
               {
-                "id": "e-d5e9ac293ee9d730",
+                "id": "e-d5d516097f08b3dd",
                 "sourceId": "readme",
-                "section": "Unsloth Desktop (recommended)",
-                "line": 131,
+                "section": "Windows (native, PowerShell)",
+                "line": 43,
                 "kind": "prose",
-                "excerpt": "Windows (x64 and ARM64) Download"
+                "excerpt": "> Heads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively."
               }
             ],
-            "source": "https://github.com/unslothai/unsloth#readme",
+            "source": "https://github.com/NousResearch/hermes-agent#readme",
             "classification": {
               "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "⚡ Get started",
-              "steps": [
-                "macOS, Linux, WSL:",
-                "Windows:",
-                "Docker:"
+              "evidenceIds": [
+                "e-91077cc87b6d9a2e"
               ],
-              "command": "curl -fsSL https://unsloth.ai/install.sh | sh",
-              "excerpt": ""
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "음성 제작",
+            "purpose": "텍스트나 음성 자료를 음성 콘텐츠로 만드는 작업에 사용하는 도구 유형입니다.",
+            "audience": "음성 콘텐츠 제작자·오디오 기능 개발자",
+            "scenario": "짧은 샘플로 음성 생성 품질을 비교한 뒤 내레이션 제작 흐름에 적용해 볼 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": {
+              "heading": "Getting Started",
+              "steps": [],
+              "command": "",
+              "excerpt": "📖 Full documentation →"
             },
             "article": {
-              "title": "unslothai/unsloth · 프로젝트 분석 노트",
+              "title": "NousResearch/hermes-agent · 프로젝트 분석 노트",
               "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+                "문서에서 설명한 목적: - Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub. No extra accounts.",
+                "문서에서 확인한 입력: 텍스트. 출력: 생성 음성. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
               ],
-              "findings": [],
+              "findings": [
+                {
+                  "title": "음성을 텍스트로 옮기는 작업",
+                  "body": "문서 설명: Voice memo transcription, cross-platform conversation continuity.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-449b2402e8ba8922"
+                  ],
+                  "summaryKo": "녹음된 음성을 텍스트로 옮기는 전사 기능을 다룹니다."
+                },
+                {
+                  "title": "작업 정보의 유지",
+                  "body": "문서 설명: & Toolsets | 40+ tools, toolset system, terminal backends | | Skills System | Procedural memory, Skills Hub, creating skills | | Memory | Persistent memory, user profiles, best practices | | MCP Integration | Connect any MCP server for extended capabilities | | Cron Scheduling | Scheduled tasks with platform delivery | | Context Files | Project context that shapes every conversation | | Architecture | Project structure, agent loop, key classes | | Contributing | Development setup, PR process, code style | | CLI Reference | All commands and flags | |",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-05cd669d580e5f7e"
+                  ],
+                  "summaryKo": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다."
+                }
+              ],
               "conditions": [
                 {
                   "title": "Python",
-                  "body": "이 문서 경로의 언급: | | UNSLOTHPYTHON=3.12 | Pin the Python version.",
+                  "body": "이 문서 경로의 언급: The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-07c8687f35358d21"
+                    "e-5557f9ce61a1b70d"
                   ],
                   "scope": "mentioned",
-                  "path": " / 📥 Advanced Installation / Advanced launch options",
-                  "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)",
+                  "summaryKo": "설치·시작 경로에서 Python 3.14 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
-                  "title": "컨테이너 실행",
-                  "body": "이 문서 경로의 언급: Use our Docker image .",
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 언급: The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7225f1a020eb0a95"
+                    "e-5557f9ce61a1b70d"
                   ],
                   "scope": "mentioned",
-                  "path": " / 📥 Install / Unsloth Studio (web UI) / Docker",
-                  "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "연산 장치",
-                  "body": "이 문서 경로의 언급: Fine-tuning: Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with no accuracy loss Complete support: Supports reinforcement learning, LoRA, QLoRA, full fine tuning, pretraining, RL, GRPO, DPO, and FP8.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-b91a9fb92184aad5"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / ⭐ Features / Train & Deploy",
-                  "summaryKo": "설치·시작 경로에서 연산 장치 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "서비스 인증",
-                  "body": "이 문서 경로의 언급: LAN Access (home network): Settings > API keys > LAN access",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-e98c4de4451c3e1b"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / 📥 Install / Unsloth Studio (web UI) / Remote HTTPS & LAN Access",
-                  "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)",
+                  "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
                   "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: Windows (x64 and ARM64) Download",
+                  "body": "이 문서 경로의 언급: > Heads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-d5e9ac293ee9d730"
+                    "e-d5d516097f08b3dd"
                   ],
                   "scope": "mentioned",
-                  "path": " / 📥 Install / Unsloth Desktop (recommended)",
+                  "path": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)",
                   "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
                 {
                   "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                  "body": "짧은 샘플로 음성 생성 품질을 비교한 뒤 내레이션 제작 흐름에 적용해 볼 수 있습니다."
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “⚡ Get started” 절이 시작 지점입니다. 하위 항목으로 macOS, Linux, WSL:, Windows:, Docker: 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Getting Started” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                  "body": "같은 문장과 음성 샘플로 발음·말투·긴 문장의 연결 상태를 비교하세요. 짧은 샘플이 만족스럽더라도 실제 길이의 자료에서 결과가 유지되는지 확인해야 제작 흐름에 맞는지 판단할 수 있습니다."
                 }
               ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
+              "verdict": "음성을 텍스트로 옮기는 작업에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다.",
               "coverage": {
-                "findings": 0,
-                "conditions": 5,
+                "findings": 2,
+                "conditions": 3,
                 "hasStart": true
               },
               "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
               "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: - Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub. No extra accounts.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-d72edf49a73b000c"
+                  ]
+                },
+                "inputs": [
+                  {
+                    "title": "텍스트",
+                    "body": "음성으로 변환할 텍스트를 입력으로 받는 흐름입니다. 원문: “- Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub.”",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-91077cc87b6d9a2e"
+                    ],
+                    "exampleOnly": false,
+                    "summaryKo": "음성으로 변환할 텍스트를 입력합니다."
+                  }
+                ],
+                "outputs": [
+                  {
+                    "title": "생성 음성",
+                    "body": "텍스트나 음성 생성 작업의 결과로 음성을 다룹니다. 원문: “- Tool Gateway — web search, image generation (FAL), text-to-speech (OpenAI), cloud browser (Browser Use), all routed through your sub.”",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-91077cc87b6d9a2e"
+                    ],
+                    "exampleOnly": false,
+                    "summaryKo": "음성을 생성합니다."
+                  }
+                ],
                 "conditions": [
                   {
                     "title": "Python",
-                    "body": "이 문서 경로의 언급: | | UNSLOTHPYTHON=3.12 | Pin the Python version.",
+                    "body": "이 문서 경로의 언급: The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-07c8687f35358d21"
+                      "e-5557f9ce61a1b70d"
                     ],
                     "scope": "mentioned",
-                    "path": " / 📥 Advanced Installation / Advanced launch options",
-                    "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)",
+                    "summaryKo": "설치·시작 경로에서 Python 3.14 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
-                    "title": "컨테이너 실행",
-                    "body": "이 문서 경로의 언급: Use our Docker image .",
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 언급: The source installer delegates Python 3.14, Node.js, npm, pnpm, ripgrep, FFmpeg, and Python dependencies to PM.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7225f1a020eb0a95"
+                      "e-5557f9ce61a1b70d"
                     ],
                     "scope": "mentioned",
-                    "path": " / 📥 Install / Unsloth Studio (web UI) / Docker",
-                    "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "연산 장치",
-                    "body": "이 문서 경로의 언급: Fine-tuning: Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with no accuracy loss Complete support: Supports reinforcement learning, LoRA, QLoRA, full fine tuning, pretraining, RL, GRPO, DPO, and FP8.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-b91a9fb92184aad5"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / ⭐ Features / Train & Deploy",
-                    "summaryKo": "설치·시작 경로에서 연산 장치 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "서비스 인증",
-                    "body": "이 문서 경로의 언급: LAN Access (home network): Settings > API keys > LAN access",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-e98c4de4451c3e1b"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / 📥 Install / Unsloth Studio (web UI) / Remote HTTPS & LAN Access",
-                    "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)",
+                    "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
                     "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: Windows (x64 and ARM64) Download",
+                    "body": "이 문서 경로의 언급: > Heads up: Native Windows runs Hermes without WSL — CLI, gateway, TUI, and tools all work natively.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-d5e9ac293ee9d730"
+                      "e-d5d516097f08b3dd"
                     ],
                     "scope": "mentioned",
-                    "path": " / 📥 Install / Unsloth Desktop (recommended)",
+                    "path": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)",
                     "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
@@ -1063,23 +1323,36 @@
                 "ioScope": null,
                 "setup": null
               },
-              "verdictEvidenceIds": [],
+              "verdictEvidenceIds": [
+                "e-449b2402e8ba8922"
+              ],
               "cautions": [],
-              "core": []
+              "core": [
+                {
+                  "title": "음성을 텍스트로 옮기는 작업",
+                  "body": "녹음된 음성을 텍스트로 옮기는 전사 기능을 다룹니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-449b2402e8ba8922"
+                  ]
+                },
+                {
+                  "title": "작업 정보의 유지",
+                  "body": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-05cd669d580e5f7e"
+                  ]
+                }
+              ]
             },
             "quality": {
               "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력"
-              ],
+              "status": "complete",
+              "missing": [],
               "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
+                "input": "documented",
+                "output": "documented"
               },
               "notApplicable": [],
               "representatives": {
@@ -1089,7 +1362,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "1399db9020553ecff8beba42c7de64a19f2f59f5",
+            "readmeSha": "0bb5282dcf5b0daa162a5d843782eb39e5da0499",
             "analysisReused": false
           }
         },
@@ -1098,8 +1371,8 @@
           "url": "https://github.com/hindsightai/hindsight",
           "description": "Hindsight: Agent Memory That Learns",
           "language": "Python",
-          "stars": 66931,
-          "periodStars": 1563,
+          "stars": 69229,
+          "periodStars": 2236,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
@@ -1486,609 +1759,39 @@
           }
         },
         {
-          "name": "ruvnet/ruflo",
-          "url": "https://github.com/ruvnet/ruflo",
-          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-          "language": "TypeScript",
-          "stars": 83620,
-          "periodStars": 470,
+          "name": "XiaomingX/ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "language": "CSS",
+          "stars": 10639,
+          "periodStars": 1193,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "c73b1f39de0f254882b7bc1c630f2f8231942b9417af3ec7ad8ca0dab298eb79",
-            "sourceFingerprint": "9be08e7a48897eef8312af12dbc3c1d33f3c2a6051f978180df056dec6f32aca",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "6a56b2d2daf5bd66e8f7f355a43b8f59db60b91286f1173ad60708ef210254c5",
+            "sourceFingerprint": "89db0ba41f73ebc6528ee508db258a687b0e0b49c1251b4ea144a05eb05ec826",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
-              "links": [
-                {
-                  "path": "docs/USERGUIDE.md",
-                  "status": "unavailable",
-                  "reason": "timeout",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
-                },
-                {
-                  "path": "docs/metaharness-user-guide.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "ruvnet/ruflo",
-                "path": "README.md",
-                "sha": "64cccfeb19a67553e04f549ad8b969af059b3705",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/ruvnet/ruflo/blob/main/README.md"
-              },
-              {
-                "id": "doc-8210c27ee65c",
-                "repository": "ruvnet/ruflo",
-                "path": "docs/metaharness-user-guide.md",
-                "sha": "f6be6a05de23a30543488a1fd702cbf7273fb140",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/ruvnet/ruflo/blob/main/docs/metaharness-user-guide.md"
-              }
-            ],
-            "evidence": [
-              {
-                "id": "e-be5bf3ca83fa7c00",
-                "sourceId": "readme",
-                "section": "Memory & Knowledge",
-                "line": 271,
-                "kind": "prose",
-                "excerpt": "| Plugin | What it does | |--------|-------------| | ruflo-agentdb | Fast vector database for agent memory | | ruflo-rag-memory | Smart retrieval — hybrid search, graph hops, diversity ranking | | ruflo-rvf | Save and restore agent memory across sessions | | ruflo-ruvector | ruvector — GPU-accelerated search, Graph RAG, 103 tools | | ruflo-knowledge-graph | Build and traverse entity relationship maps |"
-              },
-              {
-                "id": "e-f23014c9aa26dba1",
-                "sourceId": "readme",
-                "section": "Choose your next capability",
-                "line": 222,
-                "kind": "prose",
-                "excerpt": "See audit + scripts/benchmark-intelligence.mjs | | Background Workers | 12 auto-triggered workers (audit, optimize, testgaps, etc.) | | Plugin Marketplace | 48 native Claude Code plugins + 14 in-tree npm plugins | | Multi-Provider | Claude, GPT, Gemini, Cohere, Ollama with smart routing | | Security | AIDefence, input validation, CVE remediation, path traversal prevention | | Agent Federation | Cross-installation agent collaboration with zero-trust security | | MetaHarness | Audit your AI agent setup before you ship."
-              },
-              {
-                "id": "e-8b78f39ce3221a32",
-                "sourceId": "readme",
-                "section": "ruOS Desktop",
-                "line": 34,
-                "kind": "prose",
-                "excerpt": "Get ruOS free → · Connect it to ChatGPT or Claude via MCP: https://ruos.cognitum.one/mcp"
-              },
-              {
-                "id": "e-892bb30b0266b6b5",
-                "sourceId": "readme",
-                "section": "How do two teams exchange work?",
-                "line": 366,
-                "kind": "prose",
-                "excerpt": "| Capability | Claude Code Alone | + Ruflo | |------------|-------------------|---------| | Agent Collaboration | Isolated, no shared context | Swarms with shared memory and consensus | | Coordination | Manual orchestration | Queen-led hierarchy (Raft, Byzantine, Gossip) | | Memory | Session-only | HNSW vector memory with sub-ms retrieval | | Learning | Static behavior | SONA self-learning with pattern matching | | Task Routing | You decide | Intelligent routing (89% accuracy) | | Background Workers | None | 12 auto-triggered workers | | LLM Providers |"
-              },
-              {
-                "id": "e-6934bb4727c81943",
-                "sourceId": "readme",
-                "section": "CLI Install",
-                "line": 104,
-                "kind": "prose",
-                "excerpt": "The npx ruflo@latest init wizard line works natively in PowerShell and cmd."
-              },
-              {
-                "id": "e-69f2d69c8efce46e",
-                "sourceId": "doc-8210c27ee65c",
-                "section": "\"ELIFECYCLE Command failed with exit code 1\" on pnpm install",
-                "line": 453,
-                "kind": "prose",
-                "excerpt": "Usually transient network ECONNRESET on sharp / onnxruntime-node postinstall."
-              },
-              {
-                "id": "e-b377f78169dcefb8",
-                "sourceId": "readme",
-                "section": "CLI Install",
-                "line": 104,
-                "kind": "prose",
-                "excerpt": "macOS / Linux / WSL / Git-Bash:"
-              },
-              {
-                "id": "e-fa634a3b63104c50",
-                "sourceId": "readme",
-                "section": "Install and open the console",
-                "line": 160,
-                "kind": "prose",
-                "excerpt": "Use Claude Code 2.1.287 or later."
-              }
-            ],
-            "source": "https://github.com/ruvnet/ruflo#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "CLI Install",
-              "steps": [],
-              "command": "# One-line install (POSIX shells only — see Windows note below)\ncurl -fsSL https://cdn.jsdelivr.net/gh/ruvnet/ruflo@main/scripts/install.sh | bash",
-              "excerpt": ""
-            },
-            "article": {
-              "title": "ruvnet/ruflo · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [
-                {
-                  "title": "Node.js",
-                  "body": "이 문서 경로의 언급: Usually transient network ECONNRESET on sharp / onnxruntime-node postinstall.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-69f2d69c8efce46e"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / MetaHarness User Guide (ADR-150) / Troubleshooting / \"ELIFECYCLE Command failed with exit code 1\" on pnpm install",
-                  "summaryKo": "설치·시작 경로에서 node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: macOS / Linux / WSL / Git-Bash:",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-b377f78169dcefb8"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Run your first task / CLI Install",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "에이전트 클라이언트",
-                  "body": "이 문서 경로의 언급: Use Claude Code 2.1.287 or later.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-fa634a3b63104c50"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Mission Control / Install and open the console",
-                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                }
-              ],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “CLI Install” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 3,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [
-                  {
-                    "title": "Node.js",
-                    "body": "이 문서 경로의 언급: Usually transient network ECONNRESET on sharp / onnxruntime-node postinstall.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-69f2d69c8efce46e"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / MetaHarness User Guide (ADR-150) / Troubleshooting / \"ELIFECYCLE Command failed with exit code 1\" on pnpm install",
-                    "summaryKo": "설치·시작 경로에서 node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: macOS / Linux / WSL / Git-Bash:",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-b377f78169dcefb8"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Run your first task / CLI Install",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "에이전트 클라이언트",
-                    "body": "이 문서 경로의 언급: Use Claude Code 2.1.287 or later.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-fa634a3b63104c50"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Mission Control / Install and open the console",
-                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  }
-                ],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "64cccfeb19a67553e04f549ad8b969af059b3705",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "mksglu/context-mode",
-          "url": "https://github.com/mksglu/context-mode",
-          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-          "language": "JavaScript",
-          "stars": 35210,
-          "periodStars": 117,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "3194dd84b9a6de75264391dd7dc7ffcbc9300433f6446655bd583b39155066bf",
-            "sourceFingerprint": "fa32d44aeb2f4906647a7606939bf22b57945085d37df8703f4062e6c4d481f9",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
-              "links": [
-                {
-                  "path": "docs/architecture/adr/ADR-0023-native-install.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
-                },
-                {
-                  "path": "bench/evidence/try-it-2026-11-02/README.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "mksglu/context-mode",
-                "path": "README.md",
-                "sha": "eba4e62f1c1240156790558ffa814233b3066307",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
-              },
-              {
-                "id": "doc-f19ff7cb6644",
-                "repository": "mksglu/context-mode",
-                "path": "docs/architecture/adr/ADR-0023-native-install.md",
-                "sha": "bd04b3c4a4e14264bcb7ff2bbcfdc0f7a82fe83c",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/mksglu/context-mode/blob/main/docs/architecture/adr/ADR-0023-native-install.md"
-              },
-              {
-                "id": "doc-d0fdfdf0097b",
-                "repository": "mksglu/context-mode",
-                "path": "bench/evidence/try-it-2026-11-02/README.md",
-                "sha": "0aba21b57b332112beacce03c13d4a0d180a09be",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/mksglu/context-mode/blob/main/bench/evidence/try-it-2026-11-02/README.md"
-              }
-            ],
-            "evidence": [
-              {
-                "id": "e-640d68b6997507c0",
-                "sourceId": "doc-f19ff7cb6644",
-                "section": "Claude Code (owner decision, 2026-10-27)",
-                "line": 24,
-                "kind": "prose",
-                "excerpt": "- When v2 is on main, the marketplace lives on main (.claude-plugin/marketplace.json) and points at a plugin subfolder (for example ./plugins/claude-code) that holds the built files."
-              },
-              {
-                "id": "e-4759bc2a88f51449",
-                "sourceId": "doc-f19ff7cb6644",
-                "section": "ADR-0023: Native install per agent",
-                "line": 1,
-                "kind": "prose",
-                "excerpt": "- Amends: ADR-0019 (setup becomes fallback and repair), ADR-0020 (hooks and skills still on every agent; the native step carries them where the host can), ADR-0013 (release writes the Claude Code plugin folder)."
-              },
-              {
-                "id": "e-5dd01d9484259f5d",
-                "sourceId": "readme",
-                "section": "Context Mode",
-                "line": 1,
-                "kind": "prose",
-                "excerpt": "It keeps tool output out of your agent's context window and keeps all usage data on your machine."
-              },
-              {
-                "id": "e-890efa14e0f0adc5",
-                "sourceId": "readme",
-                "section": "Adoption: stars and npm downloads",
-                "line": 31,
-                "kind": "prose",
-                "excerpt": "\"MCP server that reduces Claude Code context consumption by 98%\" reached the front page with 570+ points and 107 comments on 2026-02-28 (thread)."
-              },
-              {
-                "id": "e-f95f5f372bce5816",
-                "sourceId": "readme",
-                "section": "Install",
-                "line": 50,
-                "kind": "prose",
-                "excerpt": "The plugin needs Node 24.15.0 or later, from the engines field in package.json."
-              },
-              {
-                "id": "e-2b8df768518746f9",
-                "sourceId": "readme",
-                "section": "Why",
-                "line": 18,
-                "kind": "prose",
-                "excerpt": "A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for."
-              },
-              {
-                "id": "e-c255b98f9499e220",
-                "sourceId": "readme",
-                "section": "Install",
-                "line": 50,
-                "kind": "prose",
-                "excerpt": "On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it."
-              },
-              {
-                "id": "e-0d91c595a205eb48",
-                "sourceId": "readme",
-                "section": "Install",
-                "line": 50,
-                "kind": "prose",
-                "excerpt": "Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode"
-              }
-            ],
-            "source": "https://github.com/mksglu/context-mode#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [
-                "e-640d68b6997507c0"
-              ],
-              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
-            },
-            "category": "플러그인 모음",
-            "purpose": "기존 도구에 추가할 플러그인을 찾아 설치하는 데 사용하는 프로젝트 유형입니다.",
-            "audience": "지원 도구의 기능을 확장하려는 사용자",
-            "scenario": "현재 사용하는 도구와 호환되는 플러그인 하나를 골라 설치하고 실제 작업에서 기능을 확인해 볼 수 있습니다.",
-            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
-            "start": {
-              "heading": "Install",
-              "steps": [],
-              "command": "claude plugin marketplace add mksglu/context-mode\nclaude plugin install context-mode@context-mode",
-              "excerpt": ""
-            },
-            "article": {
-              "title": "mksglu/context-mode · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서가 명시한 해결 문제: A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [
-                {
-                  "title": "Node.js",
-                  "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-f95f5f372bce5816"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Context Mode / Install",
-                  "summaryKo": "설치·시작 경로에서 Node 24.15.0 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-c255b98f9499e220"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Context Mode / Install",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "에이전트 클라이언트",
-                  "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-0d91c595a205eb48"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Context Mode / Install",
-                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                }
-              ],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "현재 사용하는 도구와 호환되는 플러그인 하나를 골라 설치하고 실제 작업에서 기능을 확인해 볼 수 있습니다."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Install” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "목록에 있다는 사실과 각 플러그인의 동작 범위는 다릅니다. 선택한 플러그인 하나의 사용 문서를 읽고 현재 도구에서 설치·호출·결과 확인까지 이어지는지 검토하세요."
-                }
-              ],
-              "verdict": "해결 문제에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 3,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": {
-                  "title": "해결 문제",
-                  "body": "문서가 명시한 해결 문제: A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-2b8df768518746f9"
-                  ],
-                  "exampleOnly": false
-                },
-                "inputs": [],
-                "outputs": [],
-                "conditions": [
-                  {
-                    "title": "Node.js",
-                    "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-f95f5f372bce5816"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Context Mode / Install",
-                    "summaryKo": "설치·시작 경로에서 Node 24.15.0 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-c255b98f9499e220"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Context Mode / Install",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "에이전트 클라이언트",
-                    "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-0d91c595a205eb48"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Context Mode / Install",
-                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  }
-                ],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [
-                "e-2b8df768518746f9"
-              ],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "핵심 기능 근거",
-                "입력",
-                "출력"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "eba4e62f1c1240156790558ffa814233b3066307",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "PurpleDoubleD/locally-uncensored",
-          "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-          "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-          "language": "TypeScript",
-          "stars": 5734,
-          "periodStars": 463,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "23a4c1608cc3730ab77ec2f1962f5c3924270d2b2e960800a4a498a6d08bf65c",
-            "sourceFingerprint": "98944e4ada830810ab4331c00826216a8f927fe45e839548078c1f09859ff51a",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-10T14:36:48.628Z",
               "links": []
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "PurpleDoubleD/locally-uncensored",
+                "repository": "XiaomingX/ai-money-maker-handbook",
                 "path": "README.md",
-                "sha": "61958bf0acb36c84caa63cfe114bcd374b6d1e1e",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/PurpleDoubleD/locally-uncensored/blob/master/README.md"
+                "sha": "b3aed9ee3bc211951430e292e9d91c00a2b7e4de",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/XiaomingX/ai-money-maker-handbook/blob/main/README.md"
               }
             ],
-            "evidence": [
-              {
-                "id": "e-d8d3f0f52cd5ac00",
-                "sourceId": "readme",
-                "section": "What is in the box",
-                "line": 108,
-                "kind": "prose",
-                "excerpt": "Web search and fetch, reading and writing files, a shell, code execution, screenshots, image and video generation, and your own MCP servers on top."
-              }
-            ],
-            "source": "https://github.com/PurpleDoubleD/locally-uncensored#readme",
+            "evidence": [],
+            "source": "https://github.com/XiaomingX/ai-money-maker-handbook#readme",
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [],
@@ -2101,7 +1804,7 @@
             "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
             "start": null,
             "article": {
-              "title": "PurpleDoubleD/locally-uncensored · 프로젝트 분석 노트",
+              "title": "XiaomingX/ai-money-maker-handbook · 프로젝트 분석 노트",
               "paragraphs": [
                 "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
@@ -2167,104 +1870,236 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "61958bf0acb36c84caa63cfe114bcd374b6d1e1e",
+            "readmeSha": "b3aed9ee3bc211951430e292e9d91c00a2b7e4de",
             "analysisReused": false
           }
         },
         {
-          "name": "langbot-app/LangBot",
-          "url": "https://github.com/langbot-app/LangBot",
-          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-          "language": "Python",
-          "stars": 20261,
-          "periodStars": 282,
+          "name": "zed-industries/gpui",
+          "url": "https://github.com/zed-industries/gpui",
+          "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+          "language": "Rust",
+          "stars": 4170,
+          "periodStars": 918,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "a220c2a05d98b3e15cd21f5f64b7bec047a6324b54b6c9a6c8fe17bba70304f9",
-            "sourceFingerprint": "6701665daf6f5f558010d1913809858da9890843bbf3ce00e426e1717077d8ea",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "713a820326502564d38d8963475cff1d8e8ab0d63ab8aa949f730b88a7810fd2",
+            "sourceFingerprint": "021fb84d69c3d137ba6e278496762fa84b289450042ff2b227425781e309ace7",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
-              "links": [
+              "checkedAt": "2026-12-10T14:36:48.628Z",
+              "links": []
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "zed-industries/gpui",
+                "path": "README.md",
+                "sha": "4f9a3a205256e8f40817310170464f157be00be4",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/zed-industries/gpui/blob/main/README.md"
+              }
+            ],
+            "evidence": [],
+            "source": "https://github.com/zed-industries/gpui#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [],
+              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+            },
+            "category": "용도 분류 미확정",
+            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
+            "audience": null,
+            "scenario": null,
+            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "start": null,
+            "article": {
+              "title": "zed-industries/gpui · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [],
+              "conditions": [],
+              "workflow": [
                 {
-                  "path": "README_CN.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "title": "적용할 작업 정하기",
+                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
                 },
                 {
-                  "path": "README_TW.md",
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "시작 절을 자동으로 찾지 못했습니다. 저장소의 공식 README에서 설치 문서나 사용 예 링크를 찾아 실행 경로를 확인해야 합니다."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                }
+              ],
+              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
+              "coverage": {
+                "findings": 0,
+                "conditions": 0,
+                "hasStart": false
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": null,
+                "inputs": [],
+                "outputs": [],
+                "conditions": [],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [],
+              "cautions": [],
+              "core": []
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "용도 분류",
+                "핵심 기능 근거",
+                "시작 경로",
+                "해결 문제",
+                "입력",
+                "출력",
+                "도입 조건"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "4f9a3a205256e8f40817310170464f157be00be4",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "language": "TypeScript",
+          "stars": 92070,
+          "periodStars": 104,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "2554d575a357e3ef015513e11ef74e137162895a7f468682c3fc56533ad7ee99",
+            "sourceFingerprint": "07d2c1af473990595f1fcdfbf4a35ca8f4d82c6e46978b422f58dea470ac1c5d",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-10T14:36:48.628Z",
+              "links": [
+                {
+                  "path": "SELF_HOSTING.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
+                },
+                {
+                  "path": "README.zh-CN.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
                 }
               ]
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "langbot-app/LangBot",
+                "repository": "koala73/worldmonitor",
                 "path": "README.md",
-                "sha": "ab4e003f81b0e462a73c4c16794d76ed32d9deb5",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/langbot-app/LangBot/blob/master/README.md"
+                "sha": "31f6b899f0e05caaeea2d0d59db8290291a64b51",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/koala73/worldmonitor/blob/main/README.md"
               },
               {
-                "id": "doc-e6db595f1598",
-                "repository": "langbot-app/LangBot",
-                "path": "README_CN.md",
-                "sha": "2d5109190d68fefb0cd92002c50c94cf3b386e42",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/langbot-app/LangBot/blob/master/README_CN.md"
+                "id": "doc-49bda8d7a6e7",
+                "repository": "koala73/worldmonitor",
+                "path": "SELF_HOSTING.md",
+                "sha": "e4c65c3f95c9c64190677f9bc68d907df0562931",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/koala73/worldmonitor/blob/main/SELF_HOSTING.md"
               },
               {
-                "id": "doc-e3eff6cc465e",
-                "repository": "langbot-app/LangBot",
-                "path": "README_TW.md",
-                "sha": "d28424c2cfeb9892f82f00ed832d888d4997ab22",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/langbot-app/LangBot/blob/master/README_TW.md"
+                "id": "doc-13f564fa6ce9",
+                "repository": "koala73/worldmonitor",
+                "path": "README.zh-CN.md",
+                "sha": "0101b6d87d4da9d2178d3eff9c2cba0cdd676eb8",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/koala73/worldmonitor/blob/main/README.zh-CN.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-5a1124a64e73b3b7",
+                "id": "e-bab6cdacb7da0520",
                 "sourceId": "readme",
-                "section": "Key Capabilities",
-                "line": 43,
+                "section": "Programmatic Access",
+                "line": 151,
                 "kind": "prose",
-                "excerpt": "- Plugin Ecosystem — Hundreds of plugins, event-driven architecture, component extensions, and MCP protocol support."
+                "excerpt": "The server also publishes its Agent Skills through the draft io.modelcontextprotocol/skills extension (skills/list, skills/get, and skill://… resource reads)."
               },
               {
-                "id": "e-f0e6473eca29284f",
+                "id": "e-41859ca083cc8c46",
                 "sourceId": "readme",
-                "section": "One-Line Install (Recommended for Self-Hosting)",
-                "line": 75,
+                "section": "Ways to Use It",
+                "line": 49,
                 "kind": "prose",
-                "excerpt": "> Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker."
+                "excerpt": "· npm install worldmonitor · gem install worldmonitor · go get github.com/koala73/worldmonitor/sdk/go · cargo add worldmonitor | SDKs | | MCP server | https://worldmonitor.app/mcp | MCP Overview"
               },
               {
-                "id": "e-1daa71fd7fb7e238",
+                "id": "e-ab60d7663af39402",
                 "sourceId": "readme",
-                "section": "One-Click Cloud Deploy",
-                "line": 100,
+                "section": "Quick Start",
+                "line": 97,
                 "kind": "prose",
-                "excerpt": "More options: Docker · Manual · BTPanel · Kubernetes"
+                "excerpt": "One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):"
               },
               {
-                "id": "e-b793676b330e1bbc",
+                "id": "e-2894456769735f9c",
                 "sourceId": "readme",
-                "section": "One-Line Install (Recommended for Self-Hosting)",
-                "line": 75,
+                "section": "Quick Start",
+                "line": 97,
                 "kind": "prose",
-                "excerpt": "macOS / Linux:"
+                "excerpt": "Requires Node.js 24, the version pinned in .nvmrc."
+              },
+              {
+                "id": "e-fc7dbf5898a64131",
+                "sourceId": "readme",
+                "section": "Quick Start",
+                "line": 97,
+                "kind": "prose",
+                "excerpt": "API keys are optional."
+              },
+              {
+                "id": "e-4a4f97e1aadf253e",
+                "sourceId": "doc-49bda8d7a6e7",
+                "section": "🌱 Seeding Data",
+                "line": 259,
+                "kind": "prose",
+                "excerpt": "Requires the timeout command (GNU coreutils; macOS does not ship it); if it's absent the cap is silently skipped."
               }
             ],
-            "source": "https://github.com/langbot-app/LangBot#readme",
+            "source": "https://github.com/koala73/worldmonitor#readme",
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [],
@@ -2277,16 +2112,12 @@
             "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
             "start": {
               "heading": "Quick Start",
-              "steps": [
-                "☁️ LangBot Cloud (Recommended)",
-                "One-Line Install (Recommended for Self-Hosting)",
-                "Docker Compose"
-              ],
-              "command": "curl -fsSL https://langbot.app/install.sh | bash",
+              "steps": [],
+              "command": "curl -fsSL https://www.worldmonitor.app/install.sh | bash",
               "excerpt": ""
             },
             "article": {
-              "title": "langbot-app/LangBot · 프로젝트 분석 노트",
+              "title": "koala73/worldmonitor · 프로젝트 분석 노트",
               "paragraphs": [
                 "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
@@ -2294,48 +2125,59 @@
               "findings": [],
               "conditions": [
                 {
-                  "title": "Python",
-                  "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 요구사항: Requires Node.js 24, the version pinned in .nvmrc.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f0e6473eca29284f"
+                    "e-2894456769735f9c"
                   ],
-                  "scope": "mentioned",
-                  "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
-                  "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "scope": "required",
+                  "path": " / World Monitor / Quick Start",
+                  "summaryKo": "이 설치 경로에서는 Node.js 24 조건을 요구합니다."
                 },
                 {
                   "title": "컨테이너 실행",
-                  "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
+                  "body": "이 문서 경로의 언급: One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f0e6473eca29284f"
+                    "e-ab60d7663af39402"
                   ],
                   "scope": "mentioned",
-                  "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
-                  "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Python, Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / World Monitor / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker, Redis) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
-                  "title": "클러스터 배포",
-                  "body": "이 문서 경로의 언급: More options: Docker · Manual · BTPanel · Kubernetes",
+                  "title": "데이터 서비스",
+                  "body": "이 문서 경로의 언급: One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-1daa71fd7fb7e238"
+                    "e-ab60d7663af39402"
                   ],
                   "scope": "mentioned",
-                  "path": " / Quick Start / One-Click Cloud Deploy",
-                  "summaryKo": "설치·시작 경로에서 클러스터 배포 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / World Monitor / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 데이터 서비스 (Docker, Redis) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "서비스 인증",
+                  "body": "선택 가능한 경로: API keys are optional.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-fc7dbf5898a64131"
+                  ],
+                  "scope": "optional",
+                  "path": " / World Monitor / Quick Start",
+                  "summaryKo": "서비스 인증 관련 경로는 선택 사항입니다."
                 },
                 {
                   "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: macOS / Linux:",
+                  "body": "이 문서 경로의 요구사항: Requires the timeout command (GNU coreutils; macOS does not ship it); if it's absent the cap is silently skipped.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-b793676b330e1bbc"
+                    "e-4a4f97e1aadf253e"
                   ],
-                  "scope": "mentioned",
-                  "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "scope": "required",
+                  "path": " / 🌍 Self-Hosting World Monitor / 🌱 Seeding Data",
+                  "summaryKo": "이 설치 경로에서는 운영체제별 실행 경로 (macOS) 조건을 요구합니다."
                 }
               ],
               "workflow": [
@@ -2345,7 +2187,7 @@
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Quick Start” 절이 시작 지점입니다. 하위 항목으로 ☁️ LangBot Cloud (Recommended), One-Line Install (Recommended for Self-Hosting), Docker Compose 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Quick Start” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
@@ -2355,7 +2197,7 @@
               "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
               "coverage": {
                 "findings": 0,
-                "conditions": 4,
+                "conditions": 5,
                 "hasStart": true
               },
               "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
@@ -2365,48 +2207,59 @@
                 "outputs": [],
                 "conditions": [
                   {
-                    "title": "Python",
-                    "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 요구사항: Requires Node.js 24, the version pinned in .nvmrc.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f0e6473eca29284f"
+                      "e-2894456769735f9c"
                     ],
-                    "scope": "mentioned",
-                    "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
-                    "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "scope": "required",
+                    "path": " / World Monitor / Quick Start",
+                    "summaryKo": "이 설치 경로에서는 Node.js 24 조건을 요구합니다."
                   },
                   {
                     "title": "컨테이너 실행",
-                    "body": "이 문서 경로의 언급: > Installs lbctl (the LangBot CLI), then deploys LangBot — natively by default, with Python set up automatically, or with Docker.",
+                    "body": "이 문서 경로의 언급: One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f0e6473eca29284f"
+                      "e-ab60d7663af39402"
                     ],
                     "scope": "mentioned",
-                    "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
-                    "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Python, Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / World Monitor / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker, Redis) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
-                    "title": "클러스터 배포",
-                    "body": "이 문서 경로의 언급: More options: Docker · Manual · BTPanel · Kubernetes",
+                    "title": "데이터 서비스",
+                    "body": "이 문서 경로의 언급: One-line install (self-host the full stack with Docker — dashboard, Redis, AIS relay, seeded public data):",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-1daa71fd7fb7e238"
+                      "e-ab60d7663af39402"
                     ],
                     "scope": "mentioned",
-                    "path": " / Quick Start / One-Click Cloud Deploy",
-                    "summaryKo": "설치·시작 경로에서 클러스터 배포 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / World Monitor / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 데이터 서비스 (Docker, Redis) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "서비스 인증",
+                    "body": "선택 가능한 경로: API keys are optional.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-fc7dbf5898a64131"
+                    ],
+                    "scope": "optional",
+                    "path": " / World Monitor / Quick Start",
+                    "summaryKo": "서비스 인증 관련 경로는 선택 사항입니다."
                   },
                   {
                     "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: macOS / Linux:",
+                    "body": "이 문서 경로의 요구사항: Requires the timeout command (GNU coreutils; macOS does not ship it); if it's absent the cap is silently skipped.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-b793676b330e1bbc"
+                      "e-4a4f97e1aadf253e"
                     ],
-                    "scope": "mentioned",
-                    "path": " / Quick Start / One-Line Install (Recommended for Self-Hosting)",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "scope": "required",
+                    "path": " / 🌍 Self-Hosting World Monitor / 🌱 Seeding Data",
+                    "summaryKo": "이 설치 경로에서는 운영체제별 실행 경로 (macOS) 조건을 요구합니다."
                   }
                 ],
                 "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
@@ -2440,233 +2293,313 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "ab4e003f81b0e462a73c4c16794d76ed32d9deb5",
+            "readmeSha": "31f6b899f0e05caaeea2d0d59db8290291a64b51",
             "analysisReused": false
           }
         },
         {
-          "name": "ethanplusai/sellbird",
-          "url": "https://github.com/ethanplusai/sellbird",
-          "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-          "language": "Python",
-          "stars": 9344,
-          "periodStars": 241,
+          "name": "MiniMax-AI/minimax-code",
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "language": "TypeScript",
+          "stars": 2843,
+          "periodStars": 200,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analysisInputFingerprint": "684e0e91871b12fc3031a2f39219e5165626f55b1092432537ac3abe6dc60bde",
-            "sourceFingerprint": "f1bc5789a7afd5b1cb1b1ee714a6507da38ee45364f3918739dbc28b829da0fe",
+            "checkedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analysisInputFingerprint": "a6ccf10ef78f50b91cab8586fff5519d39cdf89bc77a62bbaa265e5c24408457",
+            "sourceFingerprint": "1b963e7378e03ed50c0e233a8b2e4af8ff849eb0b70f5fbb1d8862113ed6d9c2",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-10T14:36:48.628Z",
               "links": [
                 {
-                  "path": "docs/docker.md",
+                  "path": "docs/installation.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
+                },
+                {
+                  "path": "packages/code-sdk/README.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-10T14:36:48.628Z"
                 }
               ]
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "ethanplusai/sellbird",
+                "repository": "MiniMax-AI/minimax-code",
                 "path": "README.md",
-                "sha": "f6ee95b542ee7879f339a68b88ddb9430bad7256",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/ethanplusai/sellbird/blob/main/README.md"
+                "sha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/MiniMax-AI/minimax-code/blob/main/README.md"
               },
               {
-                "id": "doc-ae5611658dcd",
-                "repository": "ethanplusai/sellbird",
-                "path": "docs/docker.md",
-                "sha": "f721a4906002eb966857c7a6084edd736375aa40",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
-                "url": "https://github.com/ethanplusai/sellbird/blob/main/docs/docker.md"
+                "id": "doc-8b042e3f94ca",
+                "repository": "MiniMax-AI/minimax-code",
+                "path": "docs/installation.md",
+                "sha": "673a975eec36f46e8ef87c4f3d880e73d18e12fc",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/MiniMax-AI/minimax-code/blob/main/docs/installation.md"
+              },
+              {
+                "id": "doc-e2e3b80f95dd",
+                "repository": "MiniMax-AI/minimax-code",
+                "path": "packages/code-sdk/README.md",
+                "sha": "dfc6e40d81102b369961a2418c9beae3a4b164e0",
+                "fetchedAt": "2026-12-10T14:36:48.628Z",
+                "url": "https://github.com/MiniMax-AI/minimax-code/blob/main/packages/code-sdk/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-7e052fa08093e41a",
+                "id": "e-640d8943b226add9",
                 "sourceId": "readme",
-                "section": "Quick start",
-                "line": 112,
+                "section": "Open model ecosystem, multimodal inputs & extensibility",
+                "line": 64,
                 "kind": "prose",
-                "excerpt": "- Python 3.11 or newer."
+                "excerpt": "- Plugin V1, Hooks & OS sandboxing: Extend MCode with official Marketplace or local Plugins (Plugin V1 specification, public JSON Schemas, and pnpm check:plugin), synchronous lifecycle Hooks, controlled-tab headless Chrome automation (runscript), recoverable trash-delete guardrails, and native OS sandboxing (thirdparty/sandbox-runtime)."
               },
               {
-                "id": "e-97ab8488038c2f88",
+                "id": "e-d563b90fc7067ef7",
                 "sourceId": "readme",
-                "section": "Or do it yourself",
-                "line": 134,
+                "section": "Technical Report",
+                "line": 41,
                 "kind": "prose",
-                "excerpt": "On Linux you can also run it with Docker."
+                "excerpt": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold."
               },
               {
-                "id": "e-07d2db8481e10f95",
-                "sourceId": "readme",
-                "section": "Quick start",
-                "line": 112,
+                "id": "e-d72f9f0d559d71e0",
+                "sourceId": "doc-e2e3b80f95dd",
+                "section": "How it works",
+                "line": 13,
                 "kind": "prose",
-                "excerpt": "macOS ships 3.9, so run brew install python@3.13 first if python3 --version says so."
+                "excerpt": "The CLI's embedded runtime persists Sessions in its data directory, so a crashed host can resume a Thread from its id with resumeThread."
               },
               {
-                "id": "e-753e6a00a89b64dc",
+                "id": "e-5c4041c8e369821e",
                 "sourceId": "readme",
-                "section": "Quick start",
-                "line": 112,
+                "section": "README 도입부",
+                "line": 1,
                 "kind": "prose",
-                "excerpt": "- Claude Pro or Max with the CLI signed in (claude login), or a ChatGPT plan with the Codex CLI (Codex setup)."
+                "excerpt": "| | Open Models, MCP & Sandbox | MiniMax Token Plan or 4-protocol BYOK (OpenAI, Anthropic, Gemini), multimodal media budgeting, remote MCP OAuth + toolsearch, Plugin V1 + Hooks, headless Chrome runscript, and OS sandboxing."
+              },
+              {
+                "id": "e-1e92cbb622ac902b",
+                "sourceId": "doc-e2e3b80f95dd",
+                "section": "@minimax-ai/code-sdk",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "Use it to run MiniMax Code in CI/CD (fixes, reviews, code generation), embed it in internal tools or your own agents, or orchestrate multi-turn conversations from code."
+              },
+              {
+                "id": "e-fec2199c737e9a26",
+                "sourceId": "doc-8b042e3f94ca",
+                "section": "Install a GitHub release archive",
+                "line": 3,
+                "kind": "prose",
+                "excerpt": "Native dependencies can require Python and C/C++ build tools when no matching prebuilt binary is available."
+              },
+              {
+                "id": "e-6fde5c3a9e90f378",
+                "sourceId": "readme",
+                "section": "1. Install MCode",
+                "line": 156,
+                "kind": "prose",
+                "excerpt": "npm — if you already have Node.js 22.19+ (22.x), 24.2+ (24.x), 25, or 26:"
+              },
+              {
+                "id": "e-19a4f55e665f2703",
+                "sourceId": "readme",
+                "section": "1. Install MCode",
+                "line": 156,
+                "kind": "prose",
+                "excerpt": "It installs the latest CLI, prepares a compatible Node.js runtime when needed, and does not require sudo or administrator privileges."
+              },
+              {
+                "id": "e-cef7b130155a4398",
+                "sourceId": "readme",
+                "section": "2. Sign in or bring your own API key",
+                "line": 193,
+                "kind": "prose",
+                "excerpt": "Use your own API key (BYOK: OpenAI, Anthropic, or Google Gemini)"
+              },
+              {
+                "id": "e-c816e589a1a37d9b",
+                "sourceId": "readme",
+                "section": "1. Install MCode",
+                "line": 156,
+                "kind": "prose",
+                "excerpt": "Download MiniMax Code for macOS or Windows → (see Desktop app and support)."
               }
             ],
-            "source": "https://github.com/ethanplusai/sellbird#readme",
+            "source": "https://github.com/MiniMax-AI/minimax-code#readme",
             "classification": {
               "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+              "evidenceIds": [
+                "e-640d8943b226add9"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "category": "플러그인 모음",
+            "purpose": "기존 도구에 추가할 플러그인을 찾아 설치하는 데 사용하는 프로젝트 유형입니다.",
+            "audience": "지원 도구의 기능을 확장하려는 사용자",
+            "scenario": "현재 사용하는 도구와 호환되는 플러그인 하나를 골라 설치하고 실제 작업에서 기능을 확인해 볼 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
             "start": {
               "heading": "Quick start",
               "steps": [
-                "Let Claude set it up",
-                "Or do it yourself",
-                "Connect your agent"
+                "1. Install MCode",
+                "2. Sign in or bring your own API key",
+                "3. Work in your project"
               ],
-              "command": "git clone https://github.com/ethanplusai/sellbird.git\ncd sellbird\nclaude",
+              "command": "curl -fsSL https://filecdn.minimax.chat/public/install.sh | bash",
               "excerpt": ""
             },
             "article": {
-              "title": "ethanplusai/sellbird · 프로젝트 분석 노트",
+              "title": "MiniMax-AI/minimax-code · 프로젝트 분석 노트",
               "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
+                "문서에서 설명한 목적: - Plugin V1, Hooks & OS sandboxing: Extend MCode with official Marketplace or local Plugins (Plugin V1 specification, public JSON Schemas, and pnpm check:plugin), synchronous lifecycle Hooks, controlled-tab headless Chrome automation (runscript), recoverable trash-delete guardrails, and native OS sandboxing (thirdparty/sandbox-runtime).",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
               ],
-              "findings": [],
+              "findings": [
+                {
+                  "title": "작업 정보의 유지",
+                  "body": "문서 설명: The CLI's embedded runtime persists Sessions in its data directory, so a crashed host can resume a Thread from its id with resumeThread.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-d72f9f0d559d71e0"
+                  ],
+                  "summaryKo": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다."
+                }
+              ],
               "conditions": [
                 {
                   "title": "Python",
-                  "body": "이 문서 경로의 언급: - Python 3.11 or newer.",
+                  "body": "이 문서 경로의 요구사항: Native dependencies can require Python and C/C++ build tools when no matching prebuilt binary is available.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7e052fa08093e41a"
+                    "e-fec2199c737e9a26"
                   ],
-                  "scope": "mentioned",
-                  "path": " / Quick start",
-                  "summaryKo": "설치·시작 경로에서 Python 3.11 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "scope": "required",
+                  "path": " / Installation packages and source builds / Install a GitHub release archive",
+                  "summaryKo": "이 설치 경로에서는 Python 조건을 요구합니다."
                 },
                 {
-                  "title": "컨테이너 실행",
-                  "body": "선택 가능한 경로: On Linux you can also run it with Docker.",
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 요구사항: It installs the latest CLI, prepares a compatible Node.js runtime when needed, and does not require sudo or administrator privileges.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-97ab8488038c2f88"
+                    "e-19a4f55e665f2703"
                   ],
-                  "scope": "optional",
-                  "path": " / Quick start / Or do it yourself",
-                  "summaryKo": "컨테이너 실행 (Linux, Docker) 관련 경로는 선택 사항입니다."
+                  "scope": "required",
+                  "path": " / Quick start / 1. Install MCode",
+                  "summaryKo": "이 설치 경로에서는 Node.js 조건을 요구합니다."
+                },
+                {
+                  "title": "서비스 인증",
+                  "body": "이 문서 경로의 언급: Use your own API key (BYOK: OpenAI, Anthropic, or Google Gemini)",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-cef7b130155a4398"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Quick start / 2. Sign in or bring your own API key",
+                  "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
                   "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: macOS ships 3.9, so run brew install python@3.13 first if python3 --version says so.",
+                  "body": "이 문서 경로의 언급: Download MiniMax Code for macOS or Windows → (see Desktop app and support).",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-07d2db8481e10f95"
+                    "e-c816e589a1a37d9b"
                   ],
                   "scope": "mentioned",
-                  "path": " / Quick start",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, python3) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "에이전트 클라이언트",
-                  "body": "이 문서 경로의 언급: - Claude Pro or Max with the CLI signed in (claude login), or a ChatGPT plan with the Codex CLI (Codex setup).",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-753e6a00a89b64dc"
-                  ],
-                  "scope": "mentioned",
-                  "path": " / Quick start",
-                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / Quick start / 1. Install MCode",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
                 {
                   "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                  "body": "현재 사용하는 도구와 호환되는 플러그인 하나를 골라 설치하고 실제 작업에서 기능을 확인해 볼 수 있습니다."
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Quick start” 절이 시작 지점입니다. 하위 항목으로 Let Claude set it up, Or do it yourself, Connect your agent 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Quick start” 절이 시작 지점입니다. 하위 항목으로 1. Install MCode, 2. Sign in or bring your own API key, 3. Work in your project 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                  "body": "목록에 있다는 사실과 각 플러그인의 동작 범위는 다릅니다. 선택한 플러그인 하나의 사용 문서를 읽고 현재 도구에서 설치·호출·결과 확인까지 이어지는지 검토하세요."
                 }
               ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
+              "verdict": "작업 정보의 유지에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
               "coverage": {
-                "findings": 0,
+                "findings": 1,
                 "conditions": 4,
                 "hasStart": true
               },
               "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
               "project": {
-                "problem": null,
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: - Plugin V1, Hooks & OS sandboxing: Extend MCode with official Marketplace or local Plugins (Plugin V1 specification, public JSON Schemas, and pnpm check:plugin), synchronous lifecycle Hooks, controlled-tab headless Chrome automation (runscript), recoverable trash-delete guardrails, and native OS sandboxing (thirdparty/sandbox-runtime).",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-640d8943b226add9"
+                  ]
+                },
                 "inputs": [],
                 "outputs": [],
                 "conditions": [
                   {
                     "title": "Python",
-                    "body": "이 문서 경로의 언급: - Python 3.11 or newer.",
+                    "body": "이 문서 경로의 요구사항: Native dependencies can require Python and C/C++ build tools when no matching prebuilt binary is available.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7e052fa08093e41a"
+                      "e-fec2199c737e9a26"
                     ],
-                    "scope": "mentioned",
-                    "path": " / Quick start",
-                    "summaryKo": "설치·시작 경로에서 Python 3.11 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "scope": "required",
+                    "path": " / Installation packages and source builds / Install a GitHub release archive",
+                    "summaryKo": "이 설치 경로에서는 Python 조건을 요구합니다."
                   },
                   {
-                    "title": "컨테이너 실행",
-                    "body": "선택 가능한 경로: On Linux you can also run it with Docker.",
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 요구사항: It installs the latest CLI, prepares a compatible Node.js runtime when needed, and does not require sudo or administrator privileges.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-97ab8488038c2f88"
+                      "e-19a4f55e665f2703"
                     ],
-                    "scope": "optional",
-                    "path": " / Quick start / Or do it yourself",
-                    "summaryKo": "컨테이너 실행 (Linux, Docker) 관련 경로는 선택 사항입니다."
+                    "scope": "required",
+                    "path": " / Quick start / 1. Install MCode",
+                    "summaryKo": "이 설치 경로에서는 Node.js 조건을 요구합니다."
+                  },
+                  {
+                    "title": "서비스 인증",
+                    "body": "이 문서 경로의 언급: Use your own API key (BYOK: OpenAI, Anthropic, or Google Gemini)",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-cef7b130155a4398"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Quick start / 2. Sign in or bring your own API key",
+                    "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
                     "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: macOS ships 3.9, so run brew install python@3.13 first if python3 --version says so.",
+                    "body": "이 문서 경로의 언급: Download MiniMax Code for macOS or Windows → (see Desktop app and support).",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-07d2db8481e10f95"
+                      "e-c816e589a1a37d9b"
                     ],
                     "scope": "mentioned",
-                    "path": " / Quick start",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, python3) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                  },
-                  {
-                    "title": "에이전트 클라이언트",
-                    "body": "이 문서 경로의 언급: - Claude Pro or Max with the CLI signed in (claude login), or a ChatGPT plan with the Codex CLI (Codex setup).",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-753e6a00a89b64dc"
-                    ],
-                    "scope": "mentioned",
-                    "path": " / Quick start",
-                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / Quick start / 1. Install MCode",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
                 "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
@@ -2674,17 +2607,25 @@
                 "ioScope": null,
                 "setup": null
               },
-              "verdictEvidenceIds": [],
+              "verdictEvidenceIds": [
+                "e-d72f9f0d559d71e0"
+              ],
               "cautions": [],
-              "core": []
+              "core": [
+                {
+                  "title": "작업 정보의 유지",
+                  "body": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-d72f9f0d559d71e0"
+                  ]
+                }
+              ]
             },
             "quality": {
               "setup": null,
               "status": "partial",
               "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
                 "입력",
                 "출력"
               ],
@@ -2700,7 +2641,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "f6ee95b542ee7879f339a68b88ddb9430bad7256",
+            "readmeSha": "3f6210bf09dda4d493c8fc1d249987ffbfc5ef6b",
             "analysisReused": false
           }
         }
@@ -2709,19 +2650,19 @@
         "version": 7,
         "coverage": {
           "total": 10,
-          "classified": 3,
-          "unknown": 7,
-          "complete": 0,
-          "partial": 10,
+          "classified": 5,
+          "unknown": 5,
+          "complete": 1,
+          "partial": 9,
           "unavailable": 0,
           "stale": 0,
-          "inputs": 0,
-          "outputs": 1,
-          "conditions": 8,
+          "inputs": 1,
+          "outputs": 2,
+          "conditions": 7,
           "inputsNotApplicable": 0,
           "outputsNotApplicable": 0,
-          "inputEvidenceMissing": 10,
-          "outputEvidenceMissing": 9,
+          "inputEvidenceMissing": 9,
+          "outputEvidenceMissing": 8,
           "exampleProjects": 0,
           "examples": 0,
           "exampleMissing": 0,
@@ -2738,9 +2679,17 @@
         "categoryGroups": [
           {
             "category": "플러그인 모음",
+            "count": 2,
+            "projects": [
+              "mksglu/context-mode",
+              "MiniMax-AI/minimax-code"
+            ]
+          },
+          {
+            "category": "음성 제작",
             "count": 1,
             "projects": [
-              "mksglu/context-mode"
+              "NousResearch/hermes-agent"
             ]
           },
           {
@@ -2754,14 +2703,14 @@
             "category": "AI 에이전트 스킬",
             "count": 1,
             "projects": [
-              "ChromeDevTools/chrome-devtools-mcp"
+              "forcedotcom/sf-skills"
             ]
           }
         ],
         "comparisons": [
           {
             "category": "플러그인 모음",
-            "mode": "single",
+            "mode": "comparison",
             "projects": [
               {
                 "name": "mksglu/context-mode",
@@ -2797,6 +2746,130 @@
                     ],
                     "scope": "mentioned",
                     "context": " / Context Mode / Install"
+                  }
+                ]
+              },
+              {
+                "name": "MiniMax-AI/minimax-code",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "작업 정보의 유지",
+                    "body": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-d72f9f0d559d71e0"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "이 설치 경로에서는 Python 조건을 요구합니다.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-fec2199c737e9a26"
+                    ],
+                    "scope": "required",
+                    "context": " / Installation packages and source builds / Install a GitHub release archive"
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "이 설치 경로에서는 Node.js 조건을 요구합니다.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-19a4f55e665f2703"
+                    ],
+                    "scope": "required",
+                    "context": " / Quick start / 1. Install MCode"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "음성 제작",
+            "mode": "single",
+            "projects": [
+              {
+                "name": "NousResearch/hermes-agent",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "음성을 텍스트로 옮기는 작업",
+                    "body": "녹음된 음성을 텍스트로 옮기는 전사 기능을 다룹니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-449b2402e8ba8922"
+                    ]
+                  },
+                  {
+                    "title": "작업 정보의 유지",
+                    "body": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-05cd669d580e5f7e"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "documented",
+                  "claims": [
+                    {
+                      "title": "텍스트",
+                      "body": "음성으로 변환할 텍스트를 입력합니다.",
+                      "kind": "interpretation",
+                      "evidenceIds": [
+                        "e-91077cc87b6d9a2e"
+                      ]
+                    }
+                  ],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "documented",
+                  "claims": [
+                    {
+                      "title": "생성 음성",
+                      "body": "음성을 생성합니다.",
+                      "kind": "interpretation",
+                      "evidenceIds": [
+                        "e-91077cc87b6d9a2e"
+                      ]
+                    }
+                  ],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "설치·시작 경로에서 Python 3.14 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-5557f9ce61a1b70d"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)"
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-5557f9ce61a1b70d"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Hermes Agent ☤ / Quick Install / Windows (native, PowerShell)"
                   }
                 ]
               }
@@ -2876,9 +2949,26 @@
             "mode": "single",
             "projects": [
               {
-                "name": "ChromeDevTools/chrome-devtools-mcp",
+                "name": "forcedotcom/sf-skills",
                 "state": "ready",
-                "processing": [],
+                "processing": [
+                  {
+                    "title": "스킬의 구성과 로딩",
+                    "body": "작업별 지침·스크립트·자료를 스킬로 묶고 에이전트가 필요할 때 읽도록 합니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-c2ebf7be73354901"
+                    ]
+                  },
+                  {
+                    "title": "작업 절차와 검토 산출물",
+                    "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-bb62c60b7bd568f6"
+                    ]
+                  }
+                ],
                 "inputs": {
                   "status": "insufficient-evidence",
                   "claims": [],
@@ -2891,24 +2981,24 @@
                 },
                 "conditions": [
                   {
-                    "title": "Node.js",
-                    "body": "이 설치 경로에서는 Node.js 조건을 요구합니다.",
+                    "title": "Python",
+                    "body": "설치·시작 경로에서 Python 3.8 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a7d818f4e851ebc7"
-                    ],
-                    "scope": "required",
-                    "context": " / Chrome DevTools for agents / Requirements"
-                  },
-                  {
-                    "title": "에이전트 클라이언트",
-                    "body": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-c197a888012368ed"
+                      "e-321611d146615eae"
                     ],
                     "scope": "mentioned",
-                    "context": " / Chrome DevTools for agents / Getting started / MCP Client configuration"
+                    "context": " / salesforce-development / Quick Start"
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-56f674bca63f3693"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / salesforce-development / Quick Start"
                   }
                 ]
               }
@@ -2921,33 +3011,9 @@
             "title": "운영체제별 실행 경로",
             "projects": [
               {
-                "name": "BitterSecurity/Decepticon",
+                "name": "langbot-app/LangBot",
                 "evidenceIds": [
-                  "e-7a59b13fd132c564"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "unslothai/unsloth",
-                "evidenceIds": [
-                  "e-d5e9ac293ee9d730"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "hindsightai/hindsight",
-                "evidenceIds": [
-                  "e-48c2eb6176175379"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "ruvnet/ruflo",
-                "evidenceIds": [
-                  "e-b377f78169dcefb8"
+                  "e-abaab986ec66e7a0"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2961,17 +3027,33 @@
                 "exampleOnly": false
               },
               {
-                "name": "langbot-app/LangBot",
+                "name": "NousResearch/hermes-agent",
                 "evidenceIds": [
-                  "e-b793676b330e1bbc"
+                  "e-d5d516097f08b3dd"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
               },
               {
-                "name": "ethanplusai/sellbird",
+                "name": "hindsightai/hindsight",
                 "evidenceIds": [
-                  "e-07d2db8481e10f95"
+                  "e-48c2eb6176175379"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "koala73/worldmonitor",
+                "evidenceIds": [
+                  "e-4a4f97e1aadf253e"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              },
+              {
+                "name": "MiniMax-AI/minimax-code",
+                "evidenceIds": [
+                  "e-c816e589a1a37d9b"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2980,112 +3062,28 @@
           },
           {
             "kind": "condition",
-            "title": "에이전트 클라이언트",
+            "title": "Node.js",
             "projects": [
-              {
-                "name": "ChromeDevTools/chrome-devtools-mcp",
-                "evidenceIds": [
-                  "e-c197a888012368ed"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "hindsightai/hindsight",
-                "evidenceIds": [
-                  "e-d292ed8c8cda9501"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "ruvnet/ruflo",
-                "evidenceIds": [
-                  "e-fa634a3b63104c50"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
               {
                 "name": "mksglu/context-mode",
                 "evidenceIds": [
-                  "e-0d91c595a205eb48"
+                  "e-f95f5f372bce5816"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
               },
               {
-                "name": "ethanplusai/sellbird",
+                "name": "forcedotcom/sf-skills",
                 "evidenceIds": [
-                  "e-753e6a00a89b64dc"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              }
-            ]
-          },
-          {
-            "kind": "condition",
-            "title": "컨테이너 실행",
-            "projects": [
-              {
-                "name": "BitterSecurity/Decepticon",
-                "evidenceIds": [
-                  "e-1bd52eb4c9169b5f"
+                  "e-56f674bca63f3693"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
               },
               {
-                "name": "unslothai/unsloth",
+                "name": "NousResearch/hermes-agent",
                 "evidenceIds": [
-                  "e-7225f1a020eb0a95"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "hindsightai/hindsight",
-                "evidenceIds": [
-                  "e-043f99b756efe869"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "langbot-app/LangBot",
-                "evidenceIds": [
-                  "e-f0e6473eca29284f"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "ethanplusai/sellbird",
-                "evidenceIds": [
-                  "e-97ab8488038c2f88"
-                ],
-                "scope": "optional",
-                "exampleOnly": false
-              }
-            ]
-          },
-          {
-            "kind": "condition",
-            "title": "Python",
-            "projects": [
-              {
-                "name": "BitterSecurity/Decepticon",
-                "evidenceIds": [
-                  "e-834ebb9afe6f03f1"
-                ],
-                "scope": "mentioned",
-                "exampleOnly": false
-              },
-              {
-                "name": "unslothai/unsloth",
-                "evidenceIds": [
-                  "e-07c8687f35358d21"
+                  "e-5557f9ce61a1b70d"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -3099,17 +3097,93 @@
                 "exampleOnly": false
               },
               {
+                "name": "koala73/worldmonitor",
+                "evidenceIds": [
+                  "e-2894456769735f9c"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              },
+              {
+                "name": "MiniMax-AI/minimax-code",
+                "evidenceIds": [
+                  "e-19a4f55e665f2703"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              }
+            ]
+          },
+          {
+            "kind": "condition",
+            "title": "Python",
+            "projects": [
+              {
                 "name": "langbot-app/LangBot",
                 "evidenceIds": [
-                  "e-f0e6473eca29284f"
+                  "e-485e64f85f21927f"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
               },
               {
-                "name": "ethanplusai/sellbird",
+                "name": "forcedotcom/sf-skills",
                 "evidenceIds": [
-                  "e-7e052fa08093e41a"
+                  "e-321611d146615eae"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "NousResearch/hermes-agent",
+                "evidenceIds": [
+                  "e-5557f9ce61a1b70d"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "hindsightai/hindsight",
+                "evidenceIds": [
+                  "e-96e73b8293418b24"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "MiniMax-AI/minimax-code",
+                "evidenceIds": [
+                  "e-fec2199c737e9a26"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              }
+            ]
+          },
+          {
+            "kind": "condition",
+            "title": "서비스 인증",
+            "projects": [
+              {
+                "name": "hindsightai/hindsight",
+                "evidenceIds": [
+                  "e-d292ed8c8cda9501"
+                ],
+                "scope": "not-required",
+                "exampleOnly": false
+              },
+              {
+                "name": "koala73/worldmonitor",
+                "evidenceIds": [
+                  "e-fc7dbf5898a64131"
+                ],
+                "scope": "optional",
+                "exampleOnly": false
+              },
+              {
+                "name": "MiniMax-AI/minimax-code",
+                "evidenceIds": [
+                  "e-cef7b130155a4398"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -3121,46 +3195,14 @@
         "setupReviews": [],
         "references": [
           {
-            "name": "ChromeDevTools/chrome-devtools-mcp",
-            "sourceCheckedAt": "2026-12-08T11:01:52.028Z",
-            "analyzedAt": "2026-12-08T11:01:52.028Z",
+            "name": "langbot-app/LangBot",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
             "stale": false,
-            "classificationEvidenceIds": [
-              "e-827d4a89a731e3a3"
-            ]
+            "classificationEvidenceIds": []
           },
           {
             "name": "magnitudedev/magnitude",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "BitterSecurity/Decepticon",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "unslothai/unsloth",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "hindsightai/hindsight",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "stale": false,
-            "classificationEvidenceIds": [
-              "e-8d486c908f431f25"
-            ]
-          },
-          {
-            "name": "ruvnet/ruflo",
             "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
             "analyzedAt": "2026-12-09T11:42:21.986Z",
             "stale": false,
@@ -3176,28 +3218,64 @@
             ]
           },
           {
-            "name": "PurpleDoubleD/locally-uncensored",
+            "name": "forcedotcom/sf-skills",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-5fd89fb54df6d437"
+            ]
+          },
+          {
+            "name": "NousResearch/hermes-agent",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-91077cc87b6d9a2e"
+            ]
+          },
+          {
+            "name": "hindsightai/hindsight",
             "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
             "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-8d486c908f431f25"
+            ]
+          },
+          {
+            "name": "XiaomingX/ai-money-maker-handbook",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
             "stale": false,
             "classificationEvidenceIds": []
           },
           {
-            "name": "langbot-app/LangBot",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "name": "zed-industries/gpui",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
             "stale": false,
             "classificationEvidenceIds": []
           },
           {
-            "name": "ethanplusai/sellbird",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "name": "koala73/worldmonitor",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
             "stale": false,
             "classificationEvidenceIds": []
+          },
+          {
+            "name": "MiniMax-AI/minimax-code",
+            "sourceCheckedAt": "2026-12-10T14:36:48.628Z",
+            "analyzedAt": "2026-12-10T14:36:48.628Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-640d8943b226add9"
+            ]
           }
         ],
-        "generatedAt": "2026-12-09T11:42:21.986Z"
+        "generatedAt": "2026-12-10T14:36:48.628Z"
       }
     },
     "weekly": {
@@ -10905,6 +10983,13 @@
       "hash": "4429fe5685262b1c1d07469c3f142dd1f54e2bf1f7382f310df6705cd4edcaf0",
       "status": "published",
       "processedAt": "2026-12-09T11:42:21.986Z"
+    },
+    {
+      "issue": "daily:2026-12-10",
+      "period": "daily",
+      "hash": "5323210b3a32203503e13d20f6091a01ec0b4dfeed5f2a9cc2572bb5ef11bbc5",
+      "status": "published",
+      "processedAt": "2026-12-10T14:36:48.628Z"
     }
   ]
 }

@@ -5064,19 +5064,19 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-05T08:03:26.160Z",
-            "analyzedAt": "2026-12-05T08:03:26.160Z",
-            "sourceCheckedAt": "2026-12-05T08:03:26.160Z",
+            "checkedAt": "2026-12-12T14:55:48.809Z",
+            "analyzedAt": "2026-12-12T14:55:48.809Z",
+            "sourceCheckedAt": "2026-12-12T14:55:48.809Z",
             "analysisInputFingerprint": "040c3b716fe50b0a72abec9e13d5a55ba42ef38611e5d3ff86f6684bda0d4258",
-            "sourceFingerprint": "3558a89245f69808338c4663da92adeef6f366c044f6117480e71895ae723454",
+            "sourceFingerprint": "5cba771537ba8949223082219772c770b64777a33418da8c05f6cb54db1551e1",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-05T08:03:26.160Z",
+              "checkedAt": "2026-12-12T14:55:48.809Z",
               "links": [
                 {
                   "path": "examples/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-05T08:03:26.160Z"
+                  "checkedAt": "2026-12-12T14:55:48.809Z"
                 }
               ]
             },
@@ -5085,8 +5085,8 @@
                 "id": "readme",
                 "repository": "thesysdev/openui",
                 "path": "README.md",
-                "sha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
-                "fetchedAt": "2026-12-05T08:03:26.160Z",
+                "sha": "abda4a93c2dee808ff9797e29aff44a50d5fe2ad",
+                "fetchedAt": "2026-12-12T14:55:48.809Z",
                 "url": "https://github.com/thesysdev/openui/blob/main/README.md"
               },
               {
@@ -5094,48 +5094,48 @@
                 "repository": "thesysdev/openui",
                 "path": "examples/README.md",
                 "sha": "59f32e535e4c3a3f2380f47f1bd4b8132c6590f8",
-                "fetchedAt": "2026-12-05T08:03:26.160Z",
+                "fetchedAt": "2026-12-12T14:55:48.809Z",
                 "url": "https://github.com/thesysdev/openui/blob/main/examples/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-939a6c90e621b552",
+                "id": "e-6041c874ad6bcf7b",
                 "sourceId": "readme",
                 "section": "OpenUI - The Open Standard for Generative UI",
-                "line": 12,
+                "line": 20,
                 "kind": "prose",
                 "excerpt": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language."
               },
               {
-                "id": "e-60079adc15395deb",
+                "id": "e-985aad9819728747",
                 "sourceId": "readme",
                 "section": "Agent Skill",
-                "line": 230,
+                "line": 271,
                 "kind": "prose",
                 "excerpt": "OpenUI ships an Agent Skill so AI coding assistants (Claude Code, Codex, Cursor, Copilot, etc.) can help you scaffold, build, and debug Generative UI apps using OpenUI Lang."
               },
               {
-                "id": "e-c15b7d0236466d2c",
+                "id": "e-a34bf5ff702ede61",
                 "sourceId": "readme",
                 "section": "Packages",
-                "line": 89,
+                "line": 98,
                 "kind": "prose",
                 "excerpt": "| Prebuilt chat layouts, standalone UI primitives, and two built-in component libraries | | @openuidev/react-email | Email generation and HTML export | React Email component definitions plus prompt options for model-generated emails | | @openuidev/assistant-ui | assistant-ui apps | Tool UI renderers and instruction wiring for streaming OpenUI Lang inside assistant-ui | | @openuidev/vue-lang | Vue integrations | Vue 3 bindings for defining model-renderable components and rendering streamed OpenUI Lang | | @openuidev/svelte-lang | Svelte integrations |"
               },
               {
-                "id": "e-321098d9745907ee",
+                "id": "e-5694a939bd3babed",
                 "sourceId": "readme",
                 "section": "OpenUI - The Open Standard for Generative UI",
-                "line": 12,
+                "line": 20,
                 "kind": "prose",
-                "excerpt": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, and Angular, and React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON."
+                "excerpt": "OpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON."
               },
               {
-                "id": "e-7719eb7d9a5cf572",
+                "id": "e-d73f391faaa86377",
                 "sourceId": "readme",
                 "section": "Why OpenUI Lang",
-                "line": 131,
+                "line": 167,
                 "kind": "prose",
                 "excerpt": "OpenUI Lang is designed for model-generated UI that needs to be both structured and streamable."
               }
@@ -5144,7 +5144,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-939a6c90e621b552"
+                "e-6041c874ad6bcf7b"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -5194,7 +5194,7 @@
                   "body": "문서가 명시한 해결 문제: OpenUI Lang is designed for model-generated UI that needs to be both structured and streamable.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7719eb7d9a5cf572"
+                    "e-d73f391faaa86377"
                   ],
                   "exampleOnly": false
                 },
@@ -5207,7 +5207,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-7719eb7d9a5cf572"
+                "e-d73f391faaa86377"
               ],
               "cautions": [],
               "core": []
@@ -5233,7 +5233,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "b609e3c75939ae9308206a6b7eff59c573165cf7",
+            "readmeSha": "abda4a93c2dee808ff9797e29aff44a50d5fe2ad",
             "analysisReused": false
           }
         },
@@ -6699,11 +6699,11 @@
           },
           {
             "name": "thesysdev/openui",
-            "sourceCheckedAt": "2026-12-05T08:03:26.160Z",
-            "analyzedAt": "2026-12-05T08:03:26.160Z",
+            "sourceCheckedAt": "2026-12-12T14:55:48.809Z",
+            "analyzedAt": "2026-12-12T14:55:48.809Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-939a6c90e621b552"
+              "e-6041c874ad6bcf7b"
             ]
           },
           {
@@ -6732,7 +6732,7 @@
             ]
           }
         ],
-        "generatedAt": "2026-12-07T08:36:30.787Z"
+        "generatedAt": "2026-12-12T14:55:48.809Z"
       }
     },
     "monthly": {

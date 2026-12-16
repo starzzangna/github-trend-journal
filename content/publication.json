@@ -1584,24 +1584,24 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "3194dd84b9a6de75264391dd7dc7ffcbc9300433f6446655bd583b39155066bf",
-            "sourceFingerprint": "fa32d44aeb2f4906647a7606939bf22b57945085d37df8703f4062e6c4d481f9",
+            "sourceFingerprint": "6eb7b3c596f3ca0d966139cbed44fbb32ac68e766d26298d4d2ec660c628e16c",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "docs/architecture/adr/ADR-0023-native-install.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 },
                 {
                   "path": "bench/evidence/try-it-2026-11-02/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -1610,8 +1610,8 @@
                 "id": "readme",
                 "repository": "mksglu/context-mode",
                 "path": "README.md",
-                "sha": "eba4e62f1c1240156790558ffa814233b3066307",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
               },
               {
@@ -1619,7 +1619,7 @@
                 "repository": "mksglu/context-mode",
                 "path": "docs/architecture/adr/ADR-0023-native-install.md",
                 "sha": "bd04b3c4a4e14264bcb7ff2bbcfdc0f7a82fe83c",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/mksglu/context-mode/blob/main/docs/architecture/adr/ADR-0023-native-install.md"
               },
               {
@@ -1627,7 +1627,7 @@
                 "repository": "mksglu/context-mode",
                 "path": "bench/evidence/try-it-2026-11-02/README.md",
                 "sha": "0aba21b57b332112beacce03c13d4a0d180a09be",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/mksglu/context-mode/blob/main/bench/evidence/try-it-2026-11-02/README.md"
               }
             ],
@@ -1649,7 +1649,7 @@
                 "excerpt": "- Amends: ADR-0019 (setup becomes fallback and repair), ADR-0020 (hooks and skills still on every agent; the native step carries them where the host can), ADR-0013 (release writes the Claude Code plugin folder)."
               },
               {
-                "id": "e-5dd01d9484259f5d",
+                "id": "e-8dae801dfff6d73d",
                 "sourceId": "readme",
                 "section": "Context Mode",
                 "line": 1,
@@ -1657,7 +1657,7 @@
                 "excerpt": "It keeps tool output out of your agent's context window and keeps all usage data on your machine."
               },
               {
-                "id": "e-890efa14e0f0adc5",
+                "id": "e-ddb890f2030b1590",
                 "sourceId": "readme",
                 "section": "Adoption: stars and npm downloads",
                 "line": 31,
@@ -1665,7 +1665,7 @@
                 "excerpt": "\"MCP server that reduces Claude Code context consumption by 98%\" reached the front page with 570+ points and 107 comments on 2026-02-28 (thread)."
               },
               {
-                "id": "e-f95f5f372bce5816",
+                "id": "e-ae7c7f8f1f7f3e22",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 50,
@@ -1673,7 +1673,7 @@
                 "excerpt": "The plugin needs Node 24.15.0 or later, from the engines field in package.json."
               },
               {
-                "id": "e-2b8df768518746f9",
+                "id": "e-c8b7a100c0d808d3",
                 "sourceId": "readme",
                 "section": "Why",
                 "line": 18,
@@ -1681,7 +1681,7 @@
                 "excerpt": "A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for."
               },
               {
-                "id": "e-c255b98f9499e220",
+                "id": "e-6c9b74ed2726f7b0",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 50,
@@ -1689,7 +1689,7 @@
                 "excerpt": "On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it."
               },
               {
-                "id": "e-0d91c595a205eb48",
+                "id": "e-3cc9c349ce627f0e",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 50,
@@ -1729,7 +1729,7 @@
                   "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f95f5f372bce5816"
+                    "e-ae7c7f8f1f7f3e22"
                   ],
                   "scope": "mentioned",
                   "path": " / Context Mode / Install",
@@ -1740,7 +1740,7 @@
                   "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-c255b98f9499e220"
+                    "e-6c9b74ed2726f7b0"
                   ],
                   "scope": "mentioned",
                   "path": " / Context Mode / Install",
@@ -1751,7 +1751,7 @@
                   "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-0d91c595a205eb48"
+                    "e-3cc9c349ce627f0e"
                   ],
                   "scope": "mentioned",
                   "path": " / Context Mode / Install",
@@ -1785,7 +1785,7 @@
                   "body": "문서가 명시한 해결 문제: A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-2b8df768518746f9"
+                    "e-c8b7a100c0d808d3"
                   ],
                   "exampleOnly": false
                 },
@@ -1797,7 +1797,7 @@
                     "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f95f5f372bce5816"
+                      "e-ae7c7f8f1f7f3e22"
                     ],
                     "scope": "mentioned",
                     "path": " / Context Mode / Install",
@@ -1808,7 +1808,7 @@
                     "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c255b98f9499e220"
+                      "e-6c9b74ed2726f7b0"
                     ],
                     "scope": "mentioned",
                     "path": " / Context Mode / Install",
@@ -1819,7 +1819,7 @@
                     "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-0d91c595a205eb48"
+                      "e-3cc9c349ce627f0e"
                     ],
                     "scope": "mentioned",
                     "path": " / Context Mode / Install",
@@ -1832,7 +1832,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-2b8df768518746f9"
+                "e-c8b7a100c0d808d3"
               ],
               "cautions": [],
               "core": []
@@ -1857,7 +1857,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "eba4e62f1c1240156790558ffa814233b3066307",
+            "readmeSha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
             "analysisReused": false
           }
         },
@@ -2658,7 +2658,7 @@
                     "body": "설치·시작 경로에서 Node 24.15.0 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f95f5f372bce5816"
+                      "e-ae7c7f8f1f7f3e22"
                     ],
                     "scope": "mentioned",
                     "context": " / Context Mode / Install"
@@ -2668,7 +2668,7 @@
                     "body": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c255b98f9499e220"
+                      "e-6c9b74ed2726f7b0"
                     ],
                     "scope": "mentioned",
                     "context": " / Context Mode / Install"
@@ -2751,7 +2751,7 @@
               {
                 "name": "mksglu/context-mode",
                 "evidenceIds": [
-                  "e-c255b98f9499e220"
+                  "e-6c9b74ed2726f7b0"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2789,7 +2789,7 @@
               {
                 "name": "mksglu/context-mode",
                 "evidenceIds": [
-                  "e-0d91c595a205eb48"
+                  "e-3cc9c349ce627f0e"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2827,7 +2827,7 @@
               {
                 "name": "mksglu/context-mode",
                 "evidenceIds": [
-                  "e-f95f5f372bce5816"
+                  "e-ae7c7f8f1f7f3e22"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -2916,8 +2916,8 @@
           },
           {
             "name": "mksglu/context-mode",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-640d68b6997507c0"
@@ -2947,7 +2947,7 @@
             "classificationEvidenceIds": []
           }
         ],
-        "generatedAt": "2026-12-15T19:39:58.344Z"
+        "generatedAt": "2026-12-16T11:48:16.878Z"
       }
     },
     "weekly": {
@@ -3127,24 +3127,24 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "3194dd84b9a6de75264391dd7dc7ffcbc9300433f6446655bd583b39155066bf",
-            "sourceFingerprint": "fa32d44aeb2f4906647a7606939bf22b57945085d37df8703f4062e6c4d481f9",
+            "sourceFingerprint": "6eb7b3c596f3ca0d966139cbed44fbb32ac68e766d26298d4d2ec660c628e16c",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "docs/architecture/adr/ADR-0023-native-install.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 },
                 {
                   "path": "bench/evidence/try-it-2026-11-02/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -3153,8 +3153,8 @@
                 "id": "readme",
                 "repository": "mksglu/context-mode",
                 "path": "README.md",
-                "sha": "eba4e62f1c1240156790558ffa814233b3066307",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/mksglu/context-mode/blob/main/README.md"
               },
               {
@@ -3162,7 +3162,7 @@
                 "repository": "mksglu/context-mode",
                 "path": "docs/architecture/adr/ADR-0023-native-install.md",
                 "sha": "bd04b3c4a4e14264bcb7ff2bbcfdc0f7a82fe83c",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/mksglu/context-mode/blob/main/docs/architecture/adr/ADR-0023-native-install.md"
               },
               {
@@ -3170,7 +3170,7 @@
                 "repository": "mksglu/context-mode",
                 "path": "bench/evidence/try-it-2026-11-02/README.md",
                 "sha": "0aba21b57b332112beacce03c13d4a0d180a09be",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/mksglu/context-mode/blob/main/bench/evidence/try-it-2026-11-02/README.md"
               }
             ],
@@ -3192,7 +3192,7 @@
                 "excerpt": "- Amends: ADR-0019 (setup becomes fallback and repair), ADR-0020 (hooks and skills still on every agent; the native step carries them where the host can), ADR-0013 (release writes the Claude Code plugin folder)."
               },
               {
-                "id": "e-5dd01d9484259f5d",
+                "id": "e-8dae801dfff6d73d",
                 "sourceId": "readme",
                 "section": "Context Mode",
                 "line": 1,
@@ -3200,7 +3200,7 @@
                 "excerpt": "It keeps tool output out of your agent's context window and keeps all usage data on your machine."
               },
               {
-                "id": "e-890efa14e0f0adc5",
+                "id": "e-ddb890f2030b1590",
                 "sourceId": "readme",
                 "section": "Adoption: stars and npm downloads",
                 "line": 31,
@@ -3208,7 +3208,7 @@
                 "excerpt": "\"MCP server that reduces Claude Code context consumption by 98%\" reached the front page with 570+ points and 107 comments on 2026-02-28 (thread)."
               },
               {
-                "id": "e-f95f5f372bce5816",
+                "id": "e-ae7c7f8f1f7f3e22",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 50,
@@ -3216,7 +3216,7 @@
                 "excerpt": "The plugin needs Node 24.15.0 or later, from the engines field in package.json."
               },
               {
-                "id": "e-2b8df768518746f9",
+                "id": "e-c8b7a100c0d808d3",
                 "sourceId": "readme",
                 "section": "Why",
                 "line": 18,
@@ -3224,7 +3224,7 @@
                 "excerpt": "A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for."
               },
               {
-                "id": "e-c255b98f9499e220",
+                "id": "e-6c9b74ed2726f7b0",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 50,
@@ -3232,7 +3232,7 @@
                 "excerpt": "On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it."
               },
               {
-                "id": "e-0d91c595a205eb48",
+                "id": "e-3cc9c349ce627f0e",
                 "sourceId": "readme",
                 "section": "Install",
                 "line": 50,
@@ -3272,7 +3272,7 @@
                   "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f95f5f372bce5816"
+                    "e-ae7c7f8f1f7f3e22"
                   ],
                   "scope": "mentioned",
                   "path": " / Context Mode / Install",
@@ -3283,7 +3283,7 @@
                   "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-c255b98f9499e220"
+                    "e-6c9b74ed2726f7b0"
                   ],
                   "scope": "mentioned",
                   "path": " / Context Mode / Install",
@@ -3294,7 +3294,7 @@
                   "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-0d91c595a205eb48"
+                    "e-3cc9c349ce627f0e"
                   ],
                   "scope": "mentioned",
                   "path": " / Context Mode / Install",
@@ -3328,7 +3328,7 @@
                   "body": "문서가 명시한 해결 문제: A coding agent reads files, runs commands and fetches pages, and every result goes into its context window. The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-2b8df768518746f9"
+                    "e-c8b7a100c0d808d3"
                   ],
                   "exampleOnly": false
                 },
@@ -3340,7 +3340,7 @@
                     "body": "이 문서 경로의 언급: The plugin needs Node 24.15.0 or later, from the engines field in package.json.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f95f5f372bce5816"
+                      "e-ae7c7f8f1f7f3e22"
                     ],
                     "scope": "mentioned",
                     "path": " / Context Mode / Install",
@@ -3351,7 +3351,7 @@
                     "body": "이 문서 경로의 언급: On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c255b98f9499e220"
+                      "e-6c9b74ed2726f7b0"
                     ],
                     "scope": "mentioned",
                     "path": " / Context Mode / Install",
@@ -3362,7 +3362,7 @@
                     "body": "이 문서 경로의 언급: Pick your agent: Claude Code · Codex · Gemini CLI · Qwen Code · Pi · OMP · OpenCode · Copilot CLI · Kiro · VS Code · ZCode",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-0d91c595a205eb48"
+                      "e-3cc9c349ce627f0e"
                     ],
                     "scope": "mentioned",
                     "path": " / Context Mode / Install",
@@ -3375,7 +3375,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-2b8df768518746f9"
+                "e-c8b7a100c0d808d3"
               ],
               "cautions": [],
               "core": []
@@ -3400,7 +3400,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "eba4e62f1c1240156790558ffa814233b3066307",
+            "readmeSha": "ca93334d3048f6bc2f566fd309b2adc7b6a2a1bc",
             "analysisReused": false
           }
         },
@@ -5557,7 +5557,7 @@
                     "body": "설치·시작 경로에서 Node 24.15.0 이상 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f95f5f372bce5816"
+                      "e-ae7c7f8f1f7f3e22"
                     ],
                     "scope": "mentioned",
                     "context": " / Context Mode / Install"
@@ -5567,7 +5567,7 @@
                     "body": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c255b98f9499e220"
+                      "e-6c9b74ed2726f7b0"
                     ],
                     "scope": "mentioned",
                     "context": " / Context Mode / Install"
@@ -5644,7 +5644,7 @@
               {
                 "name": "mksglu/context-mode",
                 "evidenceIds": [
-                  "e-c255b98f9499e220"
+                  "e-6c9b74ed2726f7b0"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -5826,8 +5826,8 @@
           },
           {
             "name": "mksglu/context-mode",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
             "stale": false,
             "classificationEvidenceIds": [
               "e-640d68b6997507c0"
@@ -5892,7 +5892,7 @@
             "classificationEvidenceIds": []
           }
         ],
-        "generatedAt": "2026-12-14T14:32:17.108Z"
+        "generatedAt": "2026-12-16T11:48:16.878Z"
       }
     },
     "monthly": {
@@ -5901,13 +5901,13 @@
       "collectedAt": "2026-12-01T16:16:49.371Z",
       "publishedAt": "2026-12-01T16:16:49.371Z",
       "title": "Month · AI 에이전트 스킬·AI 에이전트 운영 프로젝트 분석",
-      "summary": "상위 10개 중 공식 문서 근거로 8개의 용도를 분류했습니다. AI 에이전트 스킬 3개, AI 에이전트 운영 3개가 포함됩니다. 분류 미확정은 2개입니다.",
+      "summary": "상위 10개 중 공식 문서 근거로 9개의 용도를 분류했습니다. AI 에이전트 스킬 3개, AI 에이전트 운영 3개가 포함됩니다. 분류 미확정은 1개입니다.",
       "analysis": [
         "입력을 설명할 근거가 있는 프로젝트는 4개, 출력은 3개, 도입 조건은 10개입니다. 공통 입력 해당 없음 1개, 출력 해당 없음 1개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 9개·출력 9개입니다. 근거 부족은 입력 5개·출력 6개이며 분석 자료 없음 0개는 별도입니다.",
         "대표 항목 사용 예는 1개 프로젝트에서 1개를 확인했습니다. 대표 항목 근거 부족은 1개이며 대표 항목 자동 분석 미지원 모음은 0개입니다. 공통 입출력 확인 수에 합산하지 않으며 실행 검증은 포함하지 않습니다.",
         "설치·실행 조건을 별도 분석한 프로젝트 1개 중 공통 설치 경로는 1개 프로젝트에서, 공통 빌드·테스트 경로는 0개 프로젝트에서 확인했습니다. 대표 항목 실행 조건은 1개 항목에서 확인했고 1개 항목은 근거가 부족합니다. 확인한 실행 조건 3개를 모음 전체의 필수 조건으로 합산하지 않습니다.",
         "계획 작성·실행 위임 등 작업 단계의 조건은 0개 단계에서 확인했고 0개 단계는 근거가 부족합니다. 확인한 작업 조건 0개를 설치 호환성이나 대표 항목 실행 조건과 합산하지 않습니다.",
-        "같은 용도의 비교는 2개 분야에서 제공합니다. 단독 항목 2개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
+        "같은 용도의 비교는 2개 분야에서 제공합니다. 단독 항목 3개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
         "공통으로 확인한 항목은 에이전트 클라이언트(7개), Node.js(7개), 운영체제별 실행 경로(5개), 서비스 인증(4개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
         "기본 항목 충족 3개 · 부분 분석 7개 · 분석 불가 0개. 이 중 최신 문서 확인 실패로 이전 분석을 표시하는 항목은 0개입니다.",
         "발행호에 포함된 목록과 문서 분석의 종합입니다. 스타 수를 성능이나 도입 추천으로 해석하지 않으며 성장 원인·과거 대비 변화는 추정하지 않습니다."
@@ -6564,19 +6564,19 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "5d103f21dd2537a23bfe9194700d80396de8f7939230aa360375698609731ab3",
-            "sourceFingerprint": "b8d4f12d067120bbe791f800863cdd3745b87e00ca4d96c38d6a944a92969e0e",
+            "sourceFingerprint": "cd46fc1a2fdc9c54e191162933d64ab647caf49d004ff1dadd733e37d5e41416",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "docs/self-hosting.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -6585,22 +6585,22 @@
                 "id": "readme",
                 "repository": "milind-soni/OpenMausBot",
                 "path": "README.md",
-                "sha": "00d9ff436138e4103da717a14600968d1db7673d",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "04a3913dd9228b5dcc2fc433d65baa4dda713c3d",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/milind-soni/OpenMausBot/blob/main/README.md"
               },
               {
                 "id": "doc-34e4471c8ecc",
                 "repository": "milind-soni/OpenMausBot",
                 "path": "docs/self-hosting.md",
-                "sha": "413c46df131f90a7631eacb0a27933fe515aca80",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "8da468a8e9fde496e5e1404d34815dd0e8e582a4",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/milind-soni/OpenMausBot/blob/main/docs/self-hosting.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-22a8bc3099edbd4c",
+                "id": "e-c44a28bfb7fd4f84",
                 "sourceId": "readme",
                 "section": "OpenMausBot",
                 "line": 3,
@@ -6608,15 +6608,15 @@
                 "excerpt": "The open-source Grok Bot alternative: your own team of AI bots, in a chat app."
               },
               {
-                "id": "e-a65ac11344517215",
+                "id": "e-5b4225764f1ba165",
                 "sourceId": "readme",
-                "section": "Orchestrate OpenMausBot over MCP",
-                "line": 316,
+                "section": "OpenMausBot",
+                "line": 3,
                 "kind": "prose",
-                "excerpt": "OpenMausBot ships a stdio MCP server for external clients such as Claude Desktop and Cursor."
+                "excerpt": "Ads MCP sponsor"
               },
               {
-                "id": "e-6ef634a771a494db",
+                "id": "e-fa57bf78a5ade6b4",
                 "sourceId": "doc-34e4471c8ecc",
                 "section": "Podman (rootless, as a service)",
                 "line": 239,
@@ -6624,7 +6624,7 @@
                 "excerpt": "- The bots' sandbox (bubblewrap) is off."
               },
               {
-                "id": "e-b25da68b7954805c",
+                "id": "e-4b2aac317aab2093",
                 "sourceId": "doc-34e4471c8ecc",
                 "section": "With Node (npx or a global install)",
                 "line": 93,
@@ -6632,7 +6632,7 @@
                 "excerpt": "Every command the CLI prints starts the way you started it (npx openmausbot, openmausbot, pnpm omb, or docker compose exec omb openmausbot), so you can paste it as is."
               },
               {
-                "id": "e-8c72a7f63b3effc8",
+                "id": "e-0bd6c0d4464c735b",
                 "sourceId": "doc-34e4471c8ecc",
                 "section": "Running on a container platform (Railway, Render, Kubernetes, Cloud Run)",
                 "line": 656,
@@ -6640,23 +6640,23 @@
                 "excerpt": "It still drops any connection whose either end is not a private address (10/8, 172.16/12, 192.168/16, 100.64/10, link-local), so it answers a proxy that reaches the container over a private network, such as an ingress controller inside a Kubernetes cluster, and refuses one that arrives from a public address: check which your platform's does."
               },
               {
-                "id": "e-c091c617f2de39e9",
+                "id": "e-45c64e1d8e759fbd",
                 "sourceId": "readme",
                 "section": "Quick start",
-                "line": 339,
+                "line": 351,
                 "kind": "prose",
                 "excerpt": "Requirements: macOS, Windows, or Ubuntu 24.04 x64, Node 24+, pnpm, and at least one engine: an agent CLI — claude or codex — installed and logged in, or Grok Build, which ships with the app and signs in from it."
               },
               {
-                "id": "e-ad601e8b83a91dc3",
+                "id": "e-314b8c553f11329c",
                 "sourceId": "readme",
                 "section": "Why",
-                "line": 83,
+                "line": 95,
                 "kind": "prose",
                 "excerpt": "One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by Grok Bot — it keeps the idea (AI as a messaging app: a roster of bots you chat with, each with its own personality, memory of its thread, model, computer, and apps) and rebuilds it open, local-first, and on the agents you already have:"
               },
               {
-                "id": "e-d35b51d65456b41a",
+                "id": "e-09d107e88353d7f4",
                 "sourceId": "doc-34e4471c8ecc",
                 "section": "From the desktop app, with no terminal",
                 "line": 22,
@@ -6664,23 +6664,23 @@
                 "excerpt": "It installs without root, Docker or a domain, all under ~/.openmausbot-server on that machine: Node.js 24 from nodejs.org (checked against its pinned SHA-256), the openmausbot npm package at this app's version in app/ , and the data in data/."
               },
               {
-                "id": "e-6d5ec1dbcc078f02",
+                "id": "e-a67d932c3e3b72c3",
                 "sourceId": "readme",
                 "section": "Desktop capability status",
-                "line": 378,
+                "line": 390,
                 "kind": "prose",
                 "excerpt": "| Credential | What it enables | Where to get it | |---|---|---| | Composio project key (ak…) | Connect Gmail, GitHub, Slack, Notion, and other apps to your bots | OpenMausBot Composio setup | | Boat API key | Give bots an isolated remote Linux computer with a desktop and terminal | Boat API key guide | | ElevenLabs key | Read replies aloud, and call your bots | ElevenLabs API keys | | Fish Audio key | Read replies aloud with Fish Audio voices, and call your bots | Fish Audio API keys |"
               },
               {
-                "id": "e-883cc2f205b19718",
+                "id": "e-69dc8d00c645bcf5",
                 "sourceId": "readme",
                 "section": "Quick start",
-                "line": 339,
+                "line": 351,
                 "kind": "prose",
                 "excerpt": "| | Download | Install | |---|---|---| | macOS (Apple silicon) | OpenMausBot.dmg | Drag it to Applications, open it."
               },
               {
-                "id": "e-122dd90d83f20ae3",
+                "id": "e-2bf833688da41fe0",
                 "sourceId": "doc-34e4471c8ecc",
                 "section": "Docker (with HTTPS on your own domain)",
                 "line": 573,
@@ -6688,26 +6688,26 @@
                 "excerpt": "The published image installs the current Chrome for Testing whenever a new Stable ships."
               },
               {
-                "id": "e-8fff9ec407db9e38",
+                "id": "e-9c77efb049a6937d",
                 "sourceId": "readme",
                 "section": "📦 Install a complete team from one Markdown file",
-                "line": 202,
+                "line": 214,
                 "kind": "prose",
                 "excerpt": "You can also import the same .md file from disk or paste its public GitHub URL in Teams → Import."
               },
               {
-                "id": "e-8f24f2bac0cc29ae",
+                "id": "e-f8010a9a6033d1a7",
                 "sourceId": "readme",
                 "section": "Why",
-                "line": 83,
+                "line": 95,
                 "kind": "prose",
                 "excerpt": "- Bring your own agents. Bots run on the claude and codex CLIs installed on your own machine, or on Grok Build, which ships with the app — your existing logins and subscriptions, no new accounts, no proxy in the middle. Point any engine at a custom CLI binary (a versioned build or wrapper) in Settings → Engines."
               },
               {
-                "id": "e-c59902d551dc0076",
+                "id": "e-84fa98833bf05af4",
                 "sourceId": "readme",
                 "section": "📦 Install a complete team from one Markdown file",
-                "line": 202,
+                "line": 214,
                 "kind": "prose",
                 "excerpt": "Browse outcome-driven teams on BotMRR, then choose Add to OpenMausBot. The app opens a review screen before creating the bots, Chief of Staff, channels, playbooks, connector checklist, and suggested routines. You can also import the same .md file from disk or paste its public GitHub URL in Teams → Import."
               }
@@ -6716,7 +6716,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-22a8bc3099edbd4c"
+                "e-c44a28bfb7fd4f84"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -6747,7 +6747,7 @@
                   "body": "이 문서 경로의 언급: Requirements: macOS, Windows, or Ubuntu 24.04 x64, Node 24+, pnpm, and at least one engine: an agent CLI — claude or codex — installed and logged in, or Grok Build, which ships with the app and signs in from it.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-c091c617f2de39e9"
+                    "e-45c64e1d8e759fbd"
                   ],
                   "scope": "mentioned",
                   "path": " / OpenMausBot / Quick start",
@@ -6758,7 +6758,7 @@
                   "body": "이 문서 경로의 언급: It installs without root, Docker or a domain, all under ~/.openmausbot-server on that machine: Node.js 24 from nodejs.org (checked against its pinned SHA-256), the openmausbot npm package at this app's version in app/ , and the data in data/.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-d35b51d65456b41a"
+                    "e-09d107e88353d7f4"
                   ],
                   "scope": "mentioned",
                   "path": " / Self-hosting the MausBot server / From the desktop app, with no terminal",
@@ -6769,7 +6769,7 @@
                   "body": "이 문서 경로의 언급: It still drops any connection whose either end is not a private address (10/8, 172.16/12, 192.168/16, 100.64/10, link-local), so it answers a proxy that reaches the container over a private network, such as an ingress controller inside a Kubernetes cluster, and refuses one that arrives from a public address: check which your platform's does.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-8c72a7f63b3effc8"
+                    "e-0bd6c0d4464c735b"
                   ],
                   "scope": "mentioned",
                   "path": " / Self-hosting the MausBot server / Running on a container platform (Railway, Render, Kubernetes, Cloud Run)",
@@ -6780,7 +6780,7 @@
                   "body": "이 문서 경로의 언급: | Credential | What it enables | Where to get it | |---|---|---| | Composio project key (ak…) | Connect Gmail, GitHub, Slack, Notion, and other apps to your bots | OpenMausBot Composio setup | | Boat API key | Give bots an isolated remote Linux computer with a desktop and terminal | Boat API key guide | | ElevenLabs key | Read replies aloud, and call your bots | ElevenLabs API keys | | Fish Audio key | Read replies aloud with Fish Audio voices, and call your bots | Fish Audio API keys |",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-6d5ec1dbcc078f02"
+                    "e-a67d932c3e3b72c3"
                   ],
                   "scope": "mentioned",
                   "path": " / OpenMausBot / Quick start / Desktop capability status",
@@ -6791,7 +6791,7 @@
                   "body": "이 문서 경로의 언급: | | Download | Install | |---|---|---| | macOS (Apple silicon) | OpenMausBot.dmg | Drag it to Applications, open it.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-883cc2f205b19718"
+                    "e-69dc8d00c645bcf5"
                   ],
                   "scope": "mentioned",
                   "path": " / OpenMausBot / Quick start",
@@ -6802,7 +6802,7 @@
                   "body": "이 문서 경로의 언급: The published image installs the current Chrome for Testing whenever a new Stable ships.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-122dd90d83f20ae3"
+                    "e-2bf833688da41fe0"
                   ],
                   "scope": "mentioned",
                   "path": " / Self-hosting the MausBot server / Docker (with HTTPS on your own domain)",
@@ -6836,7 +6836,7 @@
                   "body": "문서가 명시한 해결 문제: One assistant in one box is the wrong shape for agents. OpenMausBot is an independent, open-source project inspired by Grok Bot — it keeps the idea (AI as a messaging app: a roster of bots you chat with, each with its own personality, memory of its thread, model, computer, and apps) and rebuilds it open, local-first, and on the agents you already have:",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-ad601e8b83a91dc3"
+                    "e-314b8c553f11329c"
                   ],
                   "exampleOnly": false
                 },
@@ -6847,7 +6847,7 @@
                     "body": "Teams → Import에서 로컬 .md 파일이나 공개 GitHub URL을 가져올 수 있습니다. 앱은 봇·채널 등을 생성하기 전에 검토 화면을 표시합니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-c59902d551dc0076"
+                      "e-84fa98833bf05af4"
                     ],
                     "summaryKo": "Teams → Import에서 로컬 .md 파일이나 공개 GitHub URL을 가져올 수 있습니다. 앱은 봇·채널 등을 생성하기 전에 검토 화면을 표시합니다."
                   }
@@ -6859,7 +6859,7 @@
                     "body": "이 문서 경로의 언급: Requirements: macOS, Windows, or Ubuntu 24.04 x64, Node 24+, pnpm, and at least one engine: an agent CLI — claude or codex — installed and logged in, or Grok Build, which ships with the app and signs in from it.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c091c617f2de39e9"
+                      "e-45c64e1d8e759fbd"
                     ],
                     "scope": "mentioned",
                     "path": " / OpenMausBot / Quick start",
@@ -6870,7 +6870,7 @@
                     "body": "이 문서 경로의 언급: It installs without root, Docker or a domain, all under ~/.openmausbot-server on that machine: Node.js 24 from nodejs.org (checked against its pinned SHA-256), the openmausbot npm package at this app's version in app/ , and the data in data/.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-d35b51d65456b41a"
+                      "e-09d107e88353d7f4"
                     ],
                     "scope": "mentioned",
                     "path": " / Self-hosting the MausBot server / From the desktop app, with no terminal",
@@ -6881,7 +6881,7 @@
                     "body": "이 문서 경로의 언급: It still drops any connection whose either end is not a private address (10/8, 172.16/12, 192.168/16, 100.64/10, link-local), so it answers a proxy that reaches the container over a private network, such as an ingress controller inside a Kubernetes cluster, and refuses one that arrives from a public address: check which your platform's does.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-8c72a7f63b3effc8"
+                      "e-0bd6c0d4464c735b"
                     ],
                     "scope": "mentioned",
                     "path": " / Self-hosting the MausBot server / Running on a container platform (Railway, Render, Kubernetes, Cloud Run)",
@@ -6892,7 +6892,7 @@
                     "body": "이 문서 경로의 언급: | Credential | What it enables | Where to get it | |---|---|---| | Composio project key (ak…) | Connect Gmail, GitHub, Slack, Notion, and other apps to your bots | OpenMausBot Composio setup | | Boat API key | Give bots an isolated remote Linux computer with a desktop and terminal | Boat API key guide | | ElevenLabs key | Read replies aloud, and call your bots | ElevenLabs API keys | | Fish Audio key | Read replies aloud with Fish Audio voices, and call your bots | Fish Audio API keys |",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-6d5ec1dbcc078f02"
+                      "e-a67d932c3e3b72c3"
                     ],
                     "scope": "mentioned",
                     "path": " / OpenMausBot / Quick start / Desktop capability status",
@@ -6903,7 +6903,7 @@
                     "body": "이 문서 경로의 언급: | | Download | Install | |---|---|---| | macOS (Apple silicon) | OpenMausBot.dmg | Drag it to Applications, open it.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-883cc2f205b19718"
+                      "e-69dc8d00c645bcf5"
                     ],
                     "scope": "mentioned",
                     "path": " / OpenMausBot / Quick start",
@@ -6914,7 +6914,7 @@
                     "body": "이 문서 경로의 언급: The published image installs the current Chrome for Testing whenever a new Stable ships.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-122dd90d83f20ae3"
+                      "e-2bf833688da41fe0"
                     ],
                     "scope": "mentioned",
                     "path": " / Self-hosting the MausBot server / Docker (with HTTPS on your own domain)",
@@ -6927,7 +6927,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-ad601e8b83a91dc3"
+                "e-314b8c553f11329c"
               ],
               "cautions": [],
               "core": []
@@ -6951,7 +6951,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "00d9ff436138e4103da717a14600968d1db7673d",
+            "readmeSha": "04a3913dd9228b5dcc2fc433d65baa4dda713c3d",
             "analysisReused": false
           }
         },
@@ -6967,24 +6967,24 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "df49597ddc7f5166f9b8fefb1030220c59b38e6e76d6615076c188f502831813",
-            "sourceFingerprint": "6a2bafae7f775970c6768252c4fc452ecbcda102c8ce69e3e6e6833e6848affc",
+            "sourceFingerprint": "773e22d2515de1a1f8cc04e614ddb8450713c8db49456bdab0d9777244fc6dc4",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "docs/user/install.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 },
                 {
                   "path": "docs/user/outside-agents.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -6993,46 +6993,46 @@
                 "id": "readme",
                 "repository": "pingdotgg/t3code",
                 "path": "README.md",
-                "sha": "3db391451651a1c6a1f3b6e923765f77d68e1d60",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "c7345c170e5c3552e578be48c6a5228ba77c2973",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/pingdotgg/t3code/blob/main/README.md"
               },
               {
                 "id": "doc-5445c9485dbf",
                 "repository": "pingdotgg/t3code",
                 "path": "docs/user/install.md",
-                "sha": "abe44323997cc8152813f583cf9d59779dfb47e2",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "c4960dac8f2955f72a408634fb0d2604b3e39c27",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/pingdotgg/t3code/blob/main/docs/user/install.md"
               },
               {
                 "id": "doc-3a99448d97e0",
                 "repository": "pingdotgg/t3code",
                 "path": "docs/user/outside-agents.md",
-                "sha": "613dedd4ceec9d53266ac0d4492bf0c0777bd933",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "2a7d95ed9f920b8945ce8fc178bba83b9898ce15",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/pingdotgg/t3code/blob/main/docs/user/outside-agents.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-752c81d5d7a0f0fb",
+                "id": "e-263591cf5d8de0fc",
                 "sourceId": "readme",
                 "section": "Documentation",
-                "line": 86,
+                "line": 88,
                 "kind": "prose",
                 "excerpt": "- Connect outside agents over MCP"
               },
               {
-                "id": "e-414f7cdc641df5fa",
+                "id": "e-2163e6b535c52c65",
                 "sourceId": "doc-3a99448d97e0",
                 "section": "Available tools and limits",
-                "line": 35,
+                "line": 36,
                 "kind": "prose",
                 "excerpt": "Tools that act as a running T3 thread (delegatetask, createthreads, requestsecret, htmlrender, preview, device, t3worktreehandoff) only work for agents running inside T3 Code."
               },
               {
-                "id": "e-e058b770fe30a574",
+                "id": "e-2735723d56f0a0a8",
                 "sourceId": "doc-5445c9485dbf",
                 "section": "Command line",
                 "line": 9,
@@ -7040,15 +7040,15 @@
                 "excerpt": "To try once without installing, run npx t3@latest (requires Node.js; always runs the latest stable release)."
               },
               {
-                "id": "e-dfae2584f1e0db6a",
+                "id": "e-a62b718e89c55f77",
                 "sourceId": "doc-5445c9485dbf",
                 "section": "Providers",
-                "line": 79,
+                "line": 83,
                 "kind": "prose",
                 "excerpt": "| Claude | | Grok Build | Enable Grok Build and sign in in Settings, or set CURSORAPIKEY."
               },
               {
-                "id": "e-b75360c2ceb19475",
+                "id": "e-d5db3a95dd41062b",
                 "sourceId": "readme",
                 "section": "Desktop app",
                 "line": 42,
@@ -7056,18 +7056,18 @@
                 "excerpt": "Download T3 Code for macOS, Windows, or Linux."
               },
               {
-                "id": "e-a30abad652a853d3",
+                "id": "e-0d7f978291a4871e",
                 "sourceId": "doc-5445c9485dbf",
                 "section": "Providers",
-                "line": 79,
+                "line": 83,
                 "kind": "prose",
                 "excerpt": "- Updates: Click Update now on outdated provider cards (supports Homebrew, mise latest, npm/pnpm/Yarn/Bun/Volta/Vite+, or the CLI's own updater; update Nix, Chocolatey, or pinned mise installs manually)."
               },
               {
-                "id": "e-139a13a64c85a1d0",
+                "id": "e-ae831f1e5d11f3c8",
                 "sourceId": "readme",
                 "section": "Sign in to an agent",
-                "line": 74,
+                "line": 76,
                 "kind": "prose",
                 "excerpt": "For example, install Claude Code and run claude auth login, or install Codex CLI and run codex login."
               }
@@ -7106,7 +7106,7 @@
                   "body": "이 문서 경로의 요구사항: To try once without installing, run npx t3@latest (requires Node.js; always runs the latest stable release).",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-e058b770fe30a574"
+                    "e-2735723d56f0a0a8"
                   ],
                   "scope": "required",
                   "path": " / Install T3 Code / Command line",
@@ -7117,7 +7117,7 @@
                   "body": "이 문서 경로의 언급: | Claude | | Grok Build | Enable Grok Build and sign in in Settings, or set CURSORAPIKEY.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-dfae2584f1e0db6a"
+                    "e-a62b718e89c55f77"
                   ],
                   "scope": "mentioned",
                   "path": " / Install T3 Code / Providers",
@@ -7128,7 +7128,7 @@
                   "body": "이 문서 경로의 언급: Download T3 Code for macOS, Windows, or Linux.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-b75360c2ceb19475"
+                    "e-d5db3a95dd41062b"
                   ],
                   "scope": "mentioned",
                   "path": " / Install / Desktop app",
@@ -7139,7 +7139,7 @@
                   "body": "이 문서 경로의 언급: - Updates: Click Update now on outdated provider cards (supports Homebrew, mise latest, npm/pnpm/Yarn/Bun/Volta/Vite+, or the CLI's own updater; update Nix, Chocolatey, or pinned mise installs manually).",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a30abad652a853d3"
+                    "e-0d7f978291a4871e"
                   ],
                   "scope": "mentioned",
                   "path": " / Install T3 Code / Providers",
@@ -7150,7 +7150,7 @@
                   "body": "이 문서 경로의 언급: For example, install Claude Code and run claude auth login, or install Codex CLI and run codex login.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-139a13a64c85a1d0"
+                    "e-ae831f1e5d11f3c8"
                   ],
                   "scope": "mentioned",
                   "path": " / Install / Sign in to an agent",
@@ -7188,7 +7188,7 @@
                     "body": "이 문서 경로의 요구사항: To try once without installing, run npx t3@latest (requires Node.js; always runs the latest stable release).",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-e058b770fe30a574"
+                      "e-2735723d56f0a0a8"
                     ],
                     "scope": "required",
                     "path": " / Install T3 Code / Command line",
@@ -7199,7 +7199,7 @@
                     "body": "이 문서 경로의 언급: | Claude | | Grok Build | Enable Grok Build and sign in in Settings, or set CURSORAPIKEY.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-dfae2584f1e0db6a"
+                      "e-a62b718e89c55f77"
                     ],
                     "scope": "mentioned",
                     "path": " / Install T3 Code / Providers",
@@ -7210,7 +7210,7 @@
                     "body": "이 문서 경로의 언급: Download T3 Code for macOS, Windows, or Linux.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-b75360c2ceb19475"
+                      "e-d5db3a95dd41062b"
                     ],
                     "scope": "mentioned",
                     "path": " / Install / Desktop app",
@@ -7221,7 +7221,7 @@
                     "body": "이 문서 경로의 언급: - Updates: Click Update now on outdated provider cards (supports Homebrew, mise latest, npm/pnpm/Yarn/Bun/Volta/Vite+, or the CLI's own updater; update Nix, Chocolatey, or pinned mise installs manually).",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a30abad652a853d3"
+                      "e-0d7f978291a4871e"
                     ],
                     "scope": "mentioned",
                     "path": " / Install T3 Code / Providers",
@@ -7232,7 +7232,7 @@
                     "body": "이 문서 경로의 언급: For example, install Claude Code and run claude auth login, or install Codex CLI and run codex login.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-139a13a64c85a1d0"
+                      "e-ae831f1e5d11f3c8"
                     ],
                     "scope": "mentioned",
                     "path": " / Install / Sign in to an agent",
@@ -7270,7 +7270,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "3db391451651a1c6a1f3b6e923765f77d68e1d60",
+            "readmeSha": "c7345c170e5c3552e578be48c6a5228ba77c2973",
             "analysisReused": false
           }
         },
@@ -7286,24 +7286,24 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
             "analyzedAt": "2026-12-01T16:16:49.371Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "849e66b6f2110e098e7f138d042f99e9f07bc492f941eea8ea4f86d3979a0a2f",
             "sourceFingerprint": "4b683a95b956f62ca8821807a7822e48595aecc38df77fde2e4ee175d7f49218",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "skills/pdf/SKILL.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 },
                 {
                   "path": "skills/xlsx/SKILL.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -8253,14 +8253,14 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
             "analyzedAt": "2026-12-01T16:16:49.371Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "3f208aa9d8766fc1f7e7454e07af5d8de3b9f0f97978b8e10582dd90daf651f8",
             "sourceFingerprint": "eb38f45d4a6c2510158fc6ba24d41dba9020a93c933cf2da4e50cd6618b8edd0",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": []
             },
             "sources": [
@@ -8732,24 +8732,24 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "49daeb6f5ebf064299040114be08d60d4fef6ae8f9e4c69069a78e58288be01f",
-            "sourceFingerprint": "e33f8d6c1fd331448a58a43d103f6e36c833a3e9e54ef065ab489ac0abb5a1c4",
+            "sourceFingerprint": "f2d743428184ed9fa519d49036d7f0c23084b49dd05677077b8433e457be32fc",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "README_EN.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 },
                 {
                   "path": "docs/install.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -8758,85 +8758,95 @@
                 "id": "readme",
                 "repository": "Ebony-Vinyl/dsh-our-free-model",
                 "path": "README.md",
-                "sha": "4ef8e601650a6ead02ad88469c32ee43bcc88706",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "10369d46aba79d8846419f8c90588040137426e7",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md"
               },
               {
                 "id": "doc-cd16b6fe8b71",
                 "repository": "Ebony-Vinyl/dsh-our-free-model",
                 "path": "README_EN.md",
-                "sha": "0abaa199d49a3aeec415cff2feb0da05525d6fcb",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "f532b4ea4773ee10f8c2cb6f6a2ff5a46763e294",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README_EN.md"
               },
               {
                 "id": "doc-162b45a313f5",
                 "repository": "Ebony-Vinyl/dsh-our-free-model",
                 "path": "docs/install.md",
-                "sha": "322a3bb1e5ed27313bcc0cb8bef3c63a00bcc83a",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "7a1801d5a8b6017b3d8f9ac27af4afb0ee827a9e",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/docs/install.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-5fa7185c8acc346c",
+                "id": "e-07cb55969fe07712",
+                "sourceId": "doc-cd16b6fe8b71",
+                "section": "Core capabilities",
+                "line": 93,
+                "kind": "prose",
+                "excerpt": "thinking costs | Models with an effort menu get their own level sent as reasoningeffort; the rest use a budget ladder that sends a real token ceiling | | Reuse the models from other tools | The local gateway speaks Chat Completions, Responses and Anthropic Messages | | Spend fewer tokens on tool output | toolresult is rewritten in place before the request leaves; a 40 KB git diff can shed about nine tenths of its bytes | | Compress a whole transcript | Optionally hand the transcript to a local headroom proxy (default http://localhost:8787); off by"
+              },
+              {
+                "id": "e-422dfa9cee499d00",
                 "sourceId": "doc-cd16b6fe8b71",
                 "section": "Interface",
-                "line": 184,
+                "line": 191,
                 "kind": "prose",
                 "excerpt": "| Page | Purpose | | :--- | :--- | | Free models | Free-lane roster; the tank level is the share of reachable models | | Routing | Fallback chain editor | | Token savers | Compaction switches (including Headroom), two prompt families, five local answers (suggestion mode checks only the last user message), savings stats | | EAC models | EAC authorisation and models; the level is pool load | | EAC router | Ten channel cards: login, accounts, model switches, one-click credit claims | | Aggregate | Provider registry, keys, tests, model discovery, base URL"
               },
               {
-                "id": "e-ee69ba746c1a18f2",
+                "id": "e-053b80fb90b07bb2",
                 "sourceId": "doc-cd16b6fe8b71",
                 "section": "Install by hand (local tarball)",
-                "line": 143,
+                "line": 148,
                 "kind": "prose",
                 "excerpt": "The filename version follows this repository's package.json; do not substitute a same-named npm registry version."
               },
               {
-                "id": "e-a4663fe52d1015fc",
+                "id": "e-ead9543771de2a91",
                 "sourceId": "doc-162b45a313f5",
                 "section": "桌面安装包（macOS，社区构建）",
-                "line": 144,
+                "line": 162,
                 "kind": "prose",
                 "excerpt": "- 包内自带 Node 运行时与独立服务，安装后即可使用，无需登录、无需 API Key。"
               },
               {
-                "id": "e-402ff91180766bc6",
+                "id": "e-d3f18d225f9cd0f7",
                 "sourceId": "doc-cd16b6fe8b71",
                 "section": "Standalone local service",
-                "line": 157,
+                "line": 162,
                 "kind": "prose",
                 "excerpt": "It defaults to ~/.our-free-model and port 18900, has its own API key, and never reads plugin data."
               },
               {
-                "id": "e-96d05c0dbb6bc410",
+                "id": "e-2c97f4d7a8c9ed7a",
                 "sourceId": "readme",
                 "section": "⬇️ Windows 桌面版 + 插件安装包",
-                "line": 78,
+                "line": 65,
                 "kind": "prose",
-                "excerpt": "| 产物 | 说明 | 下载 | | :--- | :--- | :--- | | Windows 桌面版 | Our.Free.Model x64-setup.exe，自带运行时，装完即用 | 下载 | | 插件安装包 | dsh-our-free-model- .tgz，装进已有的 dsh | 下载 | | macOS 社区构建 | Our.Free.Model aarch64.dmg，Apple Silicon，未签名 | 查看 |"
+                "excerpt": "| 产物 | 说明 | 下载 | | :--- | :--- | :--- | | Windows 桌面版 | Our.Free.Model x64-setup.exe，自带运行时，装完即用 | 下载 | | 插件安装包 | dsh-our-free-model- .tgz，装进已有的 dsh | 下载 | | macOS 社区构建 | Our.Free.Model aarch64.dmg，Apple Silicon，未签名 | 下载 |"
               }
             ],
             "source": "https://github.com/Ebony-Vinyl/dsh-our-free-model#readme",
             "classification": {
               "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+              "evidenceIds": [
+                "e-07cb55969fe07712"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "category": "AI 토큰 사용 최적화",
+            "purpose": "AI 작업에서 주고받는 표현이나 입력 방식을 바꿔 토큰 사용량을 줄이는 도구 유형입니다.",
+            "audience": "AI 작업의 토큰 사용량과 응답 품질을 함께 관리하려는 사용자",
+            "scenario": "같은 작업에 적용 전후의 토큰 사용량과 결과 정확도를 기록해 절감 효과를 비교할 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
             "start": {
               "heading": "⬇️ Windows 桌面版 + 插件安装包",
               "steps": [],
               "command": "",
-              "excerpt": "> 版本号由 shields.io 实时读取最新 Release，发版后本节无需修改。macOS 包单独发在 -macos-unofficial Release 里，首次启动需放行 Gatekeeper，见安装说明。"
+              "excerpt": "> 版本号由 shields.io 实时读取最新 Release，发版后本节无需修改。macOS 包与 Windows 安装包、插件包放在同一个 Release 里，首次启动需放行 Gatekeeper，见安装说明。"
             },
             "article": {
               "title": "Ebony-Vinyl/dsh-our-free-model · 프로젝트 분석 노트",
@@ -8851,7 +8861,7 @@
                   "body": "필수가 아닌 조건: - 包内自带 Node 运行时与独立服务，安装后即可使用，无需登录、无需 API Key。",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a4663fe52d1015fc"
+                    "e-ead9543771de2a91"
                   ],
                   "scope": "not-required",
                   "path": " / 安装说明 / 桌面安装包（macOS，社区构建）",
@@ -8862,28 +8872,28 @@
                   "body": "이 문서 경로의 언급: It defaults to ~/.our-free-model and port 18900, has its own API key, and never reads plugin data.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-402ff91180766bc6"
+                    "e-d3f18d225f9cd0f7"
                   ],
                   "scope": "mentioned",
-                  "path": " / dsh-our-free-model / Quick start / Standalone local service",
+                  "path": " / Our Free Model (OFM) / Quick start / Standalone local service",
                   "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
                   "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: | 产物 | 说明 | 下载 | | :--- | :--- | :--- | | Windows 桌面版 | Our.Free.Model x64-setup.exe，自带运行时，装完即用 | 下载 | | 插件安装包 | dsh-our-free-model- .tgz，装进已有的 dsh | 下载 | | macOS 社区构建 | Our.Free.Model aarch64.dmg，Apple Silicon，未签名 | 查看 |",
+                  "body": "이 문서 경로의 언급: | 产物 | 说明 | 下载 | | :--- | :--- | :--- | | Windows 桌面版 | Our.Free.Model x64-setup.exe，自带运行时，装完即用 | 下载 | | 插件安装包 | dsh-our-free-model- .tgz，装进已有的 dsh | 下载 | | macOS 社区构建 | Our.Free.Model aarch64.dmg，Apple Silicon，未签名 | 下载 |",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-96d05c0dbb6bc410"
+                    "e-2c97f4d7a8c9ed7a"
                   ],
                   "scope": "mentioned",
-                  "path": " / dsh-our-free-model / 下载 / ⬇️ Windows 桌面版 + 插件安装包",
+                  "path": " / Our Free Model (OFM) / 下载 / ⬇️ Windows 桌面版 + 插件安装包",
                   "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows, macOS) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
                 {
                   "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                  "body": "같은 작업에 적용 전후의 토큰 사용량과 결과 정확도를 기록해 절감 효과를 비교할 수 있습니다."
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
@@ -8891,7 +8901,7 @@
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                  "body": "같은 요청으로 토큰 사용량과 결과의 정확도·가독성을 함께 기록하세요. 표현이 짧아진 결과가 후속 작업에서도 필요한 의미를 전달하는지 살펴볼 수 있습니다."
                 }
               ],
               "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
@@ -8911,7 +8921,7 @@
                     "body": "필수가 아닌 조건: - 包内自带 Node 运行时与独立服务，安装后即可使用，无需登录、无需 API Key。",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a4663fe52d1015fc"
+                      "e-ead9543771de2a91"
                     ],
                     "scope": "not-required",
                     "path": " / 安装说明 / 桌面安装包（macOS，社区构建）",
@@ -8922,21 +8932,21 @@
                     "body": "이 문서 경로의 언급: It defaults to ~/.our-free-model and port 18900, has its own API key, and never reads plugin data.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-402ff91180766bc6"
+                      "e-d3f18d225f9cd0f7"
                     ],
                     "scope": "mentioned",
-                    "path": " / dsh-our-free-model / Quick start / Standalone local service",
+                    "path": " / Our Free Model (OFM) / Quick start / Standalone local service",
                     "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
                     "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: | 产物 | 说明 | 下载 | | :--- | :--- | :--- | | Windows 桌面版 | Our.Free.Model x64-setup.exe，自带运行时，装完即用 | 下载 | | 插件安装包 | dsh-our-free-model- .tgz，装进已有的 dsh | 下载 | | macOS 社区构建 | Our.Free.Model aarch64.dmg，Apple Silicon，未签名 | 查看 |",
+                    "body": "이 문서 경로의 언급: | 产物 | 说明 | 下载 | | :--- | :--- | :--- | | Windows 桌面版 | Our.Free.Model x64-setup.exe，自带运行时，装完即用 | 下载 | | 插件安装包 | dsh-our-free-model- .tgz，装进已有的 dsh | 下载 | | macOS 社区构建 | Our.Free.Model aarch64.dmg，Apple Silicon，未签名 | 下载 |",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-96d05c0dbb6bc410"
+                      "e-2c97f4d7a8c9ed7a"
                     ],
                     "scope": "mentioned",
-                    "path": " / dsh-our-free-model / 下载 / ⬇️ Windows 桌面版 + 插件安装包",
+                    "path": " / Our Free Model (OFM) / 下载 / ⬇️ Windows 桌面版 + 插件安装包",
                     "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows, macOS) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
@@ -8953,7 +8963,6 @@
               "setup": null,
               "status": "partial",
               "missing": [
-                "용도 분류",
                 "핵심 기능 근거",
                 "해결 문제",
                 "입력",
@@ -8971,7 +8980,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "4ef8e601650a6ead02ad88469c32ee43bcc88706",
+            "readmeSha": "10369d46aba79d8846419f8c90588040137426e7",
             "analysisReused": false
           }
         },
@@ -8987,24 +8996,24 @@
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "checkedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analysisInputFingerprint": "5b4d27abef4da43a656711b12607c4eb3cd242dbe2aa81673a25e936c12bbf4c",
-            "sourceFingerprint": "e35b88ca9e33a02d6f8f31a10b54fb79e38035620d5ac4f7da74b7dc0bb163f0",
+            "sourceFingerprint": "49777bc5b0604bcf605e0ecb0114c323525078b52c44c994b7df266eff5086ff",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-09T11:42:21.986Z",
+              "checkedAt": "2026-12-16T11:48:16.878Z",
               "links": [
                 {
                   "path": "docs-for-dev/AGENT_SETUP.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 },
                 {
                   "path": "apps/desktop/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-09T11:42:21.986Z"
+                  "checkedAt": "2026-12-16T11:48:16.878Z"
                 }
               ]
             },
@@ -9013,30 +9022,30 @@
                 "id": "readme",
                 "repository": "HKUDS/DeepTutor",
                 "path": "README.md",
-                "sha": "c777d7f8fe08dd18011d3aa8273a322036f0ee70",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "25a5749ac3db2faa1e3ffd4abd06d113ba705642",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/HKUDS/DeepTutor/blob/main/README.md"
               },
               {
                 "id": "doc-616a280b6169",
                 "repository": "HKUDS/DeepTutor",
                 "path": "docs-for-dev/AGENT_SETUP.md",
-                "sha": "634e073fa292e5117273faa16c3f323fa52f022a",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "a68781e6e1941f34a6ff8a20deda1940a56ede6d",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/HKUDS/DeepTutor/blob/main/docs-for-dev/AGENT_SETUP.md"
               },
               {
                 "id": "doc-02fa0edf2d5e",
                 "repository": "HKUDS/DeepTutor",
                 "path": "apps/desktop/README.md",
-                "sha": "2430f51654ab97bab66221329d16431821108ae8",
-                "fetchedAt": "2026-12-09T11:42:21.986Z",
+                "sha": "a34e7f147a065d121611bcf40ddf4a08015797a9",
+                "fetchedAt": "2026-12-16T11:48:16.878Z",
                 "url": "https://github.com/HKUDS/DeepTutor/blob/main/apps/desktop/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-425e96f31b450ca8",
+                "id": "e-a581ec99de092fff",
                 "sourceId": "readme",
                 "section": "📦 Releases",
                 "line": 89,
@@ -9044,7 +9053,7 @@
                 "excerpt": "> [2026.8.31] v1.6.2 — Immersive YouTube learning, a plugin-driven Visualize catalog, three new agent harnesses, safer reading citations, multi-format MinerU, live Partner channel status, and guided updates."
               },
               {
-                "id": "e-fd25fbcbb8cc47d3",
+                "id": "e-339bf08518720d84",
                 "sourceId": "readme",
                 "section": "📦 Releases",
                 "line": 89,
@@ -9052,23 +9061,23 @@
                 "excerpt": "> [2026.4.4] v1.0.0-beta.1 — Agent-native architecture rewrite (~200k lines): Tools + Capabilities plugin model, CLI & SDK, TutorBot, Co-Writer, Guided Learning, and persistent memory."
               },
               {
-                "id": "e-00555a816325186d",
+                "id": "e-04c223597258ba53",
                 "sourceId": "readme",
                 "section": "Agent plugin",
-                "line": 918,
+                "line": 923,
                 "kind": "prose",
                 "excerpt": "Codex can install plugins/deeptutor from the plugin marketplace."
               },
               {
-                "id": "e-8e7b4fcef30c9af4",
+                "id": "e-f584871c9f0ee56c",
                 "sourceId": "readme",
                 "section": "🧩 Ecosystem — EduHub & the Skills Community",
-                "line": 923,
+                "line": 928,
                 "kind": "prose",
                 "excerpt": "EduHub is the community hub DeepTutor launched for sharing teaching-oriented agent skills — Socratic tutors, flashcard builders, essay feedback, exam blueprints, concept explainers, and more."
               },
               {
-                "id": "e-52a121d6981bf098",
+                "id": "e-e2ca4002805e634f",
                 "sourceId": "readme",
                 "section": "📦 Releases",
                 "line": 89,
@@ -9076,42 +9085,42 @@
                 "excerpt": "> [2026.8.13] v1.5.12 — Web search rebuilt with six new providers (Doubao, Bocha, Zhipu, Firecrawl, Qianfan, Aliyun IQS), a LiteParse parsing engine, MCP servers that reconnect on credential change, and CodeBuddy + OrcaRouter."
               },
               {
-                "id": "e-191bb378f9f109b7",
+                "id": "e-a81894e8ff0390a7",
                 "sourceId": "readme",
                 "section": "Let your agent setup for you",
-                "line": 305,
+                "line": 309,
                 "kind": "prose",
                 "excerpt": "Docker — Fastest Full-App Trial"
               },
               {
-                "id": "e-77165703315b8e52",
+                "id": "e-1b600f48024f7107",
                 "sourceId": "readme",
                 "section": "Let your agent setup for you",
-                "line": 305,
+                "line": 309,
                 "kind": "prose",
                 "excerpt": "Open DeepTutor bundles Python, Node.js, and the full learning workspace, so no terminal or separate runtime installation is needed."
               },
               {
-                "id": "e-f51c38d5ae2212c9",
+                "id": "e-ee313273241ff0cd",
                 "sourceId": "readme",
                 "section": "🛠️ Administration & Shared Deployments",
-                "line": 735,
+                "line": 739,
                 "kind": "prose",
                 "excerpt": "Other users get isolated workspaces plus scoped models, KBs, skills, partners, and shared-book access without receiving raw API keys."
               },
               {
-                "id": "e-d23d9fdab3e5afc0",
+                "id": "e-a41579295b8d93ea",
                 "sourceId": "readme",
                 "section": "Let your agent setup for you",
-                "line": 305,
+                "line": 309,
                 "kind": "prose",
                 "excerpt": "Desktop — macOS and Windows (Preview)"
               },
               {
-                "id": "e-e1a7002f3bf81c5d",
+                "id": "e-d8cca46a8c77c235",
                 "sourceId": "readme",
                 "section": "Let your agent setup for you",
-                "line": 305,
+                "line": 309,
                 "kind": "prose",
                 "excerpt": "Copy this prompt into an agent with terminal access to your DeepTutor installation, such as Codex or Claude Code:"
               }
@@ -9120,7 +9129,7 @@
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-425e96f31b450ca8"
+                "e-a581ec99de092fff"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
@@ -9149,7 +9158,7 @@
                   "body": "문서 설명: > [2026.4.4] v1.0.0-beta.1 — Agent-native architecture rewrite (~200k lines): Tools + Capabilities plugin model, CLI & SDK, TutorBot, Co-Writer, Guided Learning, and persistent memory.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-fd25fbcbb8cc47d3"
+                    "e-339bf08518720d84"
                   ],
                   "summaryKo": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다."
                 }
@@ -9160,7 +9169,7 @@
                   "body": "이 문서 경로의 언급: Open DeepTutor bundles Python, Node.js, and the full learning workspace, so no terminal or separate runtime installation is needed.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-77165703315b8e52"
+                    "e-1b600f48024f7107"
                   ],
                   "scope": "mentioned",
                   "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9171,7 +9180,7 @@
                   "body": "이 문서 경로의 언급: Open DeepTutor bundles Python, Node.js, and the full learning workspace, so no terminal or separate runtime installation is needed.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-77165703315b8e52"
+                    "e-1b600f48024f7107"
                   ],
                   "scope": "mentioned",
                   "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9182,7 +9191,7 @@
                   "body": "이 문서 경로의 언급: Docker — Fastest Full-App Trial",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-191bb378f9f109b7"
+                    "e-a81894e8ff0390a7"
                   ],
                   "scope": "mentioned",
                   "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9193,7 +9202,7 @@
                   "body": "필수가 아닌 조건: Other users get isolated workspaces plus scoped models, KBs, skills, partners, and shared-book access without receiving raw API keys.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-f51c38d5ae2212c9"
+                    "e-ee313273241ff0cd"
                   ],
                   "scope": "not-required",
                   "path": " / 📖 Explore DeepTutor / 🛠️ Administration & Shared Deployments",
@@ -9204,7 +9213,7 @@
                   "body": "이 문서 경로의 언급: Desktop — macOS and Windows (Preview)",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-d23d9fdab3e5afc0"
+                    "e-a41579295b8d93ea"
                   ],
                   "scope": "mentioned",
                   "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9215,7 +9224,7 @@
                   "body": "이 문서 경로의 언급: Copy this prompt into an agent with terminal access to your DeepTutor installation, such as Codex or Claude Code:",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-e1a7002f3bf81c5d"
+                    "e-d8cca46a8c77c235"
                   ],
                   "scope": "mentioned",
                   "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9249,7 +9258,7 @@
                   "body": "문서에서 설명한 목적: > [2026.8.31] v1.6.2 — Immersive YouTube learning, a plugin-driven Visualize catalog, three new agent harnesses, safer reading citations, multi-format MinerU, live Partner channel status, and guided updates.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-425e96f31b450ca8"
+                    "e-a581ec99de092fff"
                   ]
                 },
                 "inputs": [],
@@ -9260,7 +9269,7 @@
                     "body": "이 문서 경로의 언급: Open DeepTutor bundles Python, Node.js, and the full learning workspace, so no terminal or separate runtime installation is needed.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-77165703315b8e52"
+                      "e-1b600f48024f7107"
                     ],
                     "scope": "mentioned",
                     "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9271,7 +9280,7 @@
                     "body": "이 문서 경로의 언급: Open DeepTutor bundles Python, Node.js, and the full learning workspace, so no terminal or separate runtime installation is needed.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-77165703315b8e52"
+                      "e-1b600f48024f7107"
                     ],
                     "scope": "mentioned",
                     "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9282,7 +9291,7 @@
                     "body": "이 문서 경로의 언급: Docker — Fastest Full-App Trial",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-191bb378f9f109b7"
+                      "e-a81894e8ff0390a7"
                     ],
                     "scope": "mentioned",
                     "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9293,7 +9302,7 @@
                     "body": "필수가 아닌 조건: Other users get isolated workspaces plus scoped models, KBs, skills, partners, and shared-book access without receiving raw API keys.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-f51c38d5ae2212c9"
+                      "e-ee313273241ff0cd"
                     ],
                     "scope": "not-required",
                     "path": " / 📖 Explore DeepTutor / 🛠️ Administration & Shared Deployments",
@@ -9304,7 +9313,7 @@
                     "body": "이 문서 경로의 언급: Desktop — macOS and Windows (Preview)",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-d23d9fdab3e5afc0"
+                      "e-a41579295b8d93ea"
                     ],
                     "scope": "mentioned",
                     "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9315,7 +9324,7 @@
                     "body": "이 문서 경로의 언급: Copy this prompt into an agent with terminal access to your DeepTutor installation, such as Codex or Claude Code:",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-e1a7002f3bf81c5d"
+                      "e-d8cca46a8c77c235"
                     ],
                     "scope": "mentioned",
                     "path": " / 🚀 Get Started / Let your agent setup for you",
@@ -9328,7 +9337,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-fd25fbcbb8cc47d3"
+                "e-339bf08518720d84"
               ],
               "cautions": [],
               "core": [
@@ -9337,7 +9346,7 @@
                   "body": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다.",
                   "kind": "interpretation",
                   "evidenceIds": [
-                    "e-fd25fbcbb8cc47d3"
+                    "e-339bf08518720d84"
                   ]
                 }
               ]
@@ -9361,7 +9370,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "c777d7f8fe08dd18011d3aa8273a322036f0ee70",
+            "readmeSha": "25a5749ac3db2faa1e3ffd4abd06d113ba705642",
             "analysisReused": false
           }
         }
@@ -9370,8 +9379,8 @@
         "version": 7,
         "coverage": {
           "total": 10,
-          "classified": 8,
-          "unknown": 2,
+          "classified": 9,
+          "unknown": 1,
           "complete": 3,
           "partial": 7,
           "unavailable": 0,
@@ -9427,6 +9436,13 @@
             "count": 1,
             "projects": [
               "thedotmack/claude-mem"
+            ]
+          },
+          {
+            "category": "AI 토큰 사용 최적화",
+            "count": 1,
+            "projects": [
+              "Ebony-Vinyl/dsh-our-free-model"
             ]
           }
         ],
@@ -9608,7 +9624,7 @@
                       "body": "Teams → Import에서 로컬 .md 파일이나 공개 GitHub URL을 가져올 수 있습니다. 앱은 봇·채널 등을 생성하기 전에 검토 화면을 표시합니다.",
                       "kind": "interpretation",
                       "evidenceIds": [
-                        "e-c59902d551dc0076"
+                        "e-84fa98833bf05af4"
                       ]
                     }
                   ],
@@ -9625,7 +9641,7 @@
                     "body": "설치·시작 경로에서 Node 24+ 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-c091c617f2de39e9"
+                      "e-45c64e1d8e759fbd"
                     ],
                     "scope": "mentioned",
                     "context": " / OpenMausBot / Quick start"
@@ -9635,7 +9651,7 @@
                     "body": "설치·시작 경로에서 컨테이너 실행 (Docker, Node.js 24) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-d35b51d65456b41a"
+                      "e-09d107e88353d7f4"
                     ],
                     "scope": "mentioned",
                     "context": " / Self-hosting the MausBot server / From the desktop app, with no terminal"
@@ -9697,7 +9713,7 @@
                     "body": "세션 사이에서 작업 정보를 유지하는 메모리 기능을 다룹니다.",
                     "kind": "interpretation",
                     "evidenceIds": [
-                      "e-fd25fbcbb8cc47d3"
+                      "e-339bf08518720d84"
                     ]
                   }
                 ],
@@ -9717,7 +9733,7 @@
                     "body": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-77165703315b8e52"
+                      "e-1b600f48024f7107"
                     ],
                     "scope": "mentioned",
                     "context": " / 🚀 Get Started / Let your agent setup for you"
@@ -9727,7 +9743,7 @@
                     "body": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-77165703315b8e52"
+                      "e-1b600f48024f7107"
                     ],
                     "scope": "mentioned",
                     "context": " / 🚀 Get Started / Let your agent setup for you"
@@ -9874,6 +9890,49 @@
                 ]
               }
             ]
+          },
+          {
+            "category": "AI 토큰 사용 최적화",
+            "mode": "single",
+            "projects": [
+              {
+                "name": "Ebony-Vinyl/dsh-our-free-model",
+                "state": "ready",
+                "processing": [],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로에서 Node 조건은 필수가 아니라고 설명합니다.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-ead9543771de2a91"
+                    ],
+                    "scope": "not-required",
+                    "context": " / 安装说明 / 桌面安装包（macOS，社区构建）"
+                  },
+                  {
+                    "title": "서비스 인증",
+                    "body": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-d3f18d225f9cd0f7"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Our Free Model (OFM) / Quick start / Standalone local service"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "sharedPatterns": [
@@ -9900,7 +9959,7 @@
               {
                 "name": "pingdotgg/t3code",
                 "evidenceIds": [
-                  "e-139a13a64c85a1d0"
+                  "e-ae831f1e5d11f3c8"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -9932,7 +9991,7 @@
               {
                 "name": "HKUDS/DeepTutor",
                 "evidenceIds": [
-                  "e-e1a7002f3bf81c5d"
+                  "e-d8cca46a8c77c235"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -9962,7 +10021,7 @@
               {
                 "name": "milind-soni/OpenMausBot",
                 "evidenceIds": [
-                  "e-c091c617f2de39e9"
+                  "e-45c64e1d8e759fbd"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -9970,7 +10029,7 @@
               {
                 "name": "pingdotgg/t3code",
                 "evidenceIds": [
-                  "e-e058b770fe30a574"
+                  "e-2735723d56f0a0a8"
                 ],
                 "scope": "required",
                 "exampleOnly": false
@@ -9986,7 +10045,7 @@
               {
                 "name": "Ebony-Vinyl/dsh-our-free-model",
                 "evidenceIds": [
-                  "e-a4663fe52d1015fc"
+                  "e-ead9543771de2a91"
                 ],
                 "scope": "not-required",
                 "exampleOnly": false
@@ -9994,7 +10053,7 @@
               {
                 "name": "HKUDS/DeepTutor",
                 "evidenceIds": [
-                  "e-77165703315b8e52"
+                  "e-1b600f48024f7107"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10008,7 +10067,7 @@
               {
                 "name": "milind-soni/OpenMausBot",
                 "evidenceIds": [
-                  "e-883cc2f205b19718"
+                  "e-69dc8d00c645bcf5"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10016,7 +10075,7 @@
               {
                 "name": "pingdotgg/t3code",
                 "evidenceIds": [
-                  "e-b75360c2ceb19475"
+                  "e-d5db3a95dd41062b"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10032,7 +10091,7 @@
               {
                 "name": "Ebony-Vinyl/dsh-our-free-model",
                 "evidenceIds": [
-                  "e-96d05c0dbb6bc410"
+                  "e-2c97f4d7a8c9ed7a"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10040,7 +10099,7 @@
               {
                 "name": "HKUDS/DeepTutor",
                 "evidenceIds": [
-                  "e-d23d9fdab3e5afc0"
+                  "e-a41579295b8d93ea"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10054,7 +10113,7 @@
               {
                 "name": "milind-soni/OpenMausBot",
                 "evidenceIds": [
-                  "e-6d5ec1dbcc078f02"
+                  "e-a67d932c3e3b72c3"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10062,7 +10121,7 @@
               {
                 "name": "pingdotgg/t3code",
                 "evidenceIds": [
-                  "e-dfae2584f1e0db6a"
+                  "e-a62b718e89c55f77"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10070,7 +10129,7 @@
               {
                 "name": "Ebony-Vinyl/dsh-our-free-model",
                 "evidenceIds": [
-                  "e-402ff91180766bc6"
+                  "e-d3f18d225f9cd0f7"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -10078,7 +10137,7 @@
               {
                 "name": "HKUDS/DeepTutor",
                 "evidenceIds": [
-                  "e-f51c38d5ae2212c9"
+                  "e-ee313273241ff0cd"
                 ],
                 "scope": "not-required",
                 "exampleOnly": false
@@ -10239,23 +10298,23 @@
           },
           {
             "name": "milind-soni/OpenMausBot",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-22a8bc3099edbd4c"
+              "e-c44a28bfb7fd4f84"
             ]
           },
           {
             "name": "pingdotgg/t3code",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
             "stale": false,
             "classificationEvidenceIds": []
           },
           {
             "name": "anthropics/skills",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analyzedAt": "2026-12-01T16:16:49.371Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -10273,7 +10332,7 @@
           },
           {
             "name": "Jakeschincariol/instagram-agent-skill",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
             "analyzedAt": "2026-12-01T16:16:49.371Z",
             "stale": false,
             "classificationEvidenceIds": [
@@ -10291,22 +10350,24 @@
           },
           {
             "name": "Ebony-Vinyl/dsh-our-free-model",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
             "stale": false,
-            "classificationEvidenceIds": []
+            "classificationEvidenceIds": [
+              "e-07cb55969fe07712"
+            ]
           },
           {
             "name": "HKUDS/DeepTutor",
-            "sourceCheckedAt": "2026-12-09T11:42:21.986Z",
-            "analyzedAt": "2026-12-09T11:42:21.986Z",
+            "sourceCheckedAt": "2026-12-16T11:48:16.878Z",
+            "analyzedAt": "2026-12-16T11:48:16.878Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-425e96f31b450ca8"
+              "e-a581ec99de092fff"
             ]
           }
         ],
-        "generatedAt": "2026-12-13T13:37:30.851Z"
+        "generatedAt": "2026-12-16T11:48:16.878Z"
       }
     }
   },

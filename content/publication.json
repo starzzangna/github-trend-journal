@@ -3,975 +3,445 @@
   "reports": {
     "daily": {
       "period": "daily",
-      "issue": "daily:2026-12-24",
-      "collectedAt": "2026-12-24T06:24:36.177Z",
-      "publishedAt": "2026-12-24T06:24:36.177Z",
-      "title": "Today · 언어 모델 추론·서빙 프로젝트 분석",
-      "summary": "상위 10개 중 공식 문서 근거로 1개의 용도를 분류했습니다. 언어 모델 추론·서빙 1개가 포함됩니다. 분류 미확정은 9개입니다.",
+      "issue": "daily:2026-12-25",
+      "collectedAt": "2026-12-25T06:29:29.079Z",
+      "publishedAt": "2026-12-25T06:29:29.079Z",
+      "title": "Today · AI 에이전트 스킬·컴퓨터 작업 자동화 프로젝트 분석",
+      "summary": "상위 10개 중 공식 문서 근거로 8개의 용도를 분류했습니다. AI 에이전트 스킬 3개, 컴퓨터 작업 자동화 2개가 포함됩니다. 분류 미확정은 2개입니다.",
       "analysis": [
-        "입력을 설명할 근거가 있는 프로젝트는 0개, 출력은 0개, 도입 조건은 2개입니다. 공통 입력 해당 없음 0개, 출력 해당 없음 0개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 10개·출력 10개입니다. 근거 부족은 입력 10개·출력 10개이며 분석 자료 없음 0개는 별도입니다.",
+        "입력을 설명할 근거가 있는 프로젝트는 0개, 출력은 1개, 도입 조건은 8개입니다. 공통 입력 해당 없음 0개, 출력 해당 없음 0개는 각각 평가 대상에서 제외합니다. 문서를 읽고 입출력을 평가할 대상은 입력 10개·출력 10개입니다. 근거 부족은 입력 10개·출력 9개이며 분석 자료 없음 0개는 별도입니다.",
         "대표 항목 사용 예는 0개 프로젝트에서 0개를 확인했습니다. 대표 항목 근거 부족은 0개이며 대표 항목 자동 분석 미지원 모음은 0개입니다. 공통 입출력 확인 수에 합산하지 않으며 실행 검증은 포함하지 않습니다.",
         "설치·실행 조건을 별도 분석한 프로젝트 0개 중 공통 설치 경로는 0개 프로젝트에서, 공통 빌드·테스트 경로는 0개 프로젝트에서 확인했습니다. 대표 항목 실행 조건은 0개 항목에서 확인했고 0개 항목은 근거가 부족합니다. 확인한 실행 조건 0개를 모음 전체의 필수 조건으로 합산하지 않습니다.",
         "계획 작성·실행 위임 등 작업 단계의 조건은 0개 단계에서 확인했고 0개 단계는 근거가 부족합니다. 확인한 작업 조건 0개를 설치 호환성이나 대표 항목 실행 조건과 합산하지 않습니다.",
-        "같은 용도의 비교는 0개 분야에서 제공합니다. 단독 항목 1개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
-        "공통으로 확인한 항목은 Node.js(2개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
+        "같은 용도의 비교는 2개 분야에서 제공합니다. 단독 항목 3개 분야도 처리 방식·입력·결과물·도입 조건을 요약합니다. 같은 발행호 안의 문서 설명을 비교하며 성능·우열·상호 대체 가능성을 판정하지 않습니다.",
+        "공통으로 확인한 항목은 운영체제별 실행 경로(5개), Node.js(5개), 서비스 인증(3개), 에이전트 클라이언트(3개)입니다. 아래에서 프로젝트별 근거와 적용 범위를 확인하세요.",
         "기본 항목 충족 0개 · 부분 분석 10개 · 분석 불가 0개. 이 중 최신 문서 확인 실패로 이전 분석을 표시하는 항목은 0개입니다.",
         "발행호에 포함된 목록과 문서 분석의 종합입니다. 스타 수를 성능이나 도입 추천으로 해석하지 않으며 성장 원인·과거 대비 변화는 추정하지 않습니다."
       ],
       "source": "https://github.com/trending?since=daily",
       "rows": [
         {
-          "name": "mlflow/mlflow",
-          "url": "https://github.com/mlflow/mlflow",
-          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
           "language": "Python",
-          "stars": 29739,
-          "periodStars": 14,
+          "stars": 170542,
+          "periodStars": 1251,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "caa68d1b016c2f1387e47cc37343fa753ee7891e2a40543ccf916d16a30a7017",
-            "sourceFingerprint": "0d8dfd10888c5063412341662e173380173ed186effa663c243dc19492e867e3",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "2ba4225020600b198492af74d728067681cbe4b5f6ef30bd2976a20cd0e11ea6",
+            "sourceFingerprint": "da3849e18223c2fb743e2fcb03fd257fcbdf7603f34af2af19ff745871e0f3f6",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
               "links": []
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "mlflow/mlflow",
+                "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
                 "path": "README.md",
-                "sha": "af43ac46e58bb5f59eebce8360d33985009d0ba9",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/mlflow/mlflow/blob/master/README.md"
+                "sha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-6af9049a4031ced9",
+                "id": "e-720deb0d5a3ca550",
                 "sourceId": "readme",
-                "section": "LLMs & Agents",
-                "line": 86,
+                "section": "Intelligent Design System Generation",
+                "line": 83,
                 "kind": "prose",
-                "excerpt": "MLflow also natively integrates with OpenTelemetry and MCP."
-              }
-            ],
-            "source": "https://github.com/mlflow/mlflow#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "Get Started in 3 Simple Steps",
-              "steps": [],
-              "command": "> curl -LsSf https://mlflow.org/wizard/setup.sh | sh\n>",
-              "excerpt": ""
-            },
-            "article": {
-              "title": "mlflow/mlflow · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Get Started in 3 Simple Steps” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "af43ac46e58bb5f59eebce8360d33985009d0ba9",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "pydantic/pydantic",
-          "url": "https://github.com/pydantic/pydantic",
-          "description": "Data validation using Python type hints",
-          "language": "Python",
-          "stars": 30289,
-          "periodStars": 34,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "50ed93970c05118b583884509a8357cc7b585c770f926669c47173ee45701187",
-            "sourceFingerprint": "96df2de6f89fb43f4d54f833abfa5affd6d3fcb4c621e5efd753d1c84ca075be",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": []
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "pydantic/pydantic",
-                "path": "README.md",
-                "sha": "2c2b16fccef379fbb5b186dc977bc11d2feac02d",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/pydantic/pydantic/blob/main/README.md"
-              }
-            ],
-            "evidence": [],
-            "source": "https://github.com/pydantic/pydantic#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "Installation",
-              "steps": [],
-              "command": "",
-              "excerpt": "Install using pip install -U pydantic or conda install pydantic -c conda-forge."
-            },
-            "article": {
-              "title": "pydantic/pydantic · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Installation” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "2c2b16fccef379fbb5b186dc977bc11d2feac02d",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "apache/kafka",
-          "url": "https://github.com/apache/kafka",
-          "description": "Apache Kafka - A distributed event streaming platform",
-          "language": "Java",
-          "stars": 34496,
-          "periodStars": 17,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "94b6f8f283231b84327bfaa78824d2bf16ab9054ed3b46c1f0c24a808c65b877",
-            "sourceFingerprint": "5e1dffd98b7745c705b3a082fc7aac319e784aadc1f5659a4e3bd112d7534947",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": [
-                {
-                  "path": "clients/src/main/resources/common/message/README.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-24T06:24:36.177Z"
-                },
-                {
-                  "path": "docker/README.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-24T06:24:36.177Z"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "apache/kafka",
-                "path": "README.md",
-                "sha": "6f2466768d5cb3d61b57fda44dabbaab8f1c8154",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/apache/kafka/blob/trunk/README.md"
+                "excerpt": "The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds."
               },
               {
-                "id": "doc-dadefeef224c",
-                "repository": "apache/kafka",
-                "path": "clients/src/main/resources/common/message/README.md",
-                "sha": "def7dcb922cc657aa6faa6505e27c785b6bf74a6",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/apache/kafka/blob/trunk/clients/src/main/resources/common/message/README.md"
-              },
-              {
-                "id": "doc-da8fcbe728a9",
-                "repository": "apache/kafka",
-                "path": "docker/README.md",
-                "sha": "f87c78b73f202da735b5454e24b275220a1d974a",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/apache/kafka/blob/trunk/docker/README.md"
-              }
-            ],
-            "evidence": [],
-            "source": "https://github.com/apache/kafka#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "Publishing the streams quickstart archetype artifact to maven",
-              "steps": [],
-              "command": "cd streams/quickstart\nmvn deploy",
-              "excerpt": ""
-            },
-            "article": {
-              "title": "apache/kafka · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Publishing the streams quickstart archetype artifact to maven” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "6f2466768d5cb3d61b57fda44dabbaab8f1c8154",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "solidjs/solid",
-          "url": "https://github.com/solidjs/solid",
-          "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-          "language": "TypeScript",
-          "stars": 37237,
-          "periodStars": 1,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "5d72d93b98ac6cb3ce954ac38b30132e3ecec5427ca5d09c8f7bf3118718b432",
-            "sourceFingerprint": "15418f7ed60b7fa65b4f9fdd94d39f807d77edf4166902d61390af6828e85692",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": []
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "solidjs/solid",
-                "path": "README.md",
-                "sha": "3440b902928d23e4b18d76066a62da2af027d7d9",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/solidjs/solid/blob/main/README.md"
-              }
-            ],
-            "evidence": [],
-            "source": "https://github.com/solidjs/solid#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "Quick start",
-              "steps": [
-                "Coming from Solid 1.x?"
-              ],
-              "command": "npx degit solidjs/templates/solid-v2/basic my-app\ncd my-app\nnpm install\nnpm run dev",
-              "excerpt": ""
-            },
-            "article": {
-              "title": "solidjs/solid · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Quick start” 절이 시작 지점입니다. 하위 항목으로 Coming from Solid 1.x? 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "3440b902928d23e4b18d76066a62da2af027d7d9",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "sveltejs/svelte",
-          "url": "https://github.com/sveltejs/svelte",
-          "description": "web development for the rest of us",
-          "language": "JavaScript",
-          "stars": 90278,
-          "periodStars": 24,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "2cc7ac415e5d99181f55dc9a2c735eda3509c48a39d6357b9f4306848fe490eb",
-            "sourceFingerprint": "84f44b272d8bfe1f4e7ac3db7acdc4bce86213a8486ade7dce084eb1ae5e8596",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": []
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "sveltejs/svelte",
-                "path": "README.md",
-                "sha": "7ea71647521ae850fd0933665f94760806ac5b29",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/sveltejs/svelte/blob/main/README.md"
-              }
-            ],
-            "evidence": [],
-            "source": "https://github.com/sveltejs/svelte#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": null,
-            "article": {
-              "title": "sveltejs/svelte · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "시작 절을 자동으로 찾지 못했습니다. 저장소의 공식 README에서 설치 문서나 사용 예 링크를 찾아 실행 경로를 확인해야 합니다."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": false
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "시작 경로",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "7ea71647521ae850fd0933665f94760806ac5b29",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "golang/go",
-          "url": "https://github.com/golang/go",
-          "description": "The Go programming language",
-          "language": "Go",
-          "stars": 138445,
-          "periodStars": 45,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "4ea547d1104786ce84ba816cef546b0c737798e89e8a8ccb7718267040dadf20",
-            "sourceFingerprint": "5fc60bfc34206ff5ed83a57c58eb7546f7d57ff15028b634f832d590f6438480",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": []
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "golang/go",
-                "path": "README.md",
-                "sha": "71c9d1dc2993880f38d227085d1b48c4070d1e85",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/golang/go/blob/master/README.md"
-              }
-            ],
-            "evidence": [],
-            "source": "https://github.com/golang/go#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": {
-              "heading": "Download and Install",
-              "steps": [
-                "Binary Distributions",
-                "Install From Source"
-              ],
-              "command": "",
-              "excerpt": "Official binary distributions are available at https://go.dev/dl/."
-            },
-            "article": {
-              "title": "golang/go · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Download and Install” 절이 시작 지점입니다. 하위 항목으로 Binary Distributions, Install From Source 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": true
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "71c9d1dc2993880f38d227085d1b48c4070d1e85",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "dmlc/xgboost",
-          "url": "https://github.com/dmlc/xgboost",
-          "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-          "language": "C++",
-          "stars": 29204,
-          "periodStars": 5,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "63e531f1ff263f020b4d1d6954afd7ab113581e385f9042769b5491803b385bc",
-            "sourceFingerprint": "6dc734e3b5b9e97f73e9e29bb9c14d8446bcec32f4d754a3369075ce940bfc21",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": [
-                {
-                  "path": "demo/README.md",
-                  "status": "available",
-                  "checkedAt": "2026-12-24T06:24:36.177Z"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "dmlc/xgboost",
-                "path": "README.md",
-                "sha": "7a0de4c5438f57c998ed3373e4b86524f07ff9f8",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/dmlc/xgboost/blob/master/README.md"
-              },
-              {
-                "id": "doc-ddbd72c00fdf",
-                "repository": "dmlc/xgboost",
-                "path": "demo/README.md",
-                "sha": "9930b17e9fa94d1846962cbdb01257d6819c82d4",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/dmlc/xgboost/blob/master/demo/README.md"
-              }
-            ],
-            "evidence": [],
-            "source": "https://github.com/dmlc/xgboost#readme",
-            "classification": {
-              "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
-            },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
-            "start": null,
-            "article": {
-              "title": "dmlc/xgboost · 프로젝트 분석 노트",
-              "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
-                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
-              ],
-              "findings": [],
-              "conditions": [],
-              "workflow": [
-                {
-                  "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
-                },
-                {
-                  "title": "문서의 시작 경로 선택하기",
-                  "body": "시작 절을 자동으로 찾지 못했습니다. 저장소의 공식 README에서 설치 문서나 사용 예 링크를 찾아 실행 경로를 확인해야 합니다."
-                },
-                {
-                  "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
-                }
-              ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
-              "coverage": {
-                "findings": 0,
-                "conditions": 0,
-                "hasStart": false
-              },
-              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
-              "project": {
-                "problem": null,
-                "inputs": [],
-                "outputs": [],
-                "conditions": [],
-                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
-                "examples": [],
-                "ioScope": null,
-                "setup": null
-              },
-              "verdictEvidenceIds": [],
-              "cautions": [],
-              "core": []
-            },
-            "quality": {
-              "setup": null,
-              "status": "partial",
-              "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "시작 경로",
-                "해결 문제",
-                "입력",
-                "출력",
-                "도입 조건"
-              ],
-              "io": {
-                "input": "insufficient-evidence",
-                "output": "insufficient-evidence"
-              },
-              "notApplicable": [],
-              "representatives": {
-                "expected": 0,
-                "available": 0,
-                "status": "tracked"
-              },
-              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
-            },
-            "readmeSha": "7a0de4c5438f57c998ed3373e4b86524f07ff9f8",
-            "analysisReused": false
-          }
-        },
-        {
-          "name": "vllm-project/vllm",
-          "url": "https://github.com/vllm-project/vllm",
-          "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "language": "Python",
-          "stars": 99463,
-          "periodStars": 55,
-          "usage": {
-            "schemaVersion": 2,
-            "analyzerVersion": 17,
-            "version": 17,
-            "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "68988b8e3988ba1c8a796cac05c4b074bc4f94a51c580f44c65e5f60b005cc9c",
-            "sourceFingerprint": "cb50fa5666fada97c76cd98ba525a1e8c093729db2296a441d1ce17539c74e61",
-            "document": {
-              "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
-              "links": []
-            },
-            "sources": [
-              {
-                "id": "readme",
-                "repository": "vllm-project/vllm",
-                "path": "README.md",
-                "sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/vllm-project/vllm/blob/main/README.md"
-              }
-            ],
-            "evidence": [
-              {
-                "id": "e-ecedeb585fd878b7",
+                "id": "e-05fd7c3172f0cb3c",
                 "sourceId": "readme",
-                "section": "README 도입부",
-                "line": 1,
+                "section": "194 Industry-Specific Reasoning Rules",
+                "line": 174,
                 "kind": "prose",
-                "excerpt": "Easy, fast, and cheap LLM serving for everyone"
+                "excerpt": "| Category | Examples | |----------|----------| | Tech & SaaS | SaaS, Micro SaaS, B2B Service, Developer Tool / IDE, AI/Chatbot Platform, Cybersecurity Platform | | Finance | Fintech/Crypto, Banking, Insurance, Personal Finance Tracker, Invoice & Billing Tool | | Healthcare | Medical Clinic, Pharmacy, Dental, Veterinary, Mental Health, Medication Reminder | | E-commerce | General, Luxury, Marketplace (P2P), Subscription Box, Food Delivery | | Services | Beauty/Spa, Restaurant, Hotel, Legal, Home Services, Booking & Appointment | | Creative | Portfolio,"
+              },
+              {
+                "id": "e-e1d70661a6e77806",
+                "sourceId": "readme",
+                "section": "194 Industry-Specific Reasoning Rules",
+                "line": 174,
+                "kind": "prose",
+                "excerpt": "Hotel, Legal, Home Services, Booking & Appointment | | Creative | Portfolio, Agency, Photography, Gaming, Music Streaming, Photo/Video Editor | | Lifestyle | Habit Tracker, Recipe & Cooking, Meditation, Weather, Diary, Mood Tracker | | Emerging Tech | Web3/NFT, Spatial Computing, Quantum Computing, Autonomous Drone Fleet"
+              },
+              {
+                "id": "e-c10ace688995783a",
+                "sourceId": "readme",
+                "section": "Skill Mode (Auto-activate)",
+                "line": 361,
+                "kind": "prose",
+                "excerpt": "> GitHub Copilot: Discovers Agent Skills from .github/skills//SKILL.md (or ~/.copilot/skills/ globally)."
+              },
+              {
+                "id": "e-b250fa192ad9f4d8",
+                "sourceId": "readme",
+                "section": "Prerequisites",
+                "line": 347,
+                "kind": "prose",
+                "excerpt": "Python 3.x is required for the search script (standard library only — the scripts install nothing and make no network calls)."
+              },
+              {
+                "id": "e-ca09c804e6b921f0",
+                "sourceId": "readme",
+                "section": "npm install -g ui-ux-pro-max-cli fails with permission error",
+                "line": 820,
+                "kind": "prose",
+                "excerpt": "Use a Node version manager (recommended), or skip the global install entirely:"
+              },
+              {
+                "id": "e-de208ffbb0d89a89",
+                "sourceId": "readme",
+                "section": "Prerequisites",
+                "line": 347,
+                "kind": "prose",
+                "excerpt": "If it is missing, install it yourself from python.org or with your OS package manager (Homebrew, apt, winget)."
+              },
+              {
+                "id": "e-52bddf89e5274081",
+                "sourceId": "readme",
+                "section": "Using Claude Marketplace (Claude Code)",
+                "line": 261,
+                "kind": "prose",
+                "excerpt": "Install directly in Claude Code with two commands:"
+              },
+              {
+                "id": "e-bf89828388e00fcd",
+                "sourceId": "readme",
+                "section": "Persist Design System (Master + Overrides Pattern)",
+                "line": 531,
+                "kind": "prose",
+                "excerpt": "--tokens dtcg prints W3C Design Tokens JSON; --tokens css prints :root CSS variables named the same way as cli/assets/skills/design-system/scripts/generate-tokens.cjs. Both require --design-system. With --persist, tokens.json is written beside MASTER.md (and tokens.css when --tokens css). --page overrides do not emit token files."
               }
             ],
-            "source": "https://github.com/vllm-project/vllm#readme",
+            "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill#readme",
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [
-                "e-ecedeb585fd878b7"
+                "e-720deb0d5a3ca550"
               ],
               "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
-            "category": "언어 모델 추론·서빙",
-            "purpose": "언어 모델을 실행하고 추론 요청을 처리하는 프로젝트입니다.",
-            "audience": "모델 서비스·인프라 개발자",
+            "category": "디자인 시스템",
+            "purpose": "재사용 가능한 UI 컴포넌트와 테마를 애플리케이션에 적용하는 프로젝트입니다.",
+            "audience": "UI를 구현하는 개발자·디자이너",
             "scenario": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요.",
             "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
             "start": {
-              "heading": "Getting Started",
-              "steps": [],
-              "command": "uv pip install vllm\nvllm download-kernels  # precompiled kernels for faster startup",
+              "heading": "Installation",
+              "steps": [
+                "Using Claude Marketplace (Claude Code)",
+                "Using GitHub CLI",
+                "Using CLI (Recommended)"
+              ],
+              "command": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
               "excerpt": ""
             },
             "article": {
-              "title": "vllm-project/vllm · 프로젝트 분석 노트",
+              "title": "nextlevelbuilder/ui-ux-pro-max-skill · 프로젝트 분석 노트",
               "paragraphs": [
-                "문서에서 설명한 목적: Easy, fast, and cheap LLM serving for everyone",
+                "문서에서 설명한 목적: The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [
+                {
+                  "title": "테마·스타일 변경 방식",
+                  "body": "문서 설명: --tokens dtcg prints W3C Design Tokens JSON; --tokens css prints :root CSS variables named the same way as cli/assets/skills/design-system/scripts/generate-tokens.cjs. Both require --design-system. With --persist, tokens.json is written beside MASTER.md (and tokens.css when --tokens css). --page overrides do not emit token files.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-bf89828388e00fcd"
+                  ],
+                  "summaryKo": "컴포넌트의 스타일과 테마를 기존 CSS 방식에 맞춰 바꾸는 경로를 제공합니다."
+                }
+              ],
+              "conditions": [
+                {
+                  "title": "Python",
+                  "body": "이 문서 경로의 요구사항: Python 3.x is required for the search script (standard library only — the scripts install nothing and make no network calls).",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-b250fa192ad9f4d8"
+                  ],
+                  "scope": "required",
+                  "path": " / UI UX Pro Max / Prerequisites",
+                  "summaryKo": "Python의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요."
+                },
+                {
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 언급: Use a Node version manager (recommended), or skip the global install entirely:",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-ca09c804e6b921f0"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / UI UX Pro Max / Troubleshooting / npm install -g ui-ux-pro-max-cli fails with permission error",
+                  "summaryKo": "설치·시작 경로에서 Node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "런타임·설치 도구",
+                  "body": "이 문서 경로의 요구사항: If it is missing, install it yourself from python.org or with your OS package manager (Homebrew, apt, winget).",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-de208ffbb0d89a89"
+                  ],
+                  "scope": "required",
+                  "path": " / UI UX Pro Max / Prerequisites",
+                  "summaryKo": "이 설치 경로에서는 런타임·설치 도구 (python) 조건을 요구합니다."
+                },
+                {
+                  "title": "에이전트 클라이언트",
+                  "body": "이 문서 경로의 언급: Install directly in Claude Code with two commands:",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-52bddf89e5274081"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / UI UX Pro Max / Installation / Using Claude Marketplace (Claude Code)",
+                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "README의 “Installation” 절이 시작 지점입니다. 하위 항목으로 Using Claude Marketplace (Claude Code), Using GitHub CLI, Using CLI (Recommended) 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                }
+              ],
+              "verdict": "기존 CSS·테마를 유지하면서 필요한 부분만 바꿀 수 있는지 확인하세요. 추가 확인: 입력·출력.",
+              "coverage": {
+                "findings": 1,
+                "conditions": 4,
+                "hasStart": true
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: The flagship feature of v2.0 is the Design System Generator - an AI-powered reasoning engine that analyzes your project requirements and generates a complete, tailored design system in seconds.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-720deb0d5a3ca550"
+                  ]
+                },
+                "inputs": [],
+                "outputs": [],
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "이 문서 경로의 요구사항: Python 3.x is required for the search script (standard library only — the scripts install nothing and make no network calls).",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-b250fa192ad9f4d8"
+                    ],
+                    "scope": "required",
+                    "path": " / UI UX Pro Max / Prerequisites",
+                    "summaryKo": "Python의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요."
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 언급: Use a Node version manager (recommended), or skip the global install entirely:",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-ca09c804e6b921f0"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / UI UX Pro Max / Troubleshooting / npm install -g ui-ux-pro-max-cli fails with permission error",
+                    "summaryKo": "설치·시작 경로에서 Node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "런타임·설치 도구",
+                    "body": "이 문서 경로의 요구사항: If it is missing, install it yourself from python.org or with your OS package manager (Homebrew, apt, winget).",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-de208ffbb0d89a89"
+                    ],
+                    "scope": "required",
+                    "path": " / UI UX Pro Max / Prerequisites",
+                    "summaryKo": "이 설치 경로에서는 런타임·설치 도구 (python) 조건을 요구합니다."
+                  },
+                  {
+                    "title": "에이전트 클라이언트",
+                    "body": "이 문서 경로의 언급: Install directly in Claude Code with two commands:",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-52bddf89e5274081"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / UI UX Pro Max / Installation / Using Claude Marketplace (Claude Code)",
+                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-bf89828388e00fcd"
+              ],
+              "cautions": [],
+              "core": [
+                {
+                  "title": "테마·스타일 변경 방식",
+                  "body": "컴포넌트의 스타일과 테마를 기존 CSS 방식에 맞춰 바꾸는 경로를 제공합니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-bf89828388e00fcd"
+                  ]
+                }
+              ]
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "입력",
+                "출력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "715778ef973a23cb6fb006b03b41839e06fb15e4",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "language": "JavaScript",
+          "stars": 9599,
+          "periodStars": 560,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "d726e1065dfeea99fdc0439523148b70a4fa3956b8550ce3f77adcfd05624d31",
+            "sourceFingerprint": "183f64f6d90a8c80a5880446f07ee6a5fd527f714db43603fafd3e03d9814e02",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": []
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "google-gemini/demolab",
+                "path": "README.md",
+                "sha": "a511db61087e333570faa1ae0a7dfa55ae1ebd89",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/google-gemini/demolab/blob/main/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-fa5167b4ddb71ee1",
+                "sourceId": "readme",
+                "section": "Performance",
+                "line": 23,
+                "kind": "prose",
+                "excerpt": "Our evaluations found that users prefer frontend designs generated with this skill over frontend designs with no skills 67% of the time, and 75% of the time against popular third-party frontend design skills."
+              },
+              {
+                "id": "e-c263028912e033b3",
+                "sourceId": "readme",
+                "section": "Gemini DemoLab",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "A library of creative, frontend, and experimental agent skills from the Gemini team."
+              },
+              {
+                "id": "e-d0b79c7c1366daea",
+                "sourceId": "readme",
+                "section": "Skills in this repo",
+                "line": 14,
+                "kind": "prose",
+                "excerpt": "| Skill | Description | | :--- | :--- | | deep-research | Conduct deep, multi-agent research on complex topics by spawning parallel subagents that independently search, verify primary sources, and synthesize cited reports."
+              },
+              {
+                "id": "e-55edd0507cc9b94d",
+                "sourceId": "readme",
+                "section": "Performance",
+                "line": 23,
+                "kind": "prose",
+                "excerpt": "- research-visuals: Companion skill to deep-research pairing standalone HTML/SVG renders with Gemini Nano Banana 3 (including native transparent cutouts for labeled hardware and anatomy diagrams)."
+              },
+              {
+                "id": "e-2bb2a193110304b8",
+                "sourceId": "readme",
+                "section": "Skills in this repo",
+                "line": 14,
+                "kind": "prose",
+                "excerpt": "| | research-visuals | Companion to deep-research that turns verified evidence into subtractive charts, diagrams, hardware cutaways, editorial or science illustrations, and maps using HTML/SVG and Gemini Nano Banana 3, keeping tables native."
+              },
+              {
+                "id": "e-58e478faefb93cf6",
+                "sourceId": "readme",
+                "section": "Performance",
+                "line": 23,
+                "kind": "prose",
+                "excerpt": "- gemini-frontend-design: Every model has its own unique design quirks; this skill has been drafted to get the best out of Gemini 4 models for frontend design. Our evaluations found that users prefer frontend designs generated with this skill over frontend designs with no skills 67% of the time, and 75% of the time against popular third-party frontend design skills."
+              }
+            ],
+            "source": "https://github.com/google-gemini/demolab#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-fa5167b4ddb71ee1"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "디자인 에이전트 스킬",
+            "purpose": "에이전트의 UI 설계·검토 작업을 돕는 지침을 제공합니다.",
+            "audience": "AI로 UI를 제작·검토하는 사용자",
+            "scenario": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": {
+              "heading": "Installation",
+              "steps": [
+                "Using Vercel skills CLI",
+                "Using Context7 skills CLI",
+                "Antigravity"
+              ],
+              "command": "",
+              "excerpt": "You can install individual skills or the full DemoLab plugin across your"
+            },
+            "article": {
+              "title": "google-gemini/demolab · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 설명한 목적: - gemini-frontend-design: Every model has its own unique design quirks; this skill has been drafted to get the best out of Gemini 4 models for frontend design. Our evaluations found that users prefer frontend designs generated with this skill over frontend designs with no skills 67% of the time, and 75% of the time against popular third-party frontend design skills.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
               ],
               "findings": [],
@@ -983,7 +453,7 @@
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Getting Started” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Installation” 절이 시작 지점입니다. 하위 항목으로 Using Vercel skills CLI, Using Context7 skills CLI, Antigravity 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
@@ -1000,10 +470,10 @@
               "project": {
                 "problem": {
                   "title": "해결 문제",
-                  "body": "문서에서 설명한 목적: Easy, fast, and cheap LLM serving for everyone",
+                  "body": "문서에서 설명한 목적: - gemini-frontend-design: Every model has its own unique design quirks; this skill has been drafted to get the best out of Gemini 4 models for frontend design. Our evaluations found that users prefer frontend designs generated with this skill over frontend designs with no skills 67% of the time, and 75% of the time against popular third-party frontend design skills.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-ecedeb585fd878b7"
+                    "e-58e478faefb93cf6"
                   ]
                 },
                 "inputs": [],
@@ -1015,7 +485,7 @@
                 "setup": null
               },
               "verdictEvidenceIds": [
-                "e-ecedeb585fd878b7"
+                "e-58e478faefb93cf6"
               ],
               "cautions": [],
               "core": []
@@ -1041,69 +511,733 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4",
+            "readmeSha": "a511db61087e333570faa1ae0a7dfa55ae1ebd89",
             "analysisReused": false
           }
         },
         {
-          "name": "n8n-io/n8n",
-          "url": "https://github.com/n8n-io/n8n",
-          "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-          "language": "TypeScript",
-          "stars": 215245,
-          "periodStars": 139,
+          "name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "description": "Agent Skills for Google products and technologies",
+          "language": "Python",
+          "stars": 27549,
+          "periodStars": 267,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "e81b54ffe074ab420babd6a746aaedb363ddab476ea502268ebc49299018359e",
-            "sourceFingerprint": "fad9d468fea1a336e0a3fe0db65386227849a7841d23de534d9800ad81299224",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "53742bb883566596dcfbedc3a8e20b626f7af46a535871a598b8406a05d00527",
+            "sourceFingerprint": "ecf0ae244742ee9df2c5fce27a434f23d77b0be15df5e1ba4b6eba107cabfaf0",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
               "links": []
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "n8n-io/n8n",
+                "repository": "google/skills",
                 "path": "README.md",
-                "sha": "2d2053d58750e70ca43f946ab75a6ec5d532f87c",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/n8n-io/n8n/blob/master/README.md"
+                "sha": "6087c940ba5b3b5b903c5a83a37cdcc2eb762e9b",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/google/skills/blob/main/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-70523214a9202ffc",
+                "id": "e-b387232e36c63305",
                 "sourceId": "readme",
-                "section": "Quick Start",
-                "line": 18,
+                "section": "Agent Skills",
+                "line": 1,
                 "kind": "prose",
-                "excerpt": "Try n8n instantly with our install script (requires Docker):"
+                "excerpt": "This repository contains Agent Skills for Google products and technologies, including Google Cloud."
               },
               {
-                "id": "e-eb5b539300d25fa2",
+                "id": "e-9a4b64cb58667463",
                 "sourceId": "readme",
-                "section": "Key Capabilities",
-                "line": 9,
+                "section": "Available Skills",
+                "line": 31,
                 "kind": "prose",
-                "excerpt": "- Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows"
+                "excerpt": "- Agent Gateway multi-agent security"
               },
               {
-                "id": "e-bda81a1aaf69c49d",
+                "id": "e-d6ecf5326bc819f2",
                 "sourceId": "readme",
-                "section": "What does n8n mean?",
-                "line": 69,
+                "section": "Plugins",
+                "line": 301,
                 "kind": "prose",
-                "excerpt": "'node-' in the sense that it uses a Node-View and that it uses Node.js and '-mation' for 'automation' which is what the project is supposed to help with."
+                "excerpt": "| Agent harness | Install | | :--- | :--- | | Claude Code | claude plugin marketplace add google/skills, then claude plugin install @google-plugins | | Codex | codex plugin marketplace add google/skills, then install from the /plugins browser | | Antigravity CLI | agy plugin install https://github.com/google/skills/ |"
+              },
+              {
+                "id": "e-5fb2572e2b14c086",
+                "sourceId": "readme",
+                "section": "Available Skills",
+                "line": 31,
+                "kind": "prose",
+                "excerpt": "- API Gateway Remote MCP Server (Public Preview)"
+              },
+              {
+                "id": "e-8d01ab7f2876079f",
+                "sourceId": "readme",
+                "section": "Installation",
+                "line": 8,
+                "kind": "prose",
+                "excerpt": "If npx is not available in your environment, install Node.js, which includes npm and npx."
               }
             ],
-            "source": "https://github.com/n8n-io/n8n#readme",
+            "source": "https://github.com/google/skills#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-b387232e36c63305"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "AI 에이전트 스킬",
+            "purpose": "AI 에이전트가 특정 작업을 수행할 때 참고할 절차와 기능을 제공하는 프로젝트 유형입니다.",
+            "audience": "AI 코딩·연구 에이전트를 사용하는 개발자·연구자",
+            "scenario": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": {
+              "heading": "Installation",
+              "steps": [],
+              "command": "npx skills add google/skills",
+              "excerpt": ""
+            },
+            "article": {
+              "title": "google/skills · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 설명한 목적: This repository contains Agent Skills for Google products and technologies, including Google Cloud.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [
+                {
+                  "title": "여러 에이전트의 작업 조정",
+                  "body": "문서 설명: - Agent Gateway multi-agent security",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-9a4b64cb58667463"
+                  ],
+                  "summaryKo": "여러 에이전트의 역할과 작업 흐름을 조정합니다."
+                }
+              ],
+              "conditions": [
+                {
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 언급: If npx is not available in your environment, install Node.js, which includes npm and npx.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-8d01ab7f2876079f"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Agent Skills / Installation",
+                  "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "README의 “Installation” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "스킬이 없는 경우와 연결한 경우에 같은 작업을 시켜 결과물의 절차와 품질을 비교하세요. 설치 성공과 실제 적용 여부를 나눠 확인하면 필요한 스킬만 선택하는 데 도움이 됩니다."
+                }
+              ],
+              "verdict": "여러 에이전트의 작업 조정에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
+              "coverage": {
+                "findings": 1,
+                "conditions": 1,
+                "hasStart": true
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: This repository contains Agent Skills for Google products and technologies, including Google Cloud.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-b387232e36c63305"
+                  ]
+                },
+                "inputs": [],
+                "outputs": [],
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 언급: If npx is not available in your environment, install Node.js, which includes npm and npx.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-8d01ab7f2876079f"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Agent Skills / Installation",
+                    "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-9a4b64cb58667463"
+              ],
+              "cautions": [],
+              "core": [
+                {
+                  "title": "여러 에이전트의 작업 조정",
+                  "body": "여러 에이전트의 역할과 작업 흐름을 조정합니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-9a4b64cb58667463"
+                  ]
+                }
+              ]
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "입력",
+                "출력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "6087c940ba5b3b5b903c5a83a37cdcc2eb762e9b",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "language": "Python",
+          "stars": 12539,
+          "periodStars": 1669,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "8492e5529bc1863401ae6a352044f77200820c328c2b7392f61f81afc8e7d1dd",
+            "sourceFingerprint": "7f8f548dd6e7af92901e5e949ef97f7175f9161e7582de00066590bbe09d82dc",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": [
+                {
+                  "path": "agent/docs/guides/mcp.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                },
+                {
+                  "path": "agent/docs/guides/lite.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "NVIDIA/NOCA",
+                "path": "README.md",
+                "sha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/NVIDIA/NOCA/blob/main/README.md"
+              },
+              {
+                "id": "doc-948e5fc14122",
+                "repository": "NVIDIA/NOCA",
+                "path": "agent/docs/guides/mcp.md",
+                "sha": "92750b1402b5b94e1ab5d7334bba7b44f53f1cb1",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/NVIDIA/NOCA/blob/main/agent/docs/guides/mcp.md"
+              },
+              {
+                "id": "doc-ed0720bdd9f4",
+                "repository": "NVIDIA/NOCA",
+                "path": "agent/docs/guides/lite.md",
+                "sha": "0461fac78942277cd80a94e13d65a2e09f9bba46",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/NVIDIA/NOCA/blob/main/agent/docs/guides/lite.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-14985485ec5a960d",
+                "sourceId": "readme",
+                "section": "README 도입부",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals."
+              },
+              {
+                "id": "e-577e56ae05e5e5de",
+                "sourceId": "readme",
+                "section": "Documentation",
+                "line": 162,
+                "kind": "prose",
+                "excerpt": "| Topic | Where | | --- | --- | | CLI commands, configuration, sandboxes and VMs | CLI documentation | | Agent install, configuration and architecture | Agent documentation | | CLI architecture and task protocol | Architecture, CLI protocol | | MCP servers in sandboxes | MCP support | | Signed agent images | Signed agent | | Credential storage, SSH and file transfer | Credential storage, SSH transport, VM transfer | | Dev container and local CI | Dev container, Local GitHub Actions |"
+              },
+              {
+                "id": "e-c317aabf9bf103cb",
+                "sourceId": "readme",
+                "section": "README 도입부",
+                "line": 1,
+                "kind": "prose",
+                "excerpt": "NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes."
+              }
+            ],
+            "source": "https://github.com/NVIDIA/NOCA#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-14985485ec5a960d"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "컴퓨터 작업 자동화",
+            "purpose": "컴퓨터 환경에서 작업을 수행하는 자동화 도구입니다.",
+            "audience": "컴퓨터 작업 자동화 개발자",
+            "scenario": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": null,
+            "article": {
+              "title": "NVIDIA/NOCA · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 설명한 목적: NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [],
+              "conditions": [],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "시작 절을 자동으로 찾지 못했습니다. 저장소의 공식 README에서 설치 문서나 사용 예 링크를 찾아 실행 경로를 확인해야 합니다."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                }
+              ],
+              "verdict": "해결 문제에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력·도입 조건.",
+              "coverage": {
+                "findings": 0,
+                "conditions": 0,
+                "hasStart": false
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: NOCA is an experimental toolkit for researchers studying secure computer use by AI agents across desktop applications, browsers and terminals. Use it to run a task on an isolated target machine, vary the models used for planning and execution, and inspect tool approvals, recorded actions and outcomes.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-c317aabf9bf103cb"
+                  ]
+                },
+                "inputs": [],
+                "outputs": [],
+                "conditions": [],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-c317aabf9bf103cb"
+              ],
+              "cautions": [],
+              "core": []
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "핵심 기능 근거",
+                "시작 경로",
+                "입력",
+                "출력",
+                "도입 조건"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "f6356a4eb498487c78a91bd8b96bd8d78aa1f36a",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "language": "TypeScript",
+          "stars": 129519,
+          "periodStars": 422,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "8a79fca584cc95bf5a4e80ce2508bb9e02ceff0d29655b124fcb8909329fb049",
+            "sourceFingerprint": "acdb62344ea1e53bde93c0e6f877659081010550b5ab05edc296b75a273314ff",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": [
+                {
+                  "path": "packages/coding-agent/docs/usage.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                },
+                {
+                  "path": "packages/ai/README.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "earendil-works/pi",
+                "path": "README.md",
+                "sha": "54775a545d36a74e390d47b82904cac83835ad70",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/earendil-works/pi/blob/main/README.md"
+              },
+              {
+                "id": "doc-0f17e8a06507",
+                "repository": "earendil-works/pi",
+                "path": "packages/coding-agent/docs/usage.md",
+                "sha": "c71d4c38cfdf66e77b709238f6c0d710796a466a",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/usage.md"
+              },
+              {
+                "id": "doc-76f95655a387",
+                "repository": "earendil-works/pi",
+                "path": "packages/ai/README.md",
+                "sha": "07bbfeeee4354c5d1266392e623aa65fe77e2648",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/earendil-works/pi/blob/main/packages/ai/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-f7aa102fcb2c11a9",
+                "sourceId": "readme",
+                "section": "Packages",
+                "line": 72,
+                "kind": "prose",
+                "excerpt": "| Package | Description | |---------|-------------| | @earendil-works/chord | Object runtime for apps across processes: contracts, documents, a store, links, plugins with hot reload, HTTP, workers, web and terminal clients | | @earendil-works/pi-telemetry | Vendor-neutral telemetry contracts, reference adapter, conformance tests, and typed schemas | | @earendil-works/pi-ai | Unified multi-provider LLM API (OpenAI, Anthropic, Google, etc.) | | @earendil-works/pi-durable | Durable conversation, task, and document runtime | | @earendil-works/pi-agent-core"
+              },
+              {
+                "id": "e-5f6c2a6cc972a6ab",
+                "sourceId": "readme",
+                "section": "Pi",
+                "line": 13,
+                "kind": "prose",
+                "excerpt": "Pi is a minimal, extensible agent harness that you can make your own."
+              },
+              {
+                "id": "e-45c362ae4e99677f",
+                "sourceId": "readme",
+                "section": "Permissions & Containerization",
+                "line": 88,
+                "kind": "prose",
+                "excerpt": "If you need stronger boundaries, containerize or sandbox Pi."
+              },
+              {
+                "id": "e-3d4e2d7c90c7df88",
+                "sourceId": "doc-76f95655a387",
+                "section": "Programmatic OAuth",
+                "line": 1984,
+                "kind": "prose",
+                "excerpt": "Provides access to GPT-5.x Codex models with extended context windows and reasoning capabilities."
+              },
+              {
+                "id": "e-272c8649c9a47c8e",
+                "sourceId": "readme",
+                "section": "Getting started",
+                "line": 23,
+                "kind": "prose",
+                "excerpt": "Pi requires Node.js 22.19 or newer."
+              },
+              {
+                "id": "e-e11a4dc37b0c6ea1",
+                "sourceId": "readme",
+                "section": "Getting started",
+                "line": 23,
+                "kind": "prose",
+                "excerpt": "For a built-in AI provider, run /login inside Pi to connect a subscription or API key."
+              },
+              {
+                "id": "e-9f28c7386ff5d33b",
+                "sourceId": "readme",
+                "section": "Getting started",
+                "line": 23,
+                "kind": "prose",
+                "excerpt": "On Windows:"
+              }
+            ],
+            "source": "https://github.com/earendil-works/pi#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-f7aa102fcb2c11a9"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "AI 에이전트 실행 환경",
+            "purpose": "에이전트와 도구를 분리된 실행 환경에서 구동하는 데 사용하는 도구 유형입니다.",
+            "audience": "AI 도구 실행 환경과 인프라를 관리하는 개발자",
+            "scenario": "간단한 도구 작업을 격리된 환경에서 실행하고 파일·네트워크 접근 설정과 작업 종료 흐름을 확인해 볼 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": {
+              "heading": "Getting started",
+              "steps": [],
+              "command": "curl -fsSL https://pi.dev/install.sh | sh",
+              "excerpt": ""
+            },
+            "article": {
+              "title": "earendil-works/pi · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [
+                {
+                  "title": "분리된 도구 실행 환경",
+                  "body": "문서 설명: If you need stronger boundaries, containerize or sandbox Pi.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-45c362ae4e99677f"
+                  ],
+                  "summaryKo": "분리된 도구 실행 환경 관련 기능을 다룹니다. 세부 동작은 원문 근거를 확인하세요."
+                }
+              ],
+              "conditions": [
+                {
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 요구사항: Pi requires Node.js 22.19 or newer.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-272c8649c9a47c8e"
+                  ],
+                  "scope": "required",
+                  "path": " / Pi / Getting started",
+                  "summaryKo": "이 설치 경로에서는 Node.js 22.19 이상 조건을 요구합니다."
+                },
+                {
+                  "title": "서비스 인증",
+                  "body": "이 문서 경로의 언급: For a built-in AI provider, run /login inside Pi to connect a subscription or API key.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-e11a4dc37b0c6ea1"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Pi / Getting started",
+                  "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "운영체제별 실행 경로",
+                  "body": "이 문서 경로의 언급: On Windows:",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-9f28c7386ff5d33b"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Pi / Getting started",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "간단한 도구 작업을 격리된 환경에서 실행하고 파일·네트워크 접근 설정과 작업 종료 흐름을 확인해 볼 수 있습니다."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "README의 “Getting started” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "간단한 작업으로 파일·네트워크 접근 설정과 종료 후 자원 정리를 확인하세요. README가 설명하는 격리 범위를 현재 운영 환경의 설정과 대조하는 과정이 필요합니다."
+                }
+              ],
+              "verdict": "분리된 도구 실행 환경에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
+              "coverage": {
+                "findings": 1,
+                "conditions": 3,
+                "hasStart": true
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": null,
+                "inputs": [],
+                "outputs": [],
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 요구사항: Pi requires Node.js 22.19 or newer.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-272c8649c9a47c8e"
+                    ],
+                    "scope": "required",
+                    "path": " / Pi / Getting started",
+                    "summaryKo": "이 설치 경로에서는 Node.js 22.19 이상 조건을 요구합니다."
+                  },
+                  {
+                    "title": "서비스 인증",
+                    "body": "이 문서 경로의 언급: For a built-in AI provider, run /login inside Pi to connect a subscription or API key.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-e11a4dc37b0c6ea1"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Pi / Getting started",
+                    "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "운영체제별 실행 경로",
+                    "body": "이 문서 경로의 언급: On Windows:",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-9f28c7386ff5d33b"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Pi / Getting started",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-45c362ae4e99677f"
+              ],
+              "cautions": [],
+              "core": [
+                {
+                  "title": "분리된 도구 실행 환경",
+                  "body": "분리된 도구 실행 환경 관련 기능을 다룹니다. 세부 동작은 원문 근거를 확인하세요.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-45c362ae4e99677f"
+                  ]
+                }
+              ]
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "해결 문제",
+                "입력",
+                "출력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "54775a545d36a74e390d47b82904cac83835ad70",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "language": "TypeScript",
+          "stars": 211698,
+          "periodStars": 3035,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "3405521bfa36645bff54e3743423bfe33bf0bc330fc210100f39281abd8f35b0",
+            "sourceFingerprint": "f5b773105a6abb860e75867b0a593d118fabb904e62d68598a59aba5271deb80",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": []
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "stablyai/orca",
+                "path": "README.md",
+                "sha": "c2a1aba54d3eb8a91ebb5053baa5ed3de7ccfcbe",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/stablyai/orca/blob/main/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-7108d70251e9295a",
+                "sourceId": "readme",
+                "section": "Desktop — macOS, Windows, Linux",
+                "line": 281,
+                "kind": "prose",
+                "excerpt": "- Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds"
+              }
+            ],
+            "source": "https://github.com/stablyai/orca#readme",
             "classification": {
               "kind": "interpretation",
               "evidenceIds": [],
@@ -1115,13 +1249,16 @@
             "scenario": null,
             "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
             "start": {
-              "heading": "Quick Start",
-              "steps": [],
-              "command": "curl -fsSL https://get.n8n.io | sh",
-              "excerpt": ""
+              "heading": "Install",
+              "steps": [
+                "Desktop — macOS, Windows, Linux",
+                "Mobile App — iOS, Android"
+              ],
+              "command": "",
+              "excerpt": "- Download from orca.dev"
             },
             "article": {
-              "title": "n8n-io/n8n · 프로젝트 분석 노트",
+              "title": "stablyai/orca · 프로젝트 분석 노트",
               "paragraphs": [
                 "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
@@ -1129,37 +1266,15 @@
               "findings": [],
               "conditions": [
                 {
-                  "title": "Python",
-                  "body": "이 문서 경로의 요구사항: - Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows",
+                  "title": "운영체제별 실행 경로",
+                  "body": "이 문서 경로의 언급: - Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-eb5b539300d25fa2"
-                  ],
-                  "scope": "required",
-                  "path": " / n8n – The Platform for AI Agents and Workflow Automation / Key Capabilities",
-                  "summaryKo": "이 설치 경로에서는 Python 조건을 요구합니다."
-                },
-                {
-                  "title": "Node.js",
-                  "body": "이 문서 경로의 언급: 'node-' in the sense that it uses a Node-View and that it uses Node.js and '-mation' for 'automation' which is what the project is supposed to help with.",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-bda81a1aaf69c49d"
+                    "e-7108d70251e9295a"
                   ],
                   "scope": "mentioned",
-                  "path": " / n8n – The Platform for AI Agents and Workflow Automation / What does n8n mean?",
-                  "summaryKo": "설치·시작 경로에서 node, Node, Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
-                },
-                {
-                  "title": "컨테이너 실행",
-                  "body": "이 문서 경로의 요구사항: Try n8n instantly with our install script (requires Docker):",
-                  "kind": "documented",
-                  "evidenceIds": [
-                    "e-70523214a9202ffc"
-                  ],
-                  "scope": "required",
-                  "path": " / n8n – The Platform for AI Agents and Workflow Automation / Quick Start",
-                  "summaryKo": "이 설치 경로에서는 컨테이너 실행 (Docker) 조건을 요구합니다."
+                  "path": " / Install / Desktop — macOS, Windows, Linux",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
@@ -1169,7 +1284,863 @@
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Quick Start” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Install” 절이 시작 지점입니다. 하위 항목으로 Desktop — macOS, Windows, Linux, Mobile App — iOS, Android 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                }
+              ],
+              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
+              "coverage": {
+                "findings": 0,
+                "conditions": 1,
+                "hasStart": true
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": null,
+                "inputs": [],
+                "outputs": [],
+                "conditions": [
+                  {
+                    "title": "운영체제별 실행 경로",
+                    "body": "이 문서 경로의 언급: - Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-7108d70251e9295a"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Install / Desktop — macOS, Windows, Linux",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [],
+              "cautions": [],
+              "core": []
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "용도 분류",
+                "핵심 기능 근거",
+                "해결 문제",
+                "입력",
+                "출력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "c2a1aba54d3eb8a91ebb5053baa5ed3de7ccfcbe",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "stars": 10432,
+          "periodStars": 986,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "6b1e4a186477bc2deedf51952edf9f2aaafc2220b1f512b9a42055479ba35cca",
+            "sourceFingerprint": "5b6b0e71891533f695e1c7317bfdb572460ce92dfd150ecb146805f7d0829b6b",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": []
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "kalil0321/reverse-api-engineer",
+                "path": "README.md",
+                "sha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-b5574ba001c5bba0",
+                "sourceId": "readme",
+                "section": "Use it from your coding agent",
+                "line": 61,
+                "kind": "prose",
+                "excerpt": "The skill lives in skills/reverse-api-engineer."
+              },
+              {
+                "id": "e-988be7f632ff447d",
+                "sourceId": "readme",
+                "section": "Install",
+                "line": 42,
+                "kind": "prose",
+                "excerpt": "Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node, or the Vercel agent-browser CLI."
+              },
+              {
+                "id": "e-fb0499aa43e9e255",
+                "sourceId": "readme",
+                "section": "Install",
+                "line": 42,
+                "kind": "prose",
+                "excerpt": "It needs no extra Python packages."
+              },
+              {
+                "id": "e-0165f7115468714f",
+                "sourceId": "readme",
+                "section": "Use it from your coding agent",
+                "line": 61,
+                "kind": "prose",
+                "excerpt": "Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer."
+              },
+              {
+                "id": "e-8bd37b2a12c454a3",
+                "sourceId": "readme",
+                "section": "Install",
+                "line": 42,
+                "kind": "prose",
+                "excerpt": "The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows."
+              },
+              {
+                "id": "e-bc288655ee7e5a99",
+                "sourceId": "readme",
+                "section": "Quick start",
+                "line": 71,
+                "kind": "prose",
+                "excerpt": "First Chromium fetch: agent-browser install (add --with-deps on trimmed Linux)."
+              },
+              {
+                "id": "e-a7230592849763a3",
+                "sourceId": "readme",
+                "section": "Use it from your coding agent",
+                "line": 61,
+                "kind": "prose",
+                "excerpt": "Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI:"
+              },
+              {
+                "id": "e-7d9cf9b36a1bbeb6",
+                "sourceId": "readme",
+                "section": "Output locations",
+                "line": 286,
+                "kind": "prose",
+                "excerpt": "- ~/.reverse-api/runs/scripts/{runid}/: permanent storage"
+              }
+            ],
+            "source": "https://github.com/kalil0321/reverse-api-engineer#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-b5574ba001c5bba0"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "AI 에이전트 스킬",
+            "purpose": "AI 에이전트가 특정 작업을 수행할 때 참고할 절차와 기능을 제공하는 프로젝트 유형입니다.",
+            "audience": "AI 코딩·연구 에이전트를 사용하는 개발자·연구자",
+            "scenario": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": {
+              "heading": "Quick start",
+              "steps": [],
+              "command": "",
+              "excerpt": "Cycle modes with Shift+Tab:"
+            },
+            "article": {
+              "title": "kalil0321/reverse-api-engineer · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 설명한 목적: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer.",
+                "문서에서 확인한 입력: 미확인. 출력: 출력. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [],
+              "conditions": [
+                {
+                  "title": "Python",
+                  "body": "이 문서 경로의 언급: It needs no extra Python packages.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-fb0499aa43e9e255"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Reverse API Engineer / Install",
+                  "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 언급: Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node, or the Vercel agent-browser CLI.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-988be7f632ff447d"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Reverse API Engineer / Install",
+                  "summaryKo": "설치·시작 경로에서 Node.js 또는 node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "운영체제별 실행 경로",
+                  "body": "이 문서 경로의 언급: The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-8bd37b2a12c454a3"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Reverse API Engineer / Install",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "브라우저 실행 환경",
+                  "body": "이 문서 경로의 언급: First Chromium fetch: agent-browser install (add --with-deps on trimmed Linux).",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-bc288655ee7e5a99"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Reverse API Engineer / Quick start",
+                  "summaryKo": "설치·시작 경로에서 브라우저 실행 환경 (Chromium, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "에이전트 클라이언트",
+                  "body": "이 문서 경로의 언급: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI:",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-a7230592849763a3"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Reverse API Engineer / Install / Use it from your coding agent",
+                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "README의 “Quick start” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "스킬이 없는 경우와 연결한 경우에 같은 작업을 시켜 결과물의 절차와 품질을 비교하세요. 설치 성공과 실제 적용 여부를 나눠 확인하면 필요한 스킬만 선택하는 데 도움이 됩니다."
+                }
+              ],
+              "verdict": "해결 문제에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력.",
+              "coverage": {
+                "findings": 0,
+                "conditions": 5,
+                "hasStart": true
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: Then ask your agent for what you need, for example \"get me a typed client for the job search on this careers page\". The skill lives in skills/reverse-api-engineer.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-0165f7115468714f"
+                  ]
+                },
+                "inputs": [],
+                "outputs": [
+                  {
+                    "title": "출력",
+                    "body": "문서가 명시한 출력: - ~/.reverse-api/runs/scripts/{runid}/: permanent storage",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-7d9cf9b36a1bbeb6"
+                    ],
+                    "exampleOnly": false,
+                    "summaryKo": "출력 절은 확인했지만 세부 내용을 한국어로 정리하지 못했습니다. 원문 근거를 확인하세요."
+                  }
+                ],
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "이 문서 경로의 언급: It needs no extra Python packages.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-fb0499aa43e9e255"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Reverse API Engineer / Install",
+                    "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 언급: Agent mode (the default) captures through Node.js browser tooling: browser MCP servers (Playwright or Chrome DevTools), which rae installs once per pinned version under ~/.reverse-api/node, or the Vercel agent-browser CLI.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-988be7f632ff447d"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Reverse API Engineer / Install",
+                    "summaryKo": "설치·시작 경로에서 Node.js 또는 node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "운영체제별 실행 경로",
+                    "body": "이 문서 경로의 언급: The secured cryptography dependency no longer supports Intel macOS or 32-bit Windows.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-8bd37b2a12c454a3"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Reverse API Engineer / Install",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "브라우저 실행 환경",
+                    "body": "이 문서 경로의 언급: First Chromium fetch: agent-browser install (add --with-deps on trimmed Linux).",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-bc288655ee7e5a99"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Reverse API Engineer / Quick start",
+                    "summaryKo": "설치·시작 경로에서 브라우저 실행 환경 (Chromium, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "에이전트 클라이언트",
+                    "body": "이 문서 경로의 언급: Install the skill so Claude Code, Codex, Cursor, OpenCode and other agents know how to drive the CLI:",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-a7230592849763a3"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Reverse API Engineer / Install / Use it from your coding agent",
+                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-0165f7115468714f"
+              ],
+              "cautions": [],
+              "core": []
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "핵심 기능 근거",
+                "입력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "documented"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "7cefe5ed9c1a8c667abe35ea086fe274fde5f6f9",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "f/prompts.chat",
+          "url": "https://github.com/f/prompts.chat",
+          "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+          "language": "MDX",
+          "stars": 181319,
+          "periodStars": 127,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "e428918d43dd31e926d7dc1f73e8041bf3437031d21f92550017dd21fdfa8d79",
+            "sourceFingerprint": "5eaf18ed65ac90ddfd26624c654945a93c681ce8815fa94c1951ee05907592ba",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": [
+                {
+                  "path": "SELF-HOSTING.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                },
+                {
+                  "path": "DOCKER.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                }
+              ]
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "f/prompts.chat",
+                "path": "README.md",
+                "sha": "11855baf750b0ec924fc3267ea9d6eb321a4bb40",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/f/prompts.chat/blob/main/README.md"
+              },
+              {
+                "id": "doc-53a504a497f3",
+                "repository": "f/prompts.chat",
+                "path": "SELF-HOSTING.md",
+                "sha": "465cc10671aaf5fee6f5850997ddb3356887a8e6",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/f/prompts.chat/blob/main/SELF-HOSTING.md"
+              },
+              {
+                "id": "doc-972512ed94fc",
+                "repository": "f/prompts.chat",
+                "path": "DOCKER.md",
+                "sha": "1e6844775d0e2071b6c9b31279ce9676aa4c8187",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/f/prompts.chat/blob/main/DOCKER.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-f91700cc583a0e84",
+                "sourceId": "readme",
+                "section": "📖 The Interactive Book of Prompting",
+                "line": 88,
+                "kind": "prose",
+                "excerpt": "Newer chapters cover going from prompt to team (prompt, skill, agent, bot, team), always-on bots, agent teams, computer use, who may give a bot work, and software development with AI (vibe coding vs."
+              },
+              {
+                "id": "e-6d00f2cb47d100c7",
+                "sourceId": "readme",
+                "section": "MCP Server",
+                "line": 166,
+                "kind": "prose",
+                "excerpt": "Use prompts.chat as an MCP server in your AI tools."
+              },
+              {
+                "id": "e-cc81483814b22d21",
+                "sourceId": "doc-972512ed94fc",
+                "section": "Branding (branding. in prompts.config.ts)",
+                "line": 90,
+                "kind": "prose",
+                "excerpt": "| | PCHATLOGO | branding.logo | Logo path (in public/) | /logo.svg | | PCHATLOGODARK | branding.logoDark | Dark mode logo | Same as PCHATLOGO | | PCHATFAVICON | branding.favicon | Favicon path | /logo.svg |"
+              },
+              {
+                "id": "e-0c4d907b3a83edcf",
+                "sourceId": "doc-972512ed94fc",
+                "section": "System Environment Variables",
+                "line": 137,
+                "kind": "prose",
+                "excerpt": "Error reporting to Sentry is off in the published image (NEXTPUBLICSENTRYENABLED=false in docker/Dockerfile), so your instance sends nothing to prompts.chat's Sentry project."
+              },
+              {
+                "id": "e-6ff20169a8c5b930",
+                "sourceId": "doc-53a504a497f3",
+                "section": "Prerequisites",
+                "line": 33,
+                "kind": "prose",
+                "excerpt": "- Node.js 24.x"
+              },
+              {
+                "id": "e-010dff3245052686",
+                "sourceId": "doc-53a504a497f3",
+                "section": "Prerequisites",
+                "line": 33,
+                "kind": "prose",
+                "excerpt": "- PostgreSQL database"
+              },
+              {
+                "id": "e-69d3ce9561e01b57",
+                "sourceId": "readme",
+                "section": "📖 The Interactive Book of Prompting",
+                "line": 88,
+                "kind": "prose",
+                "excerpt": "Learn prompt engineering with our free, interactive guide — 31+ chapters covering everything from basics to advanced techniques like chain-of-thought reasoning, few-shot learning, and AI agents. Newer chapters cover going from prompt to team (prompt, skill, agent, bot, team), always-on bots, agent teams, computer use, who may give a bot work, and software development with AI (vibe coding vs. agentic engineering, effort settings, autonomous coding agents) — available in 17 languages."
+              },
+              {
+                "id": "e-2d13e6a4744f80d6",
+                "sourceId": "readme",
+                "section": "🚀 Self-Hosting",
+                "line": 116,
+                "kind": "prose",
+                "excerpt": "📖 Full Self-Hosting Guide • 🐳 Docker Guide"
+              },
+              {
+                "id": "e-279152a80c8a607a",
+                "sourceId": "readme",
+                "section": "🚀 Self-Hosting",
+                "line": 116,
+                "kind": "prose",
+                "excerpt": "Recommended database: prompts.chat uses PostgreSQL."
+              },
+              {
+                "id": "e-de70b86f24f49111",
+                "sourceId": "doc-972512ed94fc",
+                "section": "Features (features. in prompts.config.ts)",
+                "line": 123,
+                "kind": "prose",
+                "excerpt": "| PCHATFEATUREPROMPTENHANCER | features.promptEnhancer | Enable the Prompt Enhancer on /developers and /api/improve-prompt (requires OPENAIAPIKEY) | true"
+              },
+              {
+                "id": "e-34da30954f4b3936",
+                "sourceId": "readme",
+                "section": "🤖 Bots & Bot Teams",
+                "line": 75,
+                "kind": "prose",
+                "excerpt": "- Bots — Share and discover bots (OpenClaw, Hermes Agent, Grok Bot, and more). Each bot page has install instructions per platform, the computer it needs (cloud, the user's computer, or both), \"Better together with\" pairings, upvotes, comments, and change requests."
+              }
+            ],
+            "source": "https://github.com/f/prompts.chat#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [
+                "e-f91700cc583a0e84"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
+            },
+            "category": "컴퓨터 작업 자동화",
+            "purpose": "컴퓨터 환경에서 작업을 수행하는 자동화 도구입니다.",
+            "audience": "컴퓨터 작업 자동화 개발자",
+            "scenario": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
+            "start": null,
+            "article": {
+              "title": "f/prompts.chat · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 설명한 목적: Learn prompt engineering with our free, interactive guide — 31+ chapters covering everything from basics to advanced techniques like chain-of-thought reasoning, few-shot learning, and AI agents. Newer chapters cover going from prompt to team (prompt, skill, agent, bot, team), always-on bots, agent teams, computer use, who may give a bot work, and software development with AI (vibe coding vs. agentic engineering, effort settings, autonomous coding agents) — available in 17 languages.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [
+                {
+                  "title": "봇별 실행 환경",
+                  "body": "문서 설명: - Bots — Share and discover bots (OpenClaw, Hermes Agent, Grok Bot, and more). Each bot page has install instructions per platform, the computer it needs (cloud, the user's computer, or both), \"Better together with\" pairings, upvotes, comments, and change requests.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-34da30954f4b3936"
+                  ],
+                  "summaryKo": "봇마다 모델이나 실행 환경을 나누어 작업하는 구성을 다룹니다."
+                }
+              ],
+              "conditions": [
+                {
+                  "title": "Node.js",
+                  "body": "이 문서 경로의 요구사항: - Node.js 24.x",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-6ff20169a8c5b930"
+                  ],
+                  "scope": "required",
+                  "path": " / Self-Hosting Guide / Prerequisites",
+                  "summaryKo": "Node.js의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요."
+                },
+                {
+                  "title": "컨테이너 실행",
+                  "body": "이 문서 경로의 언급: 📖 Full Self-Hosting Guide • 🐳 Docker Guide",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-2d13e6a4744f80d6"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / 🚀 Self-Hosting",
+                  "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "데이터 서비스",
+                  "body": "이 문서 경로의 언급: Recommended database: prompts.chat uses PostgreSQL.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-279152a80c8a607a"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / 🚀 Self-Hosting",
+                  "summaryKo": "설치·시작 경로에서 데이터 서비스 (PostgreSQL) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "서비스 인증",
+                  "body": "이 문서 경로의 요구사항: | PCHATFEATUREPROMPTENHANCER | features.promptEnhancer | Enable the Prompt Enhancer on /developers and /api/improve-prompt (requires OPENAIAPIKEY) | true",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-de70b86f24f49111"
+                  ],
+                  "scope": "required",
+                  "path": " / Docker Deployment Guide / Configuration Variables / Features (features. in prompts.config.ts)",
+                  "summaryKo": "이 설치 경로에서는 서비스 인증 조건을 요구합니다."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "문서에 설명된 입력과 출력이 자신의 작업에 맞는지 작은 예제로 확인하세요."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "시작 절을 자동으로 찾지 못했습니다. 저장소의 공식 README에서 설치 문서나 사용 예 링크를 찾아 실행 경로를 확인해야 합니다."
+                },
+                {
+                  "title": "작은 결과물로 적합성 판단하기",
+                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                }
+              ],
+              "verdict": "봇별 실행 환경에 관한 원문 범위를 현재 작업과 대조하세요. 지원 기능이나 실행 결과를 추가로 단정하지 않았습니다. 추가 확인: 입력·출력.",
+              "coverage": {
+                "findings": 1,
+                "conditions": 4,
+                "hasStart": false
+              },
+              "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
+              "project": {
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: Learn prompt engineering with our free, interactive guide — 31+ chapters covering everything from basics to advanced techniques like chain-of-thought reasoning, few-shot learning, and AI agents. Newer chapters cover going from prompt to team (prompt, skill, agent, bot, team), always-on bots, agent teams, computer use, who may give a bot work, and software development with AI (vibe coding vs. agentic engineering, effort settings, autonomous coding agents) — available in 17 languages.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-69d3ce9561e01b57"
+                  ]
+                },
+                "inputs": [],
+                "outputs": [],
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "이 문서 경로의 요구사항: - Node.js 24.x",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-6ff20169a8c5b930"
+                    ],
+                    "scope": "required",
+                    "path": " / Self-Hosting Guide / Prerequisites",
+                    "summaryKo": "Node.js의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요."
+                  },
+                  {
+                    "title": "컨테이너 실행",
+                    "body": "이 문서 경로의 언급: 📖 Full Self-Hosting Guide • 🐳 Docker Guide",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-2d13e6a4744f80d6"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / 🚀 Self-Hosting",
+                    "summaryKo": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "데이터 서비스",
+                    "body": "이 문서 경로의 언급: Recommended database: prompts.chat uses PostgreSQL.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-279152a80c8a607a"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / 🚀 Self-Hosting",
+                    "summaryKo": "설치·시작 경로에서 데이터 서비스 (PostgreSQL) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  },
+                  {
+                    "title": "서비스 인증",
+                    "body": "이 문서 경로의 요구사항: | PCHATFEATUREPROMPTENHANCER | features.promptEnhancer | Enable the Prompt Enhancer on /developers and /api/improve-prompt (requires OPENAIAPIKEY) | true",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-de70b86f24f49111"
+                    ],
+                    "scope": "required",
+                    "path": " / Docker Deployment Guide / Configuration Variables / Features (features. in prompts.config.ts)",
+                    "summaryKo": "이 설치 경로에서는 서비스 인증 조건을 요구합니다."
+                  }
+                ],
+                "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
+                "examples": [],
+                "ioScope": null,
+                "setup": null
+              },
+              "verdictEvidenceIds": [
+                "e-34da30954f4b3936"
+              ],
+              "cautions": [],
+              "core": [
+                {
+                  "title": "봇별 실행 환경",
+                  "body": "봇마다 모델이나 실행 환경을 나누어 작업하는 구성을 다룹니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-34da30954f4b3936"
+                  ]
+                }
+              ]
+            },
+            "quality": {
+              "setup": null,
+              "status": "partial",
+              "missing": [
+                "시작 경로",
+                "입력",
+                "출력"
+              ],
+              "io": {
+                "input": "insufficient-evidence",
+                "output": "insufficient-evidence"
+              },
+              "notApplicable": [],
+              "representatives": {
+                "expected": 0,
+                "available": 0,
+                "status": "tracked"
+              },
+              "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
+            },
+            "readmeSha": "11855baf750b0ec924fc3267ea9d6eb321a4bb40",
+            "analysisReused": false
+          }
+        },
+        {
+          "name": "hacksider/Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam",
+          "description": "real time face swap and one-click video deepfake with only a single image",
+          "language": "Python",
+          "stars": 102110,
+          "periodStars": 450,
+          "usage": {
+            "schemaVersion": 2,
+            "analyzerVersion": 17,
+            "version": 17,
+            "status": "ready",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "b4daad3431974bcdbc6f28edbb963a0d5bec9c677ea0ec67dea504a6f429aaed",
+            "sourceFingerprint": "c9ba55092d177f0246109f11eb89b722cae67548e6bcab5e67a039329e4b8f81",
+            "document": {
+              "status": "available",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
+              "links": []
+            },
+            "sources": [
+              {
+                "id": "readme",
+                "repository": "hacksider/Deep-Live-Cam",
+                "path": "README.md",
+                "sha": "92892c01fa751f06106a81b0e01ac41a3e52e240",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/hacksider/Deep-Live-Cam/blob/main/README.md"
+              }
+            ],
+            "evidence": [
+              {
+                "id": "e-f530af6eda790fb7",
+                "sourceId": "readme",
+                "section": "Installation",
+                "line": 142,
+                "kind": "prose",
+                "excerpt": "- Python (3.14 recommended; 3.11-3.14 supported)"
+              },
+              {
+                "id": "e-897b3294bc6e9458",
+                "sourceId": "readme",
+                "section": "Installation",
+                "line": 142,
+                "kind": "prose",
+                "excerpt": "Run: If you don't have a GPU, you can run Deep-Live-Cam using python run.py."
+              },
+              {
+                "id": "e-38049ad3cb612ec3",
+                "sourceId": "readme",
+                "section": "Installation",
+                "line": 142,
+                "kind": "prose",
+                "excerpt": "- Visual Studio 2022 Runtimes (Windows)"
+              }
+            ],
+            "source": "https://github.com/hacksider/Deep-Live-Cam#readme",
+            "classification": {
+              "kind": "interpretation",
+              "evidenceIds": [],
+              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+            },
+            "category": "용도 분류 미확정",
+            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
+            "audience": null,
+            "scenario": null,
+            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "start": {
+              "heading": "Installation (Manual)",
+              "steps": [
+                "Installation",
+                "GPU Acceleration"
+              ],
+              "command": "",
+              "excerpt": "This is more likely to work on your computer but will be slower as it utilizes the CPU."
+            },
+            "article": {
+              "title": "hacksider/Deep-Live-Cam · 프로젝트 분석 노트",
+              "paragraphs": [
+                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
+                "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
+              ],
+              "findings": [],
+              "conditions": [
+                {
+                  "title": "Python",
+                  "body": "이 문서 경로의 언급: - Python (3.14 recommended; 3.11-3.14 supported)",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-f530af6eda790fb7"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Installation (Manual) / Installation",
+                  "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                },
+                {
+                  "title": "연산 장치",
+                  "body": "선택 가능한 경로: Run: If you don't have a GPU, you can run Deep-Live-Cam using python run.py.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-897b3294bc6e9458"
+                  ],
+                  "scope": "optional",
+                  "path": " / Installation (Manual) / Installation",
+                  "summaryKo": "연산 장치 (GPU, python) 관련 경로는 선택 사항입니다."
+                },
+                {
+                  "title": "운영체제별 실행 경로",
+                  "body": "이 문서 경로의 언급: - Visual Studio 2022 Runtimes (Windows)",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-38049ad3cb612ec3"
+                  ],
+                  "scope": "mentioned",
+                  "path": " / Installation (Manual) / Installation",
+                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                }
+              ],
+              "workflow": [
+                {
+                  "title": "적용할 작업 정하기",
+                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                },
+                {
+                  "title": "문서의 시작 경로 선택하기",
+                  "body": "README의 “Installation (Manual)” 절이 시작 지점입니다. 하위 항목으로 Installation, GPU Acceleration 등이 있습니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
@@ -1190,36 +2161,36 @@
                 "conditions": [
                   {
                     "title": "Python",
-                    "body": "이 문서 경로의 요구사항: - Code When You Need It: Combine visual building with JavaScript, Python, and npm packages for advanced AI workflows",
+                    "body": "이 문서 경로의 언급: - Python (3.14 recommended; 3.11-3.14 supported)",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-eb5b539300d25fa2"
-                    ],
-                    "scope": "required",
-                    "path": " / n8n – The Platform for AI Agents and Workflow Automation / Key Capabilities",
-                    "summaryKo": "이 설치 경로에서는 Python 조건을 요구합니다."
-                  },
-                  {
-                    "title": "Node.js",
-                    "body": "이 문서 경로의 언급: 'node-' in the sense that it uses a Node-View and that it uses Node.js and '-mation' for 'automation' which is what the project is supposed to help with.",
-                    "kind": "documented",
-                    "evidenceIds": [
-                      "e-bda81a1aaf69c49d"
+                      "e-f530af6eda790fb7"
                     ],
                     "scope": "mentioned",
-                    "path": " / n8n – The Platform for AI Agents and Workflow Automation / What does n8n mean?",
-                    "summaryKo": "설치·시작 경로에서 node, Node, Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / Installation (Manual) / Installation",
+                    "summaryKo": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
-                    "title": "컨테이너 실행",
-                    "body": "이 문서 경로의 요구사항: Try n8n instantly with our install script (requires Docker):",
+                    "title": "연산 장치",
+                    "body": "선택 가능한 경로: Run: If you don't have a GPU, you can run Deep-Live-Cam using python run.py.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-70523214a9202ffc"
+                      "e-897b3294bc6e9458"
                     ],
-                    "scope": "required",
-                    "path": " / n8n – The Platform for AI Agents and Workflow Automation / Quick Start",
-                    "summaryKo": "이 설치 경로에서는 컨테이너 실행 (Docker) 조건을 요구합니다."
+                    "scope": "optional",
+                    "path": " / Installation (Manual) / Installation",
+                    "summaryKo": "연산 장치 (GPU, python) 관련 경로는 선택 사항입니다."
+                  },
+                  {
+                    "title": "운영체제별 실행 경로",
+                    "body": "이 문서 경로의 언급: - Visual Studio 2022 Runtimes (Windows)",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-38049ad3cb612ec3"
+                    ],
+                    "scope": "mentioned",
+                    "path": " / Installation (Manual) / Installation",
+                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (Windows) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
                 "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
@@ -1253,207 +2224,279 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "2d2053d58750e70ca43f946ab75a6ec5d532f87c",
+            "readmeSha": "92892c01fa751f06106a81b0e01ac41a3e52e240",
             "analysisReused": false
           }
         },
         {
-          "name": "electron/electron",
-          "url": "https://github.com/electron/electron",
-          "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-          "language": "C++",
-          "stars": 124567,
-          "periodStars": 17,
+          "name": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "language": "Go",
+          "stars": 60953,
+          "periodStars": 444,
           "usage": {
             "schemaVersion": 2,
             "analyzerVersion": 17,
             "version": 17,
             "status": "ready",
-            "checkedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analysisInputFingerprint": "2be54dbf503480d50762863edb3777b4272810aa701755c4252aee025cae6ea9",
-            "sourceFingerprint": "6f8c0074fc316aee95ec562294d8a752a3433386ef189556e6b9107a6e0b0d51",
+            "checkedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analysisInputFingerprint": "66d87f32f9971e9cc092298d5ece02ffb6aa9d01a85f50e4ecb5059b8f915d67",
+            "sourceFingerprint": "6ab8585accf3ca3b2d77119805838b1ed6ea36617708f47c80dc6354e56b7b85",
             "document": {
               "status": "available",
-              "checkedAt": "2026-12-24T06:24:36.177Z",
+              "checkedAt": "2026-12-25T06:29:29.079Z",
               "links": [
                 {
-                  "path": "docs/tutorial/installation.md",
+                  "path": "plugins/open-code-review/README.md",
                   "status": "available",
-                  "checkedAt": "2026-12-24T06:24:36.177Z"
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
+                },
+                {
+                  "path": "plugins/open-code-review/opencode/README.md",
+                  "status": "available",
+                  "checkedAt": "2026-12-25T06:29:29.079Z"
                 }
               ]
             },
             "sources": [
               {
                 "id": "readme",
-                "repository": "electron/electron",
+                "repository": "alibaba/open-code-review",
                 "path": "README.md",
-                "sha": "7d33299fe56c920773450231df41427edee69852",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/electron/electron/blob/main/README.md"
+                "sha": "522abc9aa30591ede1d286435c8bd7fd5d3b0d74",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
               },
               {
-                "id": "doc-405b0c82262c",
-                "repository": "electron/electron",
-                "path": "docs/tutorial/installation.md",
-                "sha": "a32e122cdb97d86a3c927e20eeb05bcafb07c283",
-                "fetchedAt": "2026-12-24T06:24:36.177Z",
-                "url": "https://github.com/electron/electron/blob/main/docs/tutorial/installation.md"
+                "id": "doc-769c3942fb97",
+                "repository": "alibaba/open-code-review",
+                "path": "plugins/open-code-review/README.md",
+                "sha": "565448bb493e74ef38fae1a669d110634fcf6636",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/README.md"
+              },
+              {
+                "id": "doc-b6758e689b05",
+                "repository": "alibaba/open-code-review",
+                "path": "plugins/open-code-review/opencode/README.md",
+                "sha": "a228a05b316373a85668f0a074e5c1745d4e75ce",
+                "fetchedAt": "2026-12-25T06:29:29.079Z",
+                "url": "https://github.com/alibaba/open-code-review/blob/main/plugins/open-code-review/opencode/README.md"
               }
             ],
             "evidence": [
               {
-                "id": "e-3b48b032cbc13cf1",
-                "sourceId": "readme",
-                "section": "Installation",
-                "line": 21,
+                "id": "e-33c4e08d29889a8f",
+                "sourceId": "doc-769c3942fb97",
+                "section": "Copilot CLI",
+                "line": 37,
                 "kind": "prose",
-                "excerpt": "To install prebuilt Electron binaries, use npm."
+                "excerpt": "Install the plugin, which adds the two Agent Skills open-code-review and open-code-review-delegate."
               },
               {
-                "id": "e-4852fa0bd80cd0f8",
-                "sourceId": "doc-405b0c82262c",
-                "section": "Customization",
-                "line": 62,
+                "id": "e-587d166c623b3f52",
+                "sourceId": "readme",
+                "section": "Agent Skills",
+                "line": 117,
                 "kind": "prose",
-                "excerpt": "Supported architectures are a subset of Node.js process.arch values, and include:"
+                "excerpt": "Use the skills in Claude Code, Codex, Cursor, Google Antigravity, Kimi Code, or another agent that supports Agent Skills and can run local commands."
               },
               {
-                "id": "e-a45643a63ae92874",
+                "id": "e-8f1630ce3e59f442",
                 "sourceId": "readme",
-                "section": "Platform support",
-                "line": 35,
+                "section": "Documentation",
+                "line": 213,
                 "kind": "prose",
-                "excerpt": "Each Electron release provides binaries for macOS, Windows, and Linux."
+                "excerpt": "- MCP Server — extend the review agent with external tools"
               },
               {
-                "id": "e-7f0aadbd81bab178",
+                "id": "e-ed5d72f367304052",
                 "sourceId": "readme",
-                "section": "Platform support",
-                "line": 35,
+                "section": "1. Install the Skills",
+                "line": 121,
                 "kind": "prose",
-                "excerpt": "Electron supports major Linux distributions (e.g., Ubuntu, Fedora, Debian) in versions that are still supported by both Chromium and the distro maker (without requiring a paid subscription)."
+                "excerpt": "You can also install it ahead of time with npm install -g @alibaba-group/open-code-review."
+              },
+              {
+                "id": "e-6e07b477bdb3236b",
+                "sourceId": "readme",
+                "section": "Quick Start",
+                "line": 156,
+                "kind": "prose",
+                "excerpt": "The interactive UI guides you through provider selection, API key entry, and model configuration, then automatically tests connectivity."
+              },
+              {
+                "id": "e-31e0ad9b0b4aaa44",
+                "sourceId": "doc-769c3942fb97",
+                "section": "Copilot CLI",
+                "line": 37,
+                "kind": "prose",
+                "excerpt": "Install the plugin, which adds the two Agent Skills open-code-review and open-code-review-delegate. Mention /open-code-review or just describe the task; Copilot picks the skill."
+              },
+              {
+                "id": "e-aeeaca59ce8f90ea",
+                "sourceId": "readme",
+                "section": "Prerequisites",
+                "line": 110,
+                "kind": "prose",
+                "excerpt": "- Operating system: Windows, macOS, or Linux."
+              },
+              {
+                "id": "e-2ba1cea63ba6d42f",
+                "sourceId": "readme",
+                "section": "Quick Start",
+                "line": 156,
+                "kind": "prose",
+                "excerpt": "- OCR calls the model: ocr review, the /open-code-review:review command, and the open-code-review skill use OCR's own provider configuration, not your Claude Code Team/Pro subscription login."
+              },
+              {
+                "id": "e-be5d1e483af5df25",
+                "sourceId": "readme",
+                "section": "Documentation",
+                "line": 213,
+                "kind": "prose",
+                "excerpt": "- Claude Code — install a plugin with review slash commands"
               }
             ],
-            "source": "https://github.com/electron/electron#readme",
+            "source": "https://github.com/alibaba/open-code-review#readme",
             "classification": {
               "kind": "interpretation",
-              "evidenceIds": [],
-              "basis": "README에서 용도를 뒷받침할 표현을 찾지 못했습니다."
+              "evidenceIds": [
+                "e-33c4e08d29889a8f"
+              ],
+              "basis": "README 도입부의 용도 표현을 확인하고 저장소 설명은 후보 우선순위에만 사용했습니다."
             },
-            "category": "용도 분류 미확정",
-            "purpose": "자동 분류로 용도를 확정하지 못했습니다. 저장소 설명과 README의 사용 예를 확인해 주세요.",
-            "audience": null,
-            "scenario": null,
-            "basis": "자동으로 확인되지 않은 용도나 기능은 추가하지 않았습니다.",
+            "category": "AI 에이전트 스킬",
+            "purpose": "AI 에이전트가 특정 작업을 수행할 때 참고할 절차와 기능을 제공하는 프로젝트 유형입니다.",
+            "audience": "AI 코딩·연구 에이전트를 사용하는 개발자·연구자",
+            "scenario": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다.",
+            "basis": "저장소 설명·README의 키워드를 바탕으로 한 규칙 기반 해석입니다. 활용 예는 실제 사용 사례를 확인한 결과가 아닌 제안입니다.",
             "start": {
-              "heading": "Installation",
+              "heading": "Quick Start",
               "steps": [],
-              "command": "npm install electron --save-dev",
+              "command": "ocr config provider          # Select a built-in provider or add a custom one\nocr config model             # Pick a model for the active provider",
               "excerpt": ""
             },
             "article": {
-              "title": "electron/electron · 프로젝트 분석 노트",
+              "title": "alibaba/open-code-review · 프로젝트 분석 노트",
               "paragraphs": [
-                "문서에서 해결하려는 문제를 충분히 확인하지 못했습니다.",
+                "문서에서 설명한 목적: Install the plugin, which adds the two Agent Skills open-code-review and open-code-review-delegate. Mention /open-code-review or just describe the task; Copilot picks the skill.",
                 "문서에서 확인한 입력: 미확인. 출력: 미확인. 아래 설명은 원문 근거와 사용 예를 바탕으로 합니다."
               ],
-              "findings": [],
-              "conditions": [
+              "findings": [
                 {
-                  "title": "Node.js",
-                  "body": "이 문서 경로의 언급: Supported architectures are a subset of Node.js process.arch values, and include:",
+                  "title": "작업 절차와 검토 산출물",
+                  "body": "문서 설명: - Claude Code — install a plugin with review slash commands",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-4852fa0bd80cd0f8"
+                    "e-be5d1e483af5df25"
+                  ],
+                  "summaryKo": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다."
+                }
+              ],
+              "conditions": [
+                {
+                  "title": "서비스 인증",
+                  "body": "이 문서 경로의 언급: The interactive UI guides you through provider selection, API key entry, and model configuration, then automatically tests connectivity.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-6e07b477bdb3236b"
                   ],
                   "scope": "mentioned",
-                  "path": " / Advanced Installation Instructions / Customization",
-                  "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / How to Use / CLI / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 },
                 {
                   "title": "운영체제별 실행 경로",
-                  "body": "이 문서 경로의 언급: Each Electron release provides binaries for macOS, Windows, and Linux.",
+                  "body": "이 문서 경로의 요구사항: - Operating system: Windows, macOS, or Linux.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-a45643a63ae92874"
+                    "e-aeeaca59ce8f90ea"
                   ],
-                  "scope": "mentioned",
-                  "path": " / Platform support",
-                  "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "scope": "required",
+                  "path": " / How to Use / Prerequisites",
+                  "summaryKo": "이 설치 경로에서는 운영체제별 실행 경로 (Windows, macOS, Linux) 조건을 요구합니다."
                 },
                 {
-                  "title": "브라우저 실행 환경",
-                  "body": "이 문서 경로의 언급: Electron supports major Linux distributions (e.g., Ubuntu, Fedora, Debian) in versions that are still supported by both Chromium and the distro maker (without requiring a paid subscription).",
+                  "title": "에이전트 클라이언트",
+                  "body": "이 문서 경로의 언급: - OCR calls the model: ocr review, the /open-code-review:review command, and the open-code-review skill use OCR's own provider configuration, not your Claude Code Team/Pro subscription login.",
                   "kind": "documented",
                   "evidenceIds": [
-                    "e-7f0aadbd81bab178"
+                    "e-2ba1cea63ba6d42f"
                   ],
                   "scope": "mentioned",
-                  "path": " / Platform support",
-                  "summaryKo": "설치·시작 경로에서 브라우저 실행 환경 (Linux, Chromium) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                  "path": " / How to Use / CLI / Quick Start",
+                  "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                 }
               ],
               "workflow": [
                 {
                   "title": "적용할 작업 정하기",
-                  "body": "공식 문서의 사용 예 중 현재 해결하려는 작업에 가까운 예를 먼저 선택하세요."
+                  "body": "필요한 작업에 맞는 스킬 하나를 선택하고, 지원 에이전트에 연결해 작은 작업으로 적용 여부를 확인할 수 있습니다."
                 },
                 {
                   "title": "문서의 시작 경로 선택하기",
-                  "body": "README의 “Installation” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
+                  "body": "README의 “Quick Start” 절이 시작 지점입니다. 이 목록을 필수 실행 순서로 가정하지 말고, 자신의 도구와 환경에 맞는 경로를 선택해 전체 절차를 확인하세요."
                 },
                 {
                   "title": "작은 결과물로 적합성 판단하기",
-                  "body": "입력과 기대 결과를 명확하게 정한 작은 예제로 확인하세요. 문서에 나오는 실행 경로가 현재 환경에서도 재현되는지를 기준으로 도입 범위를 판단할 수 있습니다."
+                  "body": "스킬이 없는 경우와 연결한 경우에 같은 작업을 시켜 결과물의 절차와 품질을 비교하세요. 설치 성공과 실제 적용 여부를 나눠 확인하면 필요한 스킬만 선택하는 데 도움이 됩니다."
                 }
               ],
-              "verdict": "구체적인 동작을 뒷받침하는 문서 근거가 부족해 도입 판단을 보류했습니다.",
+              "verdict": "지침 설치 자체보다 단계별 검토 기록과 결과물이 남는지를 확인하세요. 추가 확인: 입력·출력.",
               "coverage": {
-                "findings": 0,
+                "findings": 1,
                 "conditions": 3,
                 "hasStart": true
               },
               "limitations": "README의 표현과 절 구조를 이용한 자동 정리입니다. 외부 연결 문서 전체를 읽거나 프로젝트를 실행한 검증은 포함하지 않습니다. 기능·조건의 언급이 현재 버전의 지원 또는 필수 요구사항이라는 뜻은 아닙니다.",
               "project": {
-                "problem": null,
+                "problem": {
+                  "title": "해결 문제",
+                  "body": "문서에서 설명한 목적: Install the plugin, which adds the two Agent Skills open-code-review and open-code-review-delegate. Mention /open-code-review or just describe the task; Copilot picks the skill.",
+                  "kind": "documented",
+                  "evidenceIds": [
+                    "e-31e0ad9b0b4aaa44"
+                  ]
+                },
                 "inputs": [],
                 "outputs": [],
                 "conditions": [
                   {
-                    "title": "Node.js",
-                    "body": "이 문서 경로의 언급: Supported architectures are a subset of Node.js process.arch values, and include:",
+                    "title": "서비스 인증",
+                    "body": "이 문서 경로의 언급: The interactive UI guides you through provider selection, API key entry, and model configuration, then automatically tests connectivity.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-4852fa0bd80cd0f8"
+                      "e-6e07b477bdb3236b"
                     ],
                     "scope": "mentioned",
-                    "path": " / Advanced Installation Instructions / Customization",
-                    "summaryKo": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / How to Use / CLI / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   },
                   {
                     "title": "운영체제별 실행 경로",
-                    "body": "이 문서 경로의 언급: Each Electron release provides binaries for macOS, Windows, and Linux.",
+                    "body": "이 문서 경로의 요구사항: - Operating system: Windows, macOS, or Linux.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-a45643a63ae92874"
+                      "e-aeeaca59ce8f90ea"
                     ],
-                    "scope": "mentioned",
-                    "path": " / Platform support",
-                    "summaryKo": "설치·시작 경로에서 운영체제별 실행 경로 (macOS, Windows, Linux) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "scope": "required",
+                    "path": " / How to Use / Prerequisites",
+                    "summaryKo": "이 설치 경로에서는 운영체제별 실행 경로 (Windows, macOS, Linux) 조건을 요구합니다."
                   },
                   {
-                    "title": "브라우저 실행 환경",
-                    "body": "이 문서 경로의 언급: Electron supports major Linux distributions (e.g., Ubuntu, Fedora, Debian) in versions that are still supported by both Chromium and the distro maker (without requiring a paid subscription).",
+                    "title": "에이전트 클라이언트",
+                    "body": "이 문서 경로의 언급: - OCR calls the model: ocr review, the /open-code-review:review command, and the open-code-review skill use OCR's own provider configuration, not your Claude Code Team/Pro subscription login.",
                     "kind": "documented",
                     "evidenceIds": [
-                      "e-7f0aadbd81bab178"
+                      "e-2ba1cea63ba6d42f"
                     ],
                     "scope": "mentioned",
-                    "path": " / Platform support",
-                    "summaryKo": "설치·시작 경로에서 브라우저 실행 환경 (Linux, Chromium) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
+                    "path": " / How to Use / CLI / Quick Start",
+                    "summaryKo": "설치·시작 경로에서 에이전트 클라이언트 항목을 다룹니다. 필수 여부는 원문에서 확인하세요."
                   }
                 ],
                 "limitations": "입출력은 문서에서 확인한 특정 작업 경로이며 프로젝트 전체의 공통 스키마로 단정하지 않습니다. 사용 예는 실행 검증이 아니며, 미확인 항목은 분류만으로 추정하지 않았습니다.",
@@ -1461,17 +2504,25 @@
                 "ioScope": null,
                 "setup": null
               },
-              "verdictEvidenceIds": [],
+              "verdictEvidenceIds": [
+                "e-be5d1e483af5df25"
+              ],
               "cautions": [],
-              "core": []
+              "core": [
+                {
+                  "title": "작업 절차와 검토 산출물",
+                  "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
+                  "kind": "interpretation",
+                  "evidenceIds": [
+                    "e-be5d1e483af5df25"
+                  ]
+                }
+              ]
             },
             "quality": {
               "setup": null,
               "status": "partial",
               "missing": [
-                "용도 분류",
-                "핵심 기능 근거",
-                "해결 문제",
                 "입력",
                 "출력"
               ],
@@ -1487,7 +2538,7 @@
               },
               "basis": "문서에서 설명 항목을 추출한 범위이며 성능이나 분석 깊이를 평가한 점수가 아닙니다."
             },
-            "readmeSha": "7d33299fe56c920773450231df41427edee69852",
+            "readmeSha": "522abc9aa30591ede1d286435c8bd7fd5d3b0d74",
             "analysisReused": false
           }
         }
@@ -1496,19 +2547,19 @@
         "version": 7,
         "coverage": {
           "total": 10,
-          "classified": 1,
-          "unknown": 9,
+          "classified": 8,
+          "unknown": 2,
           "complete": 0,
           "partial": 10,
           "unavailable": 0,
           "stale": 0,
           "inputs": 0,
-          "outputs": 0,
-          "conditions": 2,
+          "outputs": 1,
+          "conditions": 8,
           "inputsNotApplicable": 0,
           "outputsNotApplicable": 0,
           "inputEvidenceMissing": 10,
-          "outputEvidenceMissing": 10,
+          "outputEvidenceMissing": 9,
           "exampleProjects": 0,
           "examples": 0,
           "exampleMissing": 0,
@@ -1524,20 +2575,305 @@
         },
         "categoryGroups": [
           {
-            "category": "언어 모델 추론·서빙",
+            "category": "AI 에이전트 스킬",
+            "count": 3,
+            "projects": [
+              "google/skills",
+              "kalil0321/reverse-api-engineer",
+              "alibaba/open-code-review"
+            ]
+          },
+          {
+            "category": "컴퓨터 작업 자동화",
+            "count": 2,
+            "projects": [
+              "NVIDIA/NOCA",
+              "f/prompts.chat"
+            ]
+          },
+          {
+            "category": "디자인 시스템",
             "count": 1,
             "projects": [
-              "vllm-project/vllm"
+              "nextlevelbuilder/ui-ux-pro-max-skill"
+            ]
+          },
+          {
+            "category": "디자인 에이전트 스킬",
+            "count": 1,
+            "projects": [
+              "google-gemini/demolab"
+            ]
+          },
+          {
+            "category": "AI 에이전트 실행 환경",
+            "count": 1,
+            "projects": [
+              "earendil-works/pi"
             ]
           }
         ],
         "comparisons": [
           {
-            "category": "언어 모델 추론·서빙",
+            "category": "AI 에이전트 스킬",
+            "mode": "comparison",
+            "projects": [
+              {
+                "name": "google/skills",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "여러 에이전트의 작업 조정",
+                    "body": "여러 에이전트의 역할과 작업 흐름을 조정합니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-9a4b64cb58667463"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "설치·시작 경로에서 Node.js 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-8d01ab7f2876079f"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Agent Skills / Installation"
+                  }
+                ]
+              },
+              {
+                "name": "kalil0321/reverse-api-engineer",
+                "state": "ready",
+                "processing": [],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "documented",
+                  "claims": [
+                    {
+                      "title": "출력",
+                      "body": "출력 절은 확인했지만 세부 내용을 한국어로 정리하지 못했습니다. 원문 근거를 확인하세요.",
+                      "kind": "documented",
+                      "evidenceIds": [
+                        "e-7d9cf9b36a1bbeb6"
+                      ]
+                    }
+                  ],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "설치·시작 경로에서 Python 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-fb0499aa43e9e255"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Reverse API Engineer / Install"
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "설치·시작 경로에서 Node.js 또는 node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-988be7f632ff447d"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Reverse API Engineer / Install"
+                  }
+                ]
+              },
+              {
+                "name": "alibaba/open-code-review",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "작업 절차와 검토 산출물",
+                    "body": "작업 절차와 검토 기준을 지침으로 제공해 에이전트의 수행·검토 흐름을 정리합니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-be5d1e483af5df25"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "서비스 인증",
+                    "body": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-6e07b477bdb3236b"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / How to Use / CLI / Quick Start"
+                  },
+                  {
+                    "title": "운영체제별 실행 경로",
+                    "body": "이 설치 경로에서는 운영체제별 실행 경로 (Windows, macOS, Linux) 조건을 요구합니다.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-aeeaca59ce8f90ea"
+                    ],
+                    "scope": "required",
+                    "context": " / How to Use / Prerequisites"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "컴퓨터 작업 자동화",
+            "mode": "comparison",
+            "projects": [
+              {
+                "name": "NVIDIA/NOCA",
+                "state": "ready",
+                "processing": [],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": []
+              },
+              {
+                "name": "f/prompts.chat",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "봇별 실행 환경",
+                    "body": "봇마다 모델이나 실행 환경을 나누어 작업하는 구성을 다룹니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-34da30954f4b3936"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "Node.js의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-6ff20169a8c5b930"
+                    ],
+                    "scope": "required",
+                    "context": " / Self-Hosting Guide / Prerequisites"
+                  },
+                  {
+                    "title": "컨테이너 실행",
+                    "body": "설치·시작 경로에서 컨테이너 실행 (Docker) 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-2d13e6a4744f80d6"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / 🚀 Self-Hosting"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "디자인 시스템",
             "mode": "single",
             "projects": [
               {
-                "name": "vllm-project/vllm",
+                "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "테마·스타일 변경 방식",
+                    "body": "컴포넌트의 스타일과 테마를 기존 CSS 방식에 맞춰 바꾸는 경로를 제공합니다.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-bf89828388e00fcd"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Python",
+                    "body": "Python의 허용 버전대가 따로 명시돼 있습니다. 버전 조합과 추가 요구사항은 원문 근거에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-b250fa192ad9f4d8"
+                    ],
+                    "scope": "required",
+                    "context": " / UI UX Pro Max / Prerequisites"
+                  },
+                  {
+                    "title": "Node.js",
+                    "body": "설치·시작 경로에서 Node 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-ca09c804e6b921f0"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / UI UX Pro Max / Troubleshooting / npm install -g ui-ux-pro-max-cli fails with permission error"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "디자인 에이전트 스킬",
+            "mode": "single",
+            "projects": [
+              {
+                "name": "google-gemini/demolab",
                 "state": "ready",
                 "processing": [],
                 "inputs": {
@@ -1553,25 +2889,207 @@
                 "conditions": []
               }
             ]
+          },
+          {
+            "category": "AI 에이전트 실행 환경",
+            "mode": "single",
+            "projects": [
+              {
+                "name": "earendil-works/pi",
+                "state": "ready",
+                "processing": [
+                  {
+                    "title": "분리된 도구 실행 환경",
+                    "body": "분리된 도구 실행 환경 관련 기능을 다룹니다. 세부 동작은 원문 근거를 확인하세요.",
+                    "kind": "interpretation",
+                    "evidenceIds": [
+                      "e-45c362ae4e99677f"
+                    ]
+                  }
+                ],
+                "inputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "outputs": {
+                  "status": "insufficient-evidence",
+                  "claims": [],
+                  "examples": []
+                },
+                "conditions": [
+                  {
+                    "title": "Node.js",
+                    "body": "이 설치 경로에서는 Node.js 22.19 이상 조건을 요구합니다.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-272c8649c9a47c8e"
+                    ],
+                    "scope": "required",
+                    "context": " / Pi / Getting started"
+                  },
+                  {
+                    "title": "서비스 인증",
+                    "body": "설치·시작 경로에서 서비스 인증 항목을 다룹니다. 필수 여부는 원문에서 확인하세요.",
+                    "kind": "documented",
+                    "evidenceIds": [
+                      "e-e11a4dc37b0c6ea1"
+                    ],
+                    "scope": "mentioned",
+                    "context": " / Pi / Getting started"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "sharedPatterns": [
           {
             "kind": "condition",
-            "title": "Node.js",
+            "title": "운영체제별 실행 경로",
             "projects": [
               {
-                "name": "n8n-io/n8n",
+                "name": "earendil-works/pi",
                 "evidenceIds": [
-                  "e-bda81a1aaf69c49d"
+                  "e-9f28c7386ff5d33b"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
               },
               {
-                "name": "electron/electron",
+                "name": "stablyai/orca",
                 "evidenceIds": [
-                  "e-4852fa0bd80cd0f8"
+                  "e-7108d70251e9295a"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "kalil0321/reverse-api-engineer",
+                "evidenceIds": [
+                  "e-8bd37b2a12c454a3"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "hacksider/Deep-Live-Cam",
+                "evidenceIds": [
+                  "e-38049ad3cb612ec3"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "alibaba/open-code-review",
+                "evidenceIds": [
+                  "e-aeeaca59ce8f90ea"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              }
+            ]
+          },
+          {
+            "kind": "condition",
+            "title": "Node.js",
+            "projects": [
+              {
+                "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+                "evidenceIds": [
+                  "e-ca09c804e6b921f0"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "google/skills",
+                "evidenceIds": [
+                  "e-8d01ab7f2876079f"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "earendil-works/pi",
+                "evidenceIds": [
+                  "e-272c8649c9a47c8e"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              },
+              {
+                "name": "kalil0321/reverse-api-engineer",
+                "evidenceIds": [
+                  "e-988be7f632ff447d"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "f/prompts.chat",
+                "evidenceIds": [
+                  "e-6ff20169a8c5b930"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              }
+            ]
+          },
+          {
+            "kind": "condition",
+            "title": "서비스 인증",
+            "projects": [
+              {
+                "name": "earendil-works/pi",
+                "evidenceIds": [
+                  "e-e11a4dc37b0c6ea1"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "f/prompts.chat",
+                "evidenceIds": [
+                  "e-de70b86f24f49111"
+                ],
+                "scope": "required",
+                "exampleOnly": false
+              },
+              {
+                "name": "alibaba/open-code-review",
+                "evidenceIds": [
+                  "e-6e07b477bdb3236b"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              }
+            ]
+          },
+          {
+            "kind": "condition",
+            "title": "에이전트 클라이언트",
+            "projects": [
+              {
+                "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+                "evidenceIds": [
+                  "e-52bddf89e5274081"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "kalil0321/reverse-api-engineer",
+                "evidenceIds": [
+                  "e-a7230592849763a3"
+                ],
+                "scope": "mentioned",
+                "exampleOnly": false
+              },
+              {
+                "name": "alibaba/open-code-review",
+                "evidenceIds": [
+                  "e-2ba1cea63ba6d42f"
                 ],
                 "scope": "mentioned",
                 "exampleOnly": false
@@ -1583,79 +3101,93 @@
         "setupReviews": [],
         "references": [
           {
-            "name": "mlflow/mlflow",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "pydantic/pydantic",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "apache/kafka",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "solidjs/solid",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "sveltejs/svelte",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "golang/go",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "dmlc/xgboost",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
-            "stale": false,
-            "classificationEvidenceIds": []
-          },
-          {
-            "name": "vllm-project/vllm",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
+            "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
             "stale": false,
             "classificationEvidenceIds": [
-              "e-ecedeb585fd878b7"
+              "e-720deb0d5a3ca550"
             ]
           },
           {
-            "name": "n8n-io/n8n",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
+            "name": "google-gemini/demolab",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-fa5167b4ddb71ee1"
+            ]
+          },
+          {
+            "name": "google/skills",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-b387232e36c63305"
+            ]
+          },
+          {
+            "name": "NVIDIA/NOCA",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-14985485ec5a960d"
+            ]
+          },
+          {
+            "name": "earendil-works/pi",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-f7aa102fcb2c11a9"
+            ]
+          },
+          {
+            "name": "stablyai/orca",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
             "stale": false,
             "classificationEvidenceIds": []
           },
           {
-            "name": "electron/electron",
-            "sourceCheckedAt": "2026-12-24T06:24:36.177Z",
-            "analyzedAt": "2026-12-24T06:24:36.177Z",
+            "name": "kalil0321/reverse-api-engineer",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-b5574ba001c5bba0"
+            ]
+          },
+          {
+            "name": "f/prompts.chat",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-f91700cc583a0e84"
+            ]
+          },
+          {
+            "name": "hacksider/Deep-Live-Cam",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
             "stale": false,
             "classificationEvidenceIds": []
+          },
+          {
+            "name": "alibaba/open-code-review",
+            "sourceCheckedAt": "2026-12-25T06:29:29.079Z",
+            "analyzedAt": "2026-12-25T06:29:29.079Z",
+            "stale": false,
+            "classificationEvidenceIds": [
+              "e-33c4e08d29889a8f"
+            ]
           }
         ],
-        "generatedAt": "2026-12-24T06:24:36.177Z"
+        "generatedAt": "2026-12-25T06:29:29.079Z"
       }
     },
     "weekly": {
@@ -9590,6 +11122,13 @@
       "hash": "55afd848755b6782d4b43eaba14485a8ffea0d02faf326743168ab1ed571559f",
       "status": "published",
       "processedAt": "2026-12-24T06:24:36.177Z"
+    },
+    {
+      "issue": "daily:2026-12-25",
+      "period": "daily",
+      "hash": "a95d464d2b788ccf7139423816afd497aebafdfcffd13c93101666d5c67fc63a",
+      "status": "published",
+      "processedAt": "2026-12-25T06:29:29.079Z"
     }
   ]
 }
